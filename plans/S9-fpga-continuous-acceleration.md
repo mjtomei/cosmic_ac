@@ -599,6 +599,13 @@ verified earlier today; (p) pending the toolchain-verification agent)
      it misses badly: NaxRiscv rv64 (Debian-proven at 100 MHz on -1
      Artix) → rv32 VexRiscv + Buildroot as emergency floor. The
      observation plugin targets VexiiRiscv's plugin API from the start.
+     **Logged 2026-10-29 (Matthew): mmRISC-2** (munetomo-maruyama,
+     Apache-2.0) is the fallback if that whole ladder fails to boot Linux.
+     It is RV64GC + Sv39, designed by Claude Code, with Linux 7.2 and
+     Debian 13 proven on an Arty A7-100T at 50 MHz. It is Vivado-only and
+     takes ≈79–87% of our LUTs (estimated). It is not primary: per MHz it
+     is about even with VexiiRiscv, and 3–5× larger. Details and the
+     head-to-head are in `~/accel_loop/docs/SOFT-CORE-OPTIONS.md`.
 
    armhf fact-check: Debian 13 still ships armhf officially (armel is
    the one sunsetted) — the A9 full-userspace arm is safe through
