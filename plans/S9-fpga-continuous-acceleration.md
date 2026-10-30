@@ -604,7 +604,12 @@ verified earlier today; (p) pending the toolchain-verification agent)
      It is RV64GC + Sv39, designed by Claude Code, with Linux 7.2 and
      Debian 13 proven on an Arty A7-100T at 50 MHz. It is Vivado-only and
      takes ≈79–87% of our LUTs (estimated). It is not primary: per MHz it
-     is about even with VexiiRiscv, and 3–5× larger. Details and the
+     is about even with VexiiRiscv, and 3–5× larger. **KianV**
+     (splinedrive, RV32IMA + Sv32, multicycle, plain Verilog, booted on
+     ECP5 with an all-open flow, lineage on sky130/GF180 silicon) is the
+     other fallback, for when open P&R at scale is what failed. Our Yosys
+     synthesis of the core + MMU is 5.2–7.6k LUT (9.8–14.3%). It is also
+     a candidate subject for the core-optimization arm. Details and the
      head-to-head are in `~/accel_loop/docs/SOFT-CORE-OPTIONS.md`.
 
    armhf fact-check: Debian 13 still ships armhf officially (armel is
