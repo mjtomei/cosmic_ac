@@ -42,6 +42,8 @@ unbroken 12-hour "working" run that was agents emitting messages overnight.
 SOURCES
   * Claude Code  ~/.claude/projects/<slug>/*.jsonl
   * OMP          ~/.omp/agent/sessions/<slug>/*.jsonl
+                 ~/.omp/agent/sessions/<slug>/<session>/<Agent>.jsonl
+                 (subagent transcripts, only with --include-agent)
   * Codex        ~/.codex/sessions/<Y>/<M>/<D>/rollout-*.jsonl
                  ~/.codex/archived_sessions/rollout-*.jsonl
 All three are JSONL with timestamps and a recorded cwd, but each marks a human
@@ -94,6 +96,16 @@ UNATTENDED_RUN_H = 6     # a single run longer than this is flagged as suspect
 
 CLAUDE_GLOB = os.path.expanduser("~/.claude/projects/*/*.jsonl")
 OMP_GLOB = os.path.expanduser("~/.omp/agent/sessions/*/*.jsonl")
+# OMP files each subagent's transcript one level deeper, under the parent
+# session's own directory: sessions/<slug>/<session-id>/<AgentName>.jsonl.
+# Those are agent turns, so they belong to --include-agent and must stay out
+# of human time -- a subagent's "user" message is the parent's assignment
+# prompt ("Complete assignment thoroughly:\n\n# Target ..."), which matches no
+# INJECTED_PREFIXES and would otherwise score as something a person typed.
+# Claude Code needs no equivalent: it records sidechains inline in the parent
+# file, flagged isSidechain, so is_human_claude already sees them.
+OMP_AGENT_GLOB = os.path.expanduser("~/.omp/agent/sessions/*/*/*.jsonl")
+OMP_AGENT_RE = re.compile(r"/\.omp/agent/sessions/[^/]+/[^/]+/[^/]+\.jsonl$")
 # Codex keeps live and archived rollouts in two places, so this source needs
 # two globs; live ones are filed under a YYYY/MM/DD tree.
 CODEX_GLOBS = (os.path.expanduser("~/.codex/sessions/*/*/*/*.jsonl"),
@@ -377,7 +389,7 @@ SOURCES = {
     "claude": (CLAUDE_GLOB,
                lambda ln: '"type":"user"' in ln and '"toolUseResult"' not in ln,
                is_human_claude),
-    "omp": (OMP_GLOB,
+    "omp": ((OMP_GLOB, OMP_AGENT_GLOB),
             lambda ln: '"role":"user"' in ln,
             is_human_omp),
     "codex": (CODEX_GLOBS,
@@ -445,6 +457,8 @@ def scan(sources, human_only=True, drop_templated=True):
         for path in paths:
             if "/subagents/" in path:
                 continue
+            if human_only and OMP_AGENT_RE.search(path):
+                continue            # OMP subagent transcript — agent turns
             cwd, msgs = None, []
             try:
                 fh = open(path, errors="replace")
