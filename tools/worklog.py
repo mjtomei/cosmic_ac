@@ -41,6 +41,7 @@ unbroken 12-hour "working" run that was agents emitting messages overnight.
 
 SOURCES
   * Claude Code  ~/.claude/projects/<slug>/*.jsonl
+                 (incl. Pageborne glasses relays — see pageborne_question)
   * OMP          ~/.omp/agent/sessions/<slug>/*.jsonl
                  ~/.omp/agent/sessions/<slug>/<session>/<Agent>.jsonl
                  (subagent transcripts, only with --include-agent)
@@ -87,6 +88,7 @@ import re
 import statistics
 import subprocess
 import sys
+import zlib
 from collections import defaultdict
 
 # --- tunables ---------------------------------------------------------------
@@ -204,6 +206,40 @@ INJECTED_PREFIXES = (
     "[Request interrupted by user",
 )
 
+# Pageborne relays the person's OWN questions into a Claude Code session.
+# They read a paper on text-only glasses and what they type arrives here as
+#   Another Claude session sent a message:
+#   Pageborne question <uuid>
+#   You are a reading companion on text-only glasses. ...
+#   Current reading position: {...}
+#   Question:
+#   <what the person actually asked>
+# flagged isMeta, because a peer session posted it. A person is in the loop on
+# every one -- 320 of them between 2026-10-16 and 2026-11-14, median 38 words
+# -- so the turn is human time, and the four weeks of reading it covers (11.1h)
+# were missing from the report entirely.
+#
+# ONLY THE QUESTION IS KEPT for the template signature below. The wrapper is
+# byte-identical in all 320, so signing a relay on its whole body would read
+# every one of them as the same message and drop all but the first.
+PAGEBORNE_RELAY = "Another Claude session sent a message:\nPageborne question"
+_PAGEBORNE_Q_RE = re.compile(
+    r"\nQuestion:\n(.*?)(?:\n\nThis came from another Claude session|\Z)",
+    re.S)
+
+
+def pageborne_question(body):
+    """The person's own words inside a Pageborne relay, or None.
+
+    None for anything else, including pageborne's librarian tasks (which carry
+    no Question block) and a compaction summary that merely mentions it.
+    """
+    if not body.startswith(PAGEBORNE_RELAY):
+        return None
+    m = _PAGEBORNE_Q_RE.search(body)
+    return (m.group(1).strip() if m else "") or None
+
+
 # --- scheduled and templated prompts ---------------------------------------
 # pm and the schedulers send prompts through the same channel a person types
 # into, so they pass every test above: they are role "user", carry no
@@ -250,8 +286,15 @@ def _tokens(body):
 
 
 def _sketch(toks):
-    """k smallest token hashes — a bounded stand-in for the full word set."""
-    hs = sorted({hash(t) & 0xFFFFFFFF for t in toks})
+    """k smallest token hashes — a bounded stand-in for the full word set.
+
+    crc32, not the built-in hash(): hash() of a str is salted per process, so
+    which k tokens are "smallest" changed on every run and the report was not
+    reproducible — two runs over identical data dropped 8,037 and 8,100
+    prompts (measured 2026-11-15). crc32 is weaker as a hash and stronger
+    here, because it is the same number every time.
+    """
+    hs = sorted({zlib.crc32(t.encode("utf-8", "replace")) for t in toks})
     return frozenset(hs[:_SKETCH_K])
 
 
@@ -325,9 +368,13 @@ def is_human_claude(entry):
         return False
     if entry.get("toolUseResult") is not None:
         return False
-    if entry.get("isMeta") or entry.get("isSidechain") or entry.get("isCompactSummary"):
+    if entry.get("isSidechain"):
         return False
     body = _text((entry.get("message") or {}).get("content")).strip()
+    if pageborne_question(body):
+        return True                   # glasses relay — a person typed this
+    if entry.get("isMeta") or entry.get("isCompactSummary"):
+        return False
     return bool(body) and not body.startswith(INJECTED_PREFIXES)
 
 
@@ -498,7 +545,7 @@ def scan(sources, human_only=True, drop_templated=True):
                     if drop_templated and human_only:
                         body = (_text((entry.get("message") or {}).get("content"))
                                 or _codex_text(entry.get("payload") or {}))
-                        toks = _tokens(body)
+                        toks = _tokens(pageborne_question(body) or body)
                         msgs.append((when, toks, _sketch(toks)))
                     else:
                         msgs.append((when, None, None))
