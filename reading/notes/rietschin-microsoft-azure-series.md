@@ -119,6 +119,11 @@ a positive sound by tying it to markets as the next natural extension. The
 difference is that, like market liquidity, it should be available to everyone
 and provided as a service. ⟨/M⟩
 
+**N10 — many positive-sum outcomes, so still collaborative (2026-11-17, in the
+performance-commons session, amending N4).** ⟨M⟩ There's not only one positive
+sum outcome or a clear objective function most of the time, so the process
+would still be collaborative. ⟨/M⟩
+
 ---
 
 ## The literature that answers each
@@ -150,6 +155,14 @@ and provided as a service. ⟨/M⟩
   The objection this answers has a literature: algorithmic management as a new
   terrain of control (Kellogg, Valentine & Christin, *Academy of Management
   Annals* 2020 — VERIFY; not on a shelf).
+- **N10 (a frontier, not a point).** The positive-sum outcomes form a set; which
+  one is taken is a bargaining question with no technically correct answer
+  (Nash, "The Bargaining Problem," *Econometrica* 1950; Arrow's impossibility
+  result — canonical-tier, VERIFY). The machine enumerates the frontier; the
+  parties select on it. This is also Matthew's answer to objection 2 below
+  (who defines the goals): no single objective is handed to anyone. Home:
+  V.3's computer-management block, joining V.5's negotiation thread and the
+  Hayek-criterion section's "takes preferences as given."
 - **N7 (stakes).** Forecasting tournaments score dated claims and stated
   confidence over many calls (Tetlock, *Expert Political Judgment* 2005 —
   VERIFY; not on a shelf); the outline's III.3 sealed-forecast practice
@@ -201,7 +214,8 @@ and provided as a service. ⟨/M⟩
 ## Text changes motivated
 
 - **Outline, applied 2026-11-17:** V.3 gains "the computer-management
-  objection, answered"; V.3a(e) gains "reputational liquidity" as the positive
+  objection, answered"; (including N10's amendment — the machine lays out the
+  set, the choice stays collaborative); V.3a(e) gains "reputational liquidity" as the positive
   name for the symmetric-surveillance stance; IV.4's tie-back gains the pointer
   (the audit precedent is reputational liquidity for firms).
 - **Main paper, STAGED — not applied; Matthew decides.** Site: §2.2.3 "What

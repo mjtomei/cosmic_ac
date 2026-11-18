@@ -1112,6 +1112,29 @@ ridiculous anymore. ⟨/M⟩ Grounded:
   shaped once it is read — in the case, by never claiming ownership of
   failing modules — so Goodhart applies to the ledger itself. Symmetry is the
   guard for both: the record covers whoever runs the machine.
+- **Not one solution, and no objective handed over (Matthew, 2026-11-17),
+  wording preserved:** ⟨M⟩ There's not only one positive-sum outcome or a
+  clear objective function most of the time, so **the process would still be
+  collaborative.** ⟨/M⟩ This amends "present the positive-sum solution" to its
+  working form: the machine lays out the *set* of positive-sum options and
+  what each costs whom; choosing among them stays with the people affected.
+  Three things follow. (1) It is the answer to the first of the two tests
+  above — "whoever defines the larger goals is where top-down control
+  re-enters" has no purchase if no one, the machine included, is ever handed
+  a single objective to optimize. (2) It matches the limit the
+  Hayek-criterion section already states: the criterion takes preferences as
+  given and calls objective-specification "a real and different problem";
+  this is where that problem goes — to a collaborative process, not to the
+  proposer. (3) It is standard economics rather than a concession: the
+  positive-sum outcomes form a frontier, not a point, and which point is
+  taken is a bargaining question with no technically correct answer (Nash's
+  bargaining problem, 1950; Arrow's impossibility result — canonical-tier,
+  VERIFY). So the division of labour is exact: *enumerating* the frontier is
+  the machine's work — the same instantaneous enumeration IV.4 gives it for
+  the honesty-versus-attractiveness space — and *selecting* on it is V.5's
+  negotiation, with the open record keeping the selection honest. The
+  machine widens what the parties can see and agree to; it does not settle
+  what they want.
 - Where it lands: the stake-and-settle half of this, and its name, are in
   V.3a(e) — **reputational liquidity**.
 
