@@ -230,23 +230,42 @@ would still be collaborative. ⟨/M⟩
   Every fact checked against the saved text; paraphrased, not quoted.
   Reference added. Layout: Table 2 moved one paragraph later so page 8 opens
   with a balanced band of text instead of a stub; pages 7–23 inspected.
-- **Main paper, STAGED — not applied; Matthew decides.** Site: §2.2.3 "What
-  unbinds it", after the paragraph ending "…also makes it legible." Proposed:
+- **Main paper, APPLIED 2026-11-17 (Matthew: "verify and put it in the
+  paper").** §2.2.3 "What unbinds it", new paragraph after "…also makes it
+  legible.":
 
   > The mechanism has a name worth borrowing from markets. Reputation today is
   > illiquid: it is priced per company rather than per person, and it updates
   > only when someone pays the cost of reading the record — a cost that exceeds
   > any one citizen's stake, which is why almost nobody pays it (Downs, 1957).
-  > In markets, liquidity is a service, supplied for the price of immediacy by
-  > whoever stands ready to trade (Demsetz, QJE 1968). An agent in every pocket,
-  > reading on its owner's behalf, is the first supplier of that service for
-  > reputation. *Reputational liquidity* is also what separates this from a
-  > panopticon: it is available to everyone, it covers whoever runs the
-  > machine, and it is supplied competitively rather than held by one watcher.
+  > In markets, liquidity is a service: the spread between bid and ask is the
+  > price of immediacy, paid to whoever stands ready to trade (Demsetz, QJE
+  > 1968). An agent in every pocket, reading on its owner's behalf, is the
+  > first supplier of that service for reputation. *Reputational liquidity* is
+  > also what separates this from a panopticon: it is available to everyone,
+  > it covers whoever runs the machine, and it is supplied competitively rather
+  > than held by one watcher.
 
-  Why staged rather than applied: Downs and Demsetz are placed from model
-  knowledge and need the verify-before-entry pass; the paragraph changes
-  pagination (rebuild + full-page QA); and the Rietschin case itself should not
-  enter the paper as fact — if an example is wanted there, the ProPublica
-  escort episode is the citable one (control without comprehension), with the
-  series as "one insider's account."
+  Both citations web-verified the same day (Demsetz, "The Cost of
+  Transacting," QJE 82(1):33–53, 1968 — the spread as the price of immediacy;
+  Downs, *An Economic Theory of Democracy*, 1957 — rational ignorance) and
+  added to the references. Rebuilt; pages 7–12 and the reference pages
+  inspected, the rest unchanged from the prior build.
+
+- **Main paper, STAGED — not applied; Matthew decides: the escort episode as
+  control without comprehension.** Site: §2.2.2, the paragraph beginning "The
+  same deficit sets what leaders measure," after the sentence ending "…the
+  least legible to the hierarchy above them." Proposed:
+
+  > The limiting case is on the public record: to satisfy a rule barring
+  > foreign nationals from Defense Department cloud systems, Microsoft had
+  > U.S.-based "digital escorts" enter commands dictated by engineers abroad,
+  > commands the escorts often lacked the expertise to evaluate (Dudley,
+  > ProPublica 2025). The rule was kept and nothing was controlled, because
+  > control requires understanding and the understanding sat elsewhere.
+
+  Source verified 2026-11-17: Renee Dudley, "A Little-Known Microsoft Program
+  Could Expose the Defense Department to Chinese Hackers," ProPublica, 15 July
+  2025; Microsoft ended the practice for Defense systems within days and the
+  Pentagon later barred it. This one has independent standing — it does not
+  rest on the Rietschin series.

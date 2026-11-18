@@ -1588,8 +1588,10 @@ rather than asserted:
   depth and resiliency (Kyle, *Econometrica* 1985). They carry over exactly.
   *Tightness*: a small gap between what someone did and what they are known
   for. *Depth*: one unverified accusation does not move the price.
-  *Resiliency*: standing recovers when the record corrects. (Canonical-tier
-  from model knowledge — VERIFY; neither is on a shelf.)
+  *Resiliency*: standing recovers when the record corrects. (Demsetz
+  web-verified 2026-11-17 and now cited in the main paper's §2.2.3; Kyle
+  still canonical-tier from model knowledge — VERIFY; neither is on a
+  shelf.)
 - **This inverts the shaming-machine objection.** Mobs are what *illiquid*
   reputation looks like — rare, large, poorly informed price jumps in a thin
   market. Liquidity is the opposite condition: continuous, small, informed
@@ -1597,7 +1599,8 @@ rather than asserted:
 - **Why the market is thin today.** Prices cannot fully reflect information
   that is costly to acquire (Grossman & Stiglitz, *AER* 1980 — the same
   Grossman as IV.4's unraveling), and for a citizen the cost of knowing
-  exceeds the stake, so almost nobody looks (rational ignorance, Downs 1957):
+  exceeds the stake, so almost nobody looks (rational ignorance, Downs 1957 —
+  web-verified 2026-11-17, in the main paper):
   that cost *is* the spread. And the instrument is coarse — reputation
   attaches to tradeable names, firms, not to the people inside them (Tadelis,
   *AER* 1999; his 2016 survey is on the trustworthy-firm shelf). The case
