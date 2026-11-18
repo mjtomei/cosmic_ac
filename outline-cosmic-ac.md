@@ -1613,6 +1613,34 @@ rather than asserted:
   in every pocket, reading on its owner's behalf, takes the cost of attention
   toward zero. That is the surveillance stance's "newly unconstrained software
   development" clause again, as the supply side of a market.
+- **The market maker has had a name since 1968: OLIVER (Matthew,
+  2026-11-17), wording preserved:** ⟨M⟩ OLIVER, from another paper we
+  recently read… **is the concept of the agent that is providing the
+  liquidity service** like we described in the Substack article session. ⟨/M⟩
+  Licklider & Taylor, "The Computer as a Communication Device" (*Science and
+  Technology*, April 1968; read on the glasses 2026-11-13/14, notes in
+  `reading/notes/licklider-taylor-1968.md`): each person's dealings with the
+  on-line community are mediated by a program that "acts on behalf of its
+  principal," handles what does not need the person's attention, and knows
+  their value structure — the name credits Oliver Selfridge. So the supply
+  side of reputational liquidity is not an invention of this paper; it is
+  the 1968 agent, now buildable, pointed at one more job: reading the public
+  record on its owner's behalf. Two things the same paper adds, both
+  load-bearing here. *The fork*: its closing question is whether being on
+  line will be "a privilege or a right," with the warning that favouring one
+  segment widens the gap in intellectual opportunity — which is ⟨M⟩'s
+  "available to everyone," stated as the condition fifty-eight years early.
+  *The hazard*: the same OLIVER is described as buffering its owner from a
+  demanding world and knowing who is prestigious in their eyes — a
+  manufactured world offered as a service. That is the courtier problem made
+  universal, and it is the same agent: an OLIVER that only flatters is a
+  market maker quoting its owner the price they want to hear. The guard is
+  the one already carried — symmetry and an open record the agent can be
+  checked against — and it joins V.3d: the interface that shapes every bit
+  that reaches us must metabolize, not merely filter. (From the session,
+  carried: the paper stops at each person's OLIVER serving its principal; it
+  does not develop OLIVERs dealing with one another, which is the step the
+  liquidity service needs.)
 - **Stakes, symmetric — the half that makes it a market rather than a
   gallery.** ⟨M⟩ You would have the executive having to stake a piece of
   their reputation, which is the problem with the system today: they don't
