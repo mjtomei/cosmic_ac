@@ -218,6 +218,18 @@ would still be collaborative. ⟨/M⟩
   set, the choice stays collaborative); V.3a(e) gains "reputational liquidity" as the positive
   name for the symmetric-surveillance stance; IV.4's tie-back gains the pointer
   (the audit precedent is reputational liquidity for firms).
+- **Main paper, APPLIED 2026-11-17 (Matthew: "the article is very related to
+  ours… the studies we cite about executive behavior against company
+  performance… we should cite it there").** §2.2.2, in the executive-behavior
+  paragraph, after "the under-provision above, written into executive
+  behavior": one sentence giving the account as the inside view of what those
+  studies measure from outside — quality reports kept glowing by unclaimed
+  crash ownership, public statements of shipped work against none of 64 items
+  complete, unanswered warnings to the chief executive and board, dismissal —
+  cited "(Rietschin, 2026 — one participant's self-published account)."
+  Every fact checked against the saved text; paraphrased, not quoted.
+  Reference added. Layout: Table 2 moved one paragraph later so page 8 opens
+  with a balanced band of text instead of a stub; pages 7–23 inspected.
 - **Main paper, STAGED — not applied; Matthew decides.** Site: §2.2.3 "What
   unbinds it", after the paragraph ending "…also makes it legible." Proposed:
 
