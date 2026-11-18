@@ -964,6 +964,9 @@ signaling.** ⟨/M⟩ Grounded:
   scheduler *demands* openness to optimize; the audit precedent shows the
   market already *sells* openness as credibility; machine intelligence
   collapses the price. Obligatory from both ends.
+- Named 2026-11-17: the audit is **reputational liquidity** for firms — the
+  same service V.3a(e) extends to the person and the claim (Matthew's term;
+  definition and its market-microstructure grounding there).
 
 ---
 
@@ -1027,6 +1030,90 @@ argument does not depend on it. Continuing: education becomes free to anyone jud
 noisy contributions; models already serve this role where intentions are clean and
 data is available). *(His outline; [IMAGINED] with real anchors — VERIFY Wenfeng
 transcript, tinygrad/DAO governance examples. ⟨indirect⟩)*
+
+**The computer-management objection, answered (Matthew, 2026-11-16 — dictated
+while reading Rietschin's Azure series; speech-to-text cleaned, reconstructions
+bracketed; full turns in `reading/notes/rietschin-microsoft-azure-series.md`).**
+The objection every reader brings to "machine management" is that it means
+top-down control by algorithm — the scoring system, the planner, the boss that
+never sleeps. His answer is that the machine is relied on for two narrow things
+and neither is deciding: ⟨M⟩ The only thing you're [relying] on the computer for
+is to present the positive-sum solution, and then you just expose all the data
+to everyone. So if you assume that the computer's presented a positive-sum
+solution then there's no fear, because everybody just has to work on that
+together; if they don't, you know they're a bad actor. ⟨/M⟩ And on freedom:
+⟨M⟩ This isn't that they don't have freedom… you're allowed to give people
+leeway. If somebody has a good track record, they can say, "I know the numbers
+might not support this, but give me a chance." And a computer can account for
+that. **It's not a top-down control kind of thing. It's just an observability
+and verification type of thing.** ⟨/M⟩ The conjecture underneath, his words:
+failures of this kind happen because people are ⟨M⟩ too burdened or too lazy
+[or] too stupid to come up with the positive-sum solution, but the positive-sum
+solution almost always [exists] ⟨/M⟩ — and ⟨M⟩ the conjecture is that system is
+now something which is visible; it's something which isn't at least completely
+ridiculous anymore. ⟨/M⟩ Grounded:
+
+- **Why so narrow a role is enough.** Checking a proposal is cheaper than
+  finding one, and whether a proposal is positive-sum is *locally* checkable:
+  each party tests it against its own interests, which is exactly the
+  dispersed knowledge Hayek said no centre can hold. The proposer needs the
+  global search; the verification stays distributed. This is the
+  Hayek-criterion section's answer to the centralization prediction, stated
+  as a design: Brynjolfsson & Hitzig have AI make local knowledge alienable
+  *to headquarters*, Goldfarb answers that it alienates *downward*, and here
+  it is alienable **to everyone**, with the proposer acquiring no residual
+  control rights. Catalini, Hui & Wu's verification bound is the standing
+  constraint on it; the algorithmic-management literature is the objection's
+  published form (Kellogg, Valentine & Christin, *Academy of Management
+  Annals* 2020 — VERIFY; not on a shelf).
+- **The worked case — carried with its standing.** Rietschin's six-part
+  account of Azure's node-management stack is one terminated engineer's
+  self-published testimony, with no company response found: an illustration
+  of the mechanism, never a finding. In it, a positive-sum fix existed, was
+  written up and sent up the chain to the CEO and the board, and lost; a plan
+  whose infeasibility was arithmetic on a spec sheet survived because the
+  doubt was deferred to juniors and stayed in the room. ⟨M⟩ The only reason
+  it wasn't positive-sum was because of the closed nature of the
+  organization… there were people in charge who were able to pretend, to
+  people who weren't able to verify. ⟨/M⟩ The blockers' payoff was a
+  *concealment rent* — IV.4's transition path in miniature: remove the
+  concealment and the fix stops being a loss for anyone with a veto. And his
+  picture of the machine's part: ⟨M⟩ it would ask all the questions about
+  feasibility and cost. It would even do some preliminary studies itself…
+  and then when that data is present[ed] to the non-engineers they would be
+  forced to admit that the plan was ridiculous. ⟨/M⟩ The study gets done on
+  day one and cannot stay in the room.
+- **Control without comprehension is ceremony.** The independently reported
+  half of the same story (ProPublica's 2025 "digital escorts" investigation,
+  Dudley — titles VERIFY): cleared workers typed commands into government
+  systems on the direction of engineers abroad, commands they could not
+  evaluate. The rule was satisfied and nothing was controlled, because
+  control needs understanding and the understanding sat elsewhere. That is
+  human-in-the-loop oversight of machine intelligence in advance, and it is
+  where his reframing starts: ⟨M⟩ computer systems getting too complicated
+  for full top-down control by the government… I don't think [that is an
+  irreconcilable difference], because the government is already in
+  interactions with many things that they can't fully top-down control… the
+  computers have to have some higher degree of sovereignty and then they
+  have to be treated with the same methods of interaction. It's not that you
+  have no control, but the way that you interact with something that has
+  inalienable rights is through mutual benefit rather than just fully trying
+  to control every aspect. ⟨/M⟩ (Joins V.5 and the artificial-persons line.
+  Carried from the session, honestly: "cannot be fully controlled" and "has
+  inalienable rights" are separate claims and the case supports only the
+  first; and the case's own author argues the opposite remedy — make the
+  system legible again.)
+- **Two tests the design has to pass** (the session's, kept as constraints).
+  Would it have backed the dissenter *before* the outcome was known? The
+  official goal was the doomed plan, so a system that measures conformity to
+  stated goals sides with the wrong party — it has to weigh arguments, and
+  whoever defines "larger goals" is where top-down control re-enters (the
+  paper's own "whoever runs the loop owns the objective"). And the record is
+  shaped once it is read — in the case, by never claiming ownership of
+  failing modules — so Goodhart applies to the ledger itself. Symmetry is the
+  guard for both: the record covers whoever runs the machine.
+- Where it lands: the stake-and-settle half of this, and its name, are in
+  V.3a(e) — **reputational liquidity**.
 
 **V.3a Partisanship, alignment, and the last strategy left (Matthew, 2026-08-05).**
 Prompted by Teles saying his new policy school needs help reducing partisanship
@@ -1453,6 +1540,98 @@ structure will report the ugly parts too. The claim survives in its honest form:
 counsel replaces the lie's function only as fast as the world it reports on is
 actually being made worth reporting — which is one more reason the paper's
 constructive program and this section are one argument, not two.
+
+**Reputational liquidity — the positive name for what the panopticon is not
+(Matthew, 2026-11-16/17).** The stance above needs a name that says what it
+*builds*, and he has one. From the Rietschin session: ⟨M⟩ What's the real
+punishment and what's the limit on the punishment today? The information is out
+here on the internet. Why aren't those executives punished? It's because
+**there's not enough manpower to provide liquidity of reputation** in that way.
+Now, that's another thing that's changing massively. What we have now is
+everyone has access on their phone [to] an agent; agents act in a person's
+interest. Agents can act as a societal activist for all the citizens. So
+imagine what would happen if every citizen of the United States was maximally
+concerned with whether Microsoft was properly run. ⟨/M⟩ And the name, with its
+purpose: ⟨M⟩ "Reputational liquidity"… is a great way to capture what
+differentiates what we are talking about from panopticon-like ideas and give it
+a positive sound by tying it to markets as the next natural extension. **The
+difference is that, like market liquidity, it should be available to everyone
+and provided as a service.** ⟨/M⟩ Built on the published account of liquidity
+rather than asserted:
+
+- **Liquidity is already defined as a service, with measurable dimensions.**
+  The bid–ask spread is the price of immediacy, supplied by whoever stands
+  ready to trade (Demsetz, *QJE* 1968); its three dimensions are tightness,
+  depth and resiliency (Kyle, *Econometrica* 1985). They carry over exactly.
+  *Tightness*: a small gap between what someone did and what they are known
+  for. *Depth*: one unverified accusation does not move the price.
+  *Resiliency*: standing recovers when the record corrects. (Canonical-tier
+  from model knowledge — VERIFY; neither is on a shelf.)
+- **This inverts the shaming-machine objection.** Mobs are what *illiquid*
+  reputation looks like — rare, large, poorly informed price jumps in a thin
+  market. Liquidity is the opposite condition: continuous, small, informed
+  updates, with depth against rumour and recovery after error.
+- **Why the market is thin today.** Prices cannot fully reflect information
+  that is costly to acquire (Grossman & Stiglitz, *AER* 1980 — the same
+  Grossman as IV.4's unraveling), and for a citizen the cost of knowing
+  exceeds the stake, so almost nobody looks (rational ignorance, Downs 1957):
+  that cost *is* the spread. And the instrument is coarse — reputation
+  attaches to tradeable names, firms, not to the people inside them (Tadelis,
+  *AER* 1999; his 2016 survey is on the trustworthy-firm shelf). The case
+  shows the coarseness: by its author's account the cost landed on the
+  company's share price and its largest customer, and on no individual who
+  made the calls. The managerial labour market is supposed to do this
+  settling-up already (Fama, *JPE* 1980; Holmström's career concerns); it
+  fails where the signal never leaves the building. (All VERIFY.)
+- **What changes is the supply of market-making.** ⟨M⟩'s "manpower": an agent
+  in every pocket, reading on its owner's behalf, takes the cost of attention
+  toward zero. That is the surveillance stance's "newly unconstrained software
+  development" clause again, as the supply side of a market.
+- **Stakes, symmetric — the half that makes it a market rather than a
+  gallery.** ⟨M⟩ You would have the executive having to stake a piece of
+  their reputation, which is the problem with the system today: they don't
+  have to stake a piece of their reputation on their claims… you would have
+  this lower-level employee speaking out and staking his employment on his
+  claim… Then the executive would have to stake something in return, and then
+  you'd see at the end of the project. ⟨/M⟩ Today only the dissenter stakes
+  (whistleblowing employees bear the career cost: Dyck, Morse & Zingales,
+  *J. Finance* 2010 — VERIFY). Design requirements the case supplies: claims
+  fixed at the start with a date and a measurable outcome (projects rarely
+  end cleanly — this one was abandoned and renamed); the stake follows the
+  person; stated confidence is scored, so "sixty percent" and wrong is not
+  "certain" and wrong; and judgment is a record over many calls, not one
+  verdict (Tetlock — VERIFY). III.3's sealed forecasts are the same
+  instrument already in the outline.
+- **The line against the panopticon, in market terms.** Three properties, all
+  ⟨M⟩'s: *available to everyone* (a market in which one party sees the order
+  book is not liquid, it is front-run — the panopticon's asymmetry, and
+  parallel construction's); *symmetric* (it covers whoever runs the machine —
+  Brin); *provided as a service* (supplied competitively, by providers who
+  hold no position in what they price — the Currency essay's non-participant
+  relayer is a market maker's neutrality requirement).
+- **Relation to IV.4.** The statutory audit is reputational liquidity for
+  firms, in force since the 1930s; Grossman–Milgrom unraveling is why it
+  clears. This extends the same instrument's resolution — from the firm to
+  the person and the claim — and cuts its price.
+- **Carried objections.** *Verification before attention*: a hundred million
+  attentive agents without access to the record amplify an accusation, they
+  do not test it — the open-data half comes first. *Manipulation*: thin and
+  thick markets alike are spoofed; the analogues are astroturf and Sybil
+  identities, so the service needs identity (the Currency essay's
+  soul-as-behavioural-posterior), and liquidity is known to vanish under
+  stress exactly when it is wanted. *The record is shaped once it is read*
+  (Goodhart). *Who sets the objective* (V.3's two tests). *Legibility is not
+  neutral* — the state-legibility critique (Scott, *Seeing Like a State* —
+  VERIFY; not on a shelf) applies unless the symmetry holds. *Scope*: the
+  cases are all delegated authority — executives, officials — where the
+  principal already has a claim on the information; that is where it starts
+  and where it is strongest (my note, not a limit he set). One lever exists
+  now: pass-through voting of index-held shares, which an agent could
+  exercise for its owner (VERIFY the programmes).
+- **The term.** Prior uses are unrelated and finance-side (a structured-finance
+  phrase for a sponsor's implicit backstop; studies of reputation's effect on
+  a stock's liquidity); none found in this sense, searched 2026-11-17. Stated
+  once; the concept stands on Demsetz and Kyle.
 
 **V.3b The trustworthy firm — deploying preference-knowing intelligence without
 eroding freedom (Matthew, 2026-07-30).** **Cross-project join (2026-08-19): the pm
