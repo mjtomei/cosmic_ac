@@ -252,8 +252,8 @@ would still be collaborative. ⟨/M⟩
   added to the references. Rebuilt; pages 7–12 and the reference pages
   inspected, the rest unchanged from the prior build.
 
-- **Main paper, STAGED — not applied; Matthew decides: the escort episode as
-  control without comprehension.** Site: §2.2.2, the paragraph beginning "The
+- **Main paper, APPLIED 2026-11-17 (Matthew: "Agreed on the escorts
+  paragraph"): the escort episode as control without comprehension.** Site: §2.2.2, the paragraph beginning "The
   same deficit sets what leaders measure," after the sentence ending "…the
   least legible to the hierarchy above them." Proposed:
 
