@@ -482,7 +482,7 @@ single factor in Byrnes's decomposition, then progress is substantially
 that the endogenous-pop argument says causes the break — a negative feedback the
 argument should acknowledge rather than a clean runaway.
 
-## Usage evidence — the copy channel, partly measured (2026-09-23)
+## Usage evidence — the copy channel, partly measured (2026-09-23; Airbnb added 2026-11-18)
 
 Two gauge readings Matthew flagged (X posts), traced to their primaries. The
 posts' own framing is excluded per the register rule (effects, not motives);
@@ -538,6 +538,57 @@ narrow enterprise tasks from the frontier — an enterprise datapoint for
 mission/capitalization contradiction stated by a competitor. *Limits:* a
 customer testimonial at the vendor's own conference; one task; the 48-hour and
 95% figures are unaudited. Gauge reading, cite lightly, never load-bearing.
+
+**Airbnb, "Frontier quality at 1% of the cost: a production benchmark of LLM
+classifiers"** (Clay Gibson & Adel Elmalaha, Airbnb Engineering & Data Science,
+airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers/;
+undated on the page — announced by @AirbnbEng 2026-11-09, status
+2119837710387200317; prices "as of October 2026"). Flagged by Matthew via
+Ahmad Osman's clip from his AIE Code talk "What Runs Where" (@TheAhmadOsman,
+2026-11-18, status 2123163447785639956: "AirBnB got frontier intelligence
+quality from a 2B model for 1% of the cost"; 90-second clip, not transcribed —
+the blog post is the source). Verbatim from the post:
+- Task: "a production classifier that screens content for violations of
+  Airbnb's policy on pricing and payment transparency"; it "gates publication
+  in real time"; "a score must return within 200ms."
+- Model and result: **"Fine-tuning Gemma4-E2B on hundreds of thousands of
+  domain-specific examples lifts its F1 from 0.563 to 0.902"**, "on par with
+  the best proprietary models," "while median latency stays at 35ms"; p99
+  "about 85ms." Frontier APIs (GPT-6.1 Sol, Claude Sonnet 5.5, low-thinking)
+  "have a median latency of about 900ms and a p99 of multiple seconds." A
+  detailed 2,700-word prompt lets the proprietary models "gain one to three
+  points and roughly match the fine-tuned classifier, albeit at much higher
+  latency."
+- Cost: **"At thousands of RPM, the frontier models using the concise prompt
+  cost two orders of magnitude more than a single self-hosted GPU"**;
+  "Proprietary models only win at low traffic: below roughly 15 to 30 RPM,
+  Claude Sonnet 5.5 and GPT-6.1 Sol are cheaper than a dedicated GPU." Basis:
+  cloud rental of one RTX Pro 6000; API tokens at list rates; a 71% cache-hit
+  assumption the authors say "favors the hosted models."
+- Scope, in their words: "This classifier is just one example, but the same
+  tradeoffs have held across other models we've fine-tuned"; "For low-volume
+  tasks, or tasks that change week-to-week, a frontier model behind a good
+  prompt is often the right call."
+- Model size: Google's Gemma 4 model card gives E2B as "2.3B effective (5.1B
+  with embeddings)" — say "2B effective," not "2B."
+*What it evidences:* the fine-tune channel with a production benchmark behind
+it — open weights plus the customer's own data replace the frontier API at
+volume, and the post locates the crossover (tens of requests per minute). That
+is the rent-location claim at the task level: the frontier's rent is
+collectable only in the low-volume, fast-changing regime; at scale the
+customer owns the means of production (Karp's line, now with Airbnb's
+numbers). Pairs with Vercel (usage share) and L3Harris (testimonial) above.
+*Limits:* one classifier, a single company's benchmark with its own cost
+assumptions (stated, and tilted toward the hosted models to their credit);
+self-hosted on a datacenter GPU, so "local" in the ownership sense, not
+on-device; **the labeling method is not stated** — if the training labels
+came from a frontier model, this is distillation through the API sale (§6
+(j)), and that is the question to ask before the paper leans on it.
+*Shelf candidate, unverified beyond the arXiv page:* Dennis, Patil, Shabahang
+& Guo, "Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at
+Two Orders of Magnitude Less Cost," arXiv:2605.22502 (21 May 2026, v1) — the
+same channel generalized from classifiers to procedures ("subterranean
+agent"); the abstract carries no numbers, so read before citing.
 
 ## Flags
 

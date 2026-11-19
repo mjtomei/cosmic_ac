@@ -513,6 +513,19 @@ point, and Karp's "why are [LLMs] charging for tokens if it's so valuable?" is
 (k)'s contradiction voiced by a competitor. Both are gauge readings (vendor
 venue, unaudited); the Vercel index is citable as data with its limits stated.
 
+*Added 2026-11-18:* Airbnb's production benchmark (Gibson & Elmalaha,
+airbnb.tech, Nov 2026) gives the fine-tune channel its first published
+numbers: a fine-tuned Gemma4-E2B (2B effective) goes from F1 0.563 to 0.902,
+"on par with the best proprietary models," at 35ms median versus ~900ms for
+GPT-6.1 Sol / Claude Sonnet 5.5, and at thousands of requests per minute the
+frontier APIs "cost two orders of magnitude more than a single self-hosted
+GPU"; the frontier is cheaper only "below roughly 15 to 30 RPM." This is the
+rent-location claim at the task level — the frontier's rent is collectable in
+the low-volume, fast-changing regime and not at scale — and it upgrades (b)'s
+enterprise leg from testimonial to benchmark. One classifier; labeling method
+unstated (if frontier-labeled, it is (j)'s distillation-through-the-API-sale).
+Quotes and limits in `NONRIVALRY-ANCHORS.md` ("Usage evidence").
+
 **Decision asked:** accept (a)–(c), (f), (g), (h), (j), (k), (l) into §§1/3/4/6; route
 (d)–(e) to their threads now or hold everything until deal terms make (a)
 assertable.
