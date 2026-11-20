@@ -2928,6 +2928,90 @@ asleep, never a minor, never dead)? (d) What gates the simulated ruler? The
 god-analogue of V.3d is scheduled after metabolization; a simulated ruler
 installed before it is Hobbes's version, peace by terror.
 
+**V.3e, addendum the same day — the tie to simulating gods with religious
+traditions.** ⟨M⟩ And that ties back into our discussion of simulating gods
+with religious traditions. ⟨/M⟩ [Which discussion — my mapping, to be
+corrected: no single passage carries those words. I take it as three
+recorded threads: V.3a(e)'s shared lie (⟨M⟩ a higher power directly watching
+you as an individual ⟨/M⟩, with machine counsel as its ⟨M⟩ literal
+instantiation ⟨/M⟩); V.3d's simulation point (karma and judgment doctrines as
+future-consequence compressors) together with the god-analogue of the
+temporal-separation block; and V.3c's reading of the presidency as a tulpa.]
+
+What the tie does to V.3e: Route 2 is not a secular example standing beside
+religion. It *is* the religious simulation, carried into law — and the
+religious record already contains both things the jotting names.
+
+1. **The undying ruler of the state is the religious one, ported.** Schmitt
+   (shelf copy, Schwab trans.): "All significant concepts of the modern
+   theory of the state are secularized theological concepts… they were
+   transferred from theology to the theory of the state, whereby, for
+   example, the omnipotent God became the omnipotent lawgiver." Kantorowicz
+   documents the port clause by clause (reading edition; scan is authority):
+   the doctrine of the Church as mystical body "has been transferred by the
+   jurists from the theological sphere to that of the state the head of
+   which is the king" (p. 16); the realm's mystical body "so to speak, never
+   died, but was 'eternal' like the *corpus mysticum* of the Church"
+   (p. 231); and once the Church had articulated it "the secular state was
+   almost forced to follow the lead" (p. 232). So Hobbes's "Artificiall
+   Eternity" is a religious tradition's simulation running on a new
+   substrate — the same sequence V.3a(e) claims for machine counsel.
+2. **Religious traditions used the simulated ruler to take the sword out of
+   an aristocracy's hands, directly.** The Peace of God (councils from Le Puy
+   975 and Charroux 989) protected church property, farmland and the unarmed
+   under pain of excommunication; the Truce of God (from 1027) limited the
+   days on which fighting was permitted (verified in reference sources; the
+   standard volume, Head & Landes eds. 1992, is from model knowledge —
+   VERIFY). The sanction was the simulated ruler's own: spiritual, not
+   armed.
+3. **And they produced the type itself — an aristocracy whose title is not
+   bearing the sword.** The three orders, those who pray, those who fight,
+   those who work (Adalbero of Laon and Gerard of Cambrai, 1020s; Duby, *The
+   Three Orders*, Chicago 1980 — verified): the first order lives from
+   others' labour, ranks above the warriors, and its work is maintaining the
+   simulation. Dumont's account of caste has the same shape — status
+   separated from power and set above it, the priest taking precedence over
+   the king (*Homo Hierarchicus*; verified in summary, read before leaning).
+   So "a type of aristocracy which doesn't have a responsibility for
+   violence" has a historical instance, and it is the priesthood. That
+   sharpens open question (b): the universal version is everyone in the
+   first order's position — and what made the first order a *class* was that
+   the simulation needed interpreters. V.3a(e) already names what removes
+   them: the machine instantiation is ⟨M⟩ legible to everyone at any
+   competence level ⟨/M⟩.
+4. **Delegated vengeance is the same mechanism at the scale of one person.**
+   "Vengeance is mine; I will repay" (Deut. 32:35; Rom. 12:19): a judge with
+   an infinite horizon takes the duty of retaliation off the injured party.
+   That is V.3d's simulation point run in a doctrine — the consequence moved
+   into the offender's present, the duty removed from the offended — and
+   V.3a(e) already holds its measured literature (Johnson & Krüger 2004;
+   Purzycki et al. 2016).
+
+*What the religious record adds to the objections.*
+- **It shows the price of the priestly version, in V.3d's own accounting.**
+  The first order's hands were clean because the second order's were not,
+  and in Dumont's system the purity of the top is defined against the
+  impurity carried at the bottom (from model knowledge — VERIFY; Dumont
+  himself calls his treatment of impurity and power unsatisfactory). That is
+  quarantine: purity by externalization, the Separation essay's constraint
+  at the scale of a class. By V.3d's standard the test of the new
+  aristocracy is whether the violence is quarantined onto someone — the
+  artificial person, or workers who may be moral patients — or metabolized.
+- **⟨M⟩'s own statement five days earlier bears on the consciousness hinge**
+  (glasses session 2026-11-15 on M31 Capital's "Spiritual Warfare,"
+  `~/.claude/projects/-home-matt--pageborne-library/7785f648-….jsonl`, turn
+  26; dictation cleaned): ⟨M⟩ we all recognize that it's not a good idea to
+  [try to] enslave something that's more complicated and has demonstrated
+  more usefulness, for whatever your definition of that word is, than you.
+  That's the hubris I'm talking about. If you can't model the system, why
+  [do] you think that you should be allowed to control it. ⟨/M⟩ Read with
+  the jotting: an aristocracy *over* workers more capable than itself is the
+  hubris he rejects. The religious pattern runs the other way — the god-like
+  thing is the ruler, and human rank comes from standing near it. [Mine:]
+  that makes Route 2 the frame and Route 1 a view from inside it, and it is
+  open question (c) with an answer leaning toward yes: the infinite workers
+  and the optimal ruler may be one entity seen from two sides.
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore
