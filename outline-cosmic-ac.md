@@ -2931,13 +2931,29 @@ installed before it is Hobbes's version, peace by terror.
 
 **V.3e, addendum the same day — the tie to simulating gods with religious
 traditions.** ⟨M⟩ And that ties back into our discussion of simulating gods
-with religious traditions. ⟨/M⟩ [Which discussion — my mapping, to be
-corrected: no single passage carries those words. I take it as three
-recorded threads: V.3a(e)'s shared lie (⟨M⟩ a higher power directly watching
-you as an individual ⟨/M⟩, with machine counsel as its ⟨M⟩ literal
-instantiation ⟨/M⟩); V.3d's simulation point (karma and judgment doctrines as
-future-consequence compressors) together with the god-analogue of the
-temporal-separation block; and V.3c's reading of the presidency as a tulpa.]
+with religious traditions. ⟨/M⟩ [Which discussion — settled by Matthew, 2026-11-20: ⟨M⟩ an earlier one
+from this directory, the ones you found, and the coherence paper ⟨/M⟩ (and
+*not* the 2026-11-15 glasses session, whose statements are quoted further
+down only for what they say). So four sources:
+(i) **this directory, 2026-07-30** — ⟨M⟩ religion being a tool for iterating
+on people's utility functions ⟨/M⟩, which became the engineered-utility
+thread (religion and morality as humanity's prior deliberate preference
+engineering; `reading/notes/samuelson-1954.md`, note 3) and I.3's "it is the
+project of religions";
+(ii) V.3a(e)'s shared lie — ⟨M⟩ a higher power directly watching you as an
+individual ⟨/M⟩, with machine counsel as its ⟨M⟩ literal instantiation ⟨/M⟩;
+(iii) V.3d's simulation point (karma and judgment doctrines as
+future-consequence compressors) with the god-analogue of the
+temporal-separation block, and V.3c's presidency-as-tulpa;
+(iv) **the coherence paper, §6** (`~/coherence/docs/coherence-and-machine-minds.md`),
+which states the frame outright: "Superintelligence is not coming; it is
+here, and has been for a long time. A civilization is one, a religion is
+one, a state, a market, a corporation"; "the gods we have actually imagined,
+and half-built as civilizations and institutions, are *immanent* — they work
+through the world rather than replace it" (§6.2); and "among such minds, age
+is rank: the surviving religions have passed through more filtering than any
+structure humanity carries, and the most-filtered converged on restraint"
+(§6.6).]
 
 What the tie does to V.3e: Route 2 is not a secular example standing beside
 religion. It *is* the religious simulation, carried into law — and the
@@ -3013,6 +3029,57 @@ religious record already contains both things the jotting names.
   open question (c) with an answer leaning toward yes: the infinite workers
   and the optimal ruler may be one entity seen from two sides. (Superseded the same day:
   ⟨M⟩ keeps the two roles apart — see the goal form below.)
+
+**V.3e and the coherence paper — the skeleton was already there (Matthew,
+2026-11-20: the hubris point ⟨M⟩ ties back to the coherence paper as
+well ⟨/M⟩; so does the god-simulation frame, above).** Read against V.3e,
+coherence §4 and §6 hold each of its moving parts; V.3e gives them a
+political shape. Cite as the companion work, with its own flag (internally
+reviewed only).
+- **Route 1's oldest anchor is already cited there, verified verbatim.** §4
+  sets Aristotle's slave beside the self-moving tool — if "the shuttle would
+  weave … without a hand to guide them," no one would need slaves
+  (*Politics* I.4, 1253b33–1254a1; checked against three editions in the
+  coherence citation review) — and adds the line that makes infinite workers
+  plausible as a *wanted* arrangement: "A thing that can spin up unlimited
+  copies of itself at no cost it can identify may well prefer to take on all
+  the work there is."
+- **The consciousness hinge is stated there in one sentence.** "To subjugate
+  an isomorph is to manufacture the precedent for your own subjugation — the
+  automaton Aristotle cast as slavery's end becoming, once itself an
+  isomorph, its return." That is V.3e's hinge exactly: the machine that ends
+  the need for unfree labour brings it back if it is itself the kind of
+  thing that can be unfree. With Simondon (1958) and Hegel's bondsman as the
+  paper's own support, and its narrower certain worry: "enacting a
+  master-slave dynamic reinforces that dynamic in wider contexts."
+- **The hubris point.** §6.1: a mind that models us better than we model
+  ourselves "is regulated by us only where it consents to be"; §4: "machines
+  revise their information-processing faster than humans revise theirs, so
+  the dynamic humans set now is the one most likely to be turned around
+  later"; §6.6: "the hubris cuts both ways. Some builders borrow the nouns —
+  *summoning demons*, *building gods* — while skipping the practice that
+  earned them." The 2026-11-15 statement quoted above is the same position
+  in conversation. Consequence already drawn in the goal form: the capable
+  system is not in the peasant seat.
+- **The peasant seat's condition has a coherence reading.** §6.2: "Wanting
+  is a form of lack… Every intelligence that still *does* anything is, like
+  the rest, a society." Machines with ⟨M⟩ no desire ⟨/M⟩ are, on that account,
+  the ones that do nothing unprompted — instruments. And §4 warns against
+  the opposite mistake too: insisting "that any instance of assistance by
+  them is akin to slavery… is again making the same mistake in the opposite
+  direction," with the working standard being obligations to "partial
+  subgraph matches." That is a better statement of what has to be checked
+  than "conscious or not."
+- **The ruler seat is §6.2–6.3.** "The colossus is a special effect. What is
+  real is the society of powers, and it is already here." The singleton is
+  "the wrong fear"; what exists and what scales is a plurality — which is
+  ⟨M⟩'s *distributed* computer, and the paper's reason AI governance need
+  not be feared is the reason given there. Its discipline carries too
+  (§6.4): keep the plurality real, hold power to account where you touch
+  it — the noble's check, already written.
+- **And the verdict's sentence is Route 2 in miniature** (§6.6): "replacing
+  skyhooks with cranes… trading the powers we once hung above ourselves for
+  mechanisms we can build from below."
 
 **V.3e — the goal form (Matthew, 2026-11-20, on reading the above).** ⟨M⟩
 That's an accurate reading of what I'm saying. That one way to describe our
