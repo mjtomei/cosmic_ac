@@ -2788,9 +2788,10 @@ implementable without any new model training. *(Candidate study — Matthew
 decides whether it enters the register and at what priority against the econ
 queue.)*
 
-**V.3e Aristocracy without the sword (Matthew, 2026-11-20) — JOTTED; he
-wants to think about it more. Recorded so the wording survives and the
-published ground is in reach; not yet argued, not yet placed in a movement.**
+**V.3e Aristocracy without the sword (Matthew, 2026-11-20) — jotted, then
+confirmed and restated as a description of the goal the same day ("the goal
+form," at the end of this block). Published ground gathered; not yet
+drafted, not yet placed in a movement.**
 His statement, wording preserved:
 ⟨M⟩ Infinite workers enable **a type of aristocracy which doesn't have a
 responsibility for violence or conflict.** And similarly, even though AI may
@@ -3010,7 +3011,124 @@ religious record already contains both things the jotting names.
   thing is the ruler, and human rank comes from standing near it. [Mine:]
   that makes Route 2 the frame and Route 1 a view from inside it, and it is
   open question (c) with an answer leaning toward yes: the infinite workers
-  and the optimal ruler may be one entity seen from two sides.
+  and the optimal ruler may be one entity seen from two sides. (Superseded the same day:
+  ⟨M⟩ keeps the two roles apart — see the goal form below.)
+
+**V.3e — the goal form (Matthew, 2026-11-20, on reading the above).** ⟨M⟩
+That's an accurate reading of what I'm saying. That one way to describe our
+goal is to **have everyone be the nobles in that new aristocracy. Machines
+which have no desire or ability for anything more take the roles of peasants
+and a distributed computer takes the role of ruler.** Again, something recent
+developments in governance and technology have been moving us towards
+already, but something that is **another good analogy to explain why we
+don't necessarily need to be scared of AI governance.** ⟨/M⟩
+
+Status of the open questions: (b) answered — everyone. (c) answered, and it
+corrects my inference: two machine roles, not one entity — tools without
+desire or capacity for more do the work, and the distributed computer of
+Movement V rules. (a) and (d) stay open. Candidate use: a statement of the
+goal for Movement V's opening or the conclusion — not placed; Matthew
+decides. Each seat below has published ground and one carried objection.
+
+*Nobles — everyone.*
+- The economists' version: Alfred Marshall's 1873 paper "The Future of the
+  Working Classes" asks whether heavy labour can be reduced until working
+  men are "steadily becoming gentlemen," and T. H. Marshall builds the first
+  chapter of *Citizenship and Social Class* (1950) on it — citizenship as a
+  once-reserved status extended to all (source verified; check the exact
+  wording against the text). Wilde and Keynes, above, are the same wish.
+- The religious version, joining the addendum: "a kingdom of priests"
+  (Ex. 19:6) is the whole people in the first order under a ruler who is not
+  one of them. And the same tradition speaks to the fear directly: when the
+  people ask for a human king they are warned what he will take — sons for
+  his chariots, the best fields, a tenth — and the request is read as
+  rejecting the non-human ruler (1 Sam. 8; Judges 8:23; scripture cited from
+  memory). In that tradition the ruler to be afraid of is the human one.
+- **What a noble is, politically, is a check on the ruler.** Magna Carta's
+  security clause (cl. 61) empowered twenty-five barons to distrain the king
+  if he broke the charter — and it was dropped from the reissues of 1216–17
+  (verified). So "everyone a noble" has to mean everyone holds the baron's
+  check. ⟨M⟩ has stated that check in his own terms (glasses session
+  2026-11-15, turn 28): ⟨M⟩ personally I would not trust something to run my
+  life that wasn't open to my inspection, whether or not I could rely on the
+  results of that inspection. ⟨/M⟩
+- *Carried — objection 2 in its noble form.* The barons could bind the king
+  because he needed their knights and their money. What does a distributed
+  ruler need from its nobles? [Mine:] the paper's answer is material. The
+  ruler is *distributed*, so it runs on machines the nobles hold — V.4's
+  every-device and the compute commons of Movements II–IV are the castles.
+  On this reading the performance commons is what makes the nobles' check
+  real, not a separate argument beside the governance one. ⟨M⟩'s own version
+  (same session, turn 40): ⟨M⟩ centralization in compute is also itself an
+  illusion, similar to how it looked like compute was centralized around a
+  few companies… when it was first getting built, just because it was very
+  difficult to build the first time. ⟨/M⟩ Keynes's warning (objection 4)
+  stands untouched.
+
+*Peasants — machines with no desire or ability for anything more.*
+- This is ⟨M⟩'s answer to his own consciousness hinge: a condition on what
+  gets built. It has a published defence — Bryson 2010, "Robots Should Be
+  Slaves": robots "should be built, marketed and considered legally as
+  slaves, not companion peers," by which she means "servants you own," not
+  "people you own" (verified; her 2017 paper is on the artificial-persons
+  shelf). Drexler 2019 (*Reframing Superintelligence*) is the engineering
+  form: services, not agents. Petersen 2011 ("Designing People to Serve")
+  goes further and defends building servants that *do* have desires.
+- And published opposition: Schwitzgebel & Garza 2020 hold that designing
+  human-grade AI to be cheerfully self-sacrificing is itself the wrong,
+  however content the result (verified). Gwern's "Why Tool AIs Want to Be
+  Agent AIs" is the competitive objection — agency is more useful, so "no
+  ability for anything more" is hard to hold as a resting point (verified in
+  gist; read both originals before leaning).
+- *Carried — the sharpest one.* Every aristocracy has said this sentence of
+  its peasants; Aristotle's natural slave is the sentence. It was false each
+  time. So it cannot be asserted of machines; it has to be a property that
+  is built and then checked. The shelf already holds the reason assertion is
+  not enough: Kim et al. 2026 (model-behavior; V.3a(e)) — training a model
+  not to attribute consciousness to itself also moves its values and its
+  other attributions. A trained denial is not an absence, and V.3d books it
+  as cost relocated into the entity. The condition therefore reads: built
+  without ("no ability" — narrow, task-bound), and open to inspection so
+  that "no desire" can be verified — the openness argument doing duty a
+  third time. Both words carry weight; if either fails, the hinge reopens.
+- Consequence for the map: there are three kinds of thing, not two. ⟨M⟩'s
+  2026-11-15 statement (not a good idea to try to enslave something more
+  complicated than you) places the capable system outside the peasant seat
+  altogether. Humans are nobles, tools are peasants, and the ruler is a
+  third kind that is neither owned nor owner.
+
+*Ruler — a distributed computer.*
+- Movement V's subject, given its political role. "Distributed" is doing
+  work against objection 1: Hobbes's sovereign kept the peace "by terror"
+  because it was one holder of one sword; a distributed ruler has no single
+  holder. That is a partial answer to open question (d).
+- "Moving us towards already": "to the end it may be a government of laws
+  and not of men" (Massachusetts Constitution 1780, Art. XXX, Adams's draft —
+  verified); Hayek 1945 (shelf) — the price system as a computation nobody
+  commands; North–Wallis–Weingast's impersonal rules; V.3c's record of the
+  constitutional persona. Each step moved rule from a person toward an
+  impersonal process, and Route 2 reads that movement as what took the
+  violence out.
+- ⟨M⟩ on how this seat stays aligned (2026-11-15, turn 24): ⟨M⟩ I think it
+  needs to be as plugged [in] to our society as possible while it's
+  recursively improving. That's how you get alignment, because if it's
+  definitionally integrated with our society — in terms of it's part of all
+  of the systems and state machines that make up what we think of as
+  ourselves — it's definitionally aligned. ⟨/M⟩ (With his amalgamation
+  statement from the Licklider session, `reading/notes/licklider-taylor-1968.md`.)
+- *Carried.* Whether the computer stays distributed is the empirical
+  question the paper turns on — Brynjolfsson & Hitzig's centralization case
+  in the Hayek-criterion section is the opposing brief, and it is the same
+  question as the nobles' leverage above.
+
+*What the analogy buys on fear, and what it does not.* It answers the fear
+of a new king: rule has been moving from persons to impersonal constructs
+for eight centuries, the persons were the dangerous part, and the measured
+record (Cummins, Olson) runs the right way. It does not by itself answer
+objection 2. That one is answered only if the nobles hold the check
+(inspection) and the substrate (the commons) — which is the rest of the
+paper, and is why the analogy belongs to this paper rather than to any
+argument for AI governance in general.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
