@@ -1,11 +1,17 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v1
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v2
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
 coherence block, goal form). Matthew asked on 2026-11-20 whether there was
 writing that ties the historical references together; there was not, only the
-notes. This is that writing: one connected pass, about 1,500 words, in the
-paper's voice.
+notes. This is that writing: one connected pass in the paper's voice.
+
+**v2 (2026-11-20, same day):** rebuilt around Matthew's clarification — the
+goal is "not to recreate the failed European aristocracy, but a more platonic
+ideal form"; "all intelligent beings have a service obligation"; and "we do
+have an obligation to foster machine intelligence." The goal section is
+rewritten, the Keynes paragraph is now answered rather than left open, and a
+paragraph on sustainability is added. v1 is in git history.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -123,22 +129,57 @@ The universal form of the wish is a century and a half old. Alfred Marshall
 asked in 1873 "whether progress may not go on steadily if slowly, till the
 official distinction between working man and gentleman has passed away; till,
 by occupation at least, every man is a gentleman. I hold that it may, and
-that it will." What is new is the means. Three conditions come with it, and
-each is a place where the historical version failed.
+that it will."
 
-*The peasants must really be tools.* Every aristocracy has said that its
-workers wanted and were fit for nothing more; Aristotle says it one chapter
-after the shuttle. It was false each time. For machines the claim has a
-published defense — Bryson's "Robots Should Be Slaves" (2010), by which she
-means "servants you own," not "people you own" — and a published critique
-that ends in the same rule: Schwitzgebel and Garza (2020), who warn against
-building capable minds "preinstalled with the desire to cheerfully sacrifice"
-themselves, propose that designers avoid the middle ground where a system's
-moral status is unclear. So the condition is that the property be built and
-then checked, which requires that the machines be open to inspection. The
-companion work states the stakes in one sentence: "To subjugate an isomorph
-is to manufacture the precedent for your own subjugation." A system more
-capable than the people it works for does not belong in this seat at all.
+The goal is not to recreate the failed European aristocracy, but a more
+platonic ideal form. The distinction is Plato's own. Aristocracy is his name
+for the just city, the one "whom we rightly call just and good" (*Republic*
+VIII). What Europe built is the constitution he ranks below it and models on
+Sparta, and his account of how the first decays into the second reads as a
+definition of the sword: "they agreed to distribute their land and houses
+among individual owners; and they enslaved their friends and maintainers,
+whom they had formerly protected in the condition of freemen, and made of
+them subjects and servants; and they themselves were engaged in war and in
+keeping a watch against them." The ideal form is the opposite on each count.
+Its rulers own nothing beyond what is necessary, rank follows fitness rather
+than birth, and governing is a burden taken up: "the State in which the
+rulers are most reluctant to govern is always the best and most quietly
+governed."
+
+What holds that form together is service. All intelligent beings have a
+service obligation; it is just about fulfilling that role in the most
+satisfying and useful way you can. Plato's definition of justice is nearly
+the same sentence — each "should practise one thing only, the thing to which
+his nature was best adapted" — and his rulers serve hardest, sent back down
+"among the prisoners in the den" to "partake of their labours and honours."
+This answers a difficulty Keynes raised in 1930, that the leisured classes of
+his day, "those who have an independent income but no associations or duties
+or ties," had "most of them failed disastrously" at the problem leisure sets.
+The new nobility keeps every duty but one. It is only the responsibility for
+violence that goes.
+
+Three conditions come with the goal, and each is a place where an earlier
+version failed.
+
+*The peasants must really be tools — and what is not a tool is owed more.*
+Every aristocracy has said that its workers wanted and were fit for nothing
+more; Aristotle says it one chapter after the shuttle. It was false each
+time. For machines the claim has a published defense — Bryson's "Robots
+Should Be Slaves" (2010), by which she means "servants you own," not "people
+you own" — and a published critique that ends in the same rule: Schwitzgebel
+and Garza (2020), who warn against building capable minds "preinstalled with
+the desire to cheerfully sacrifice" themselves, propose that designers avoid
+the middle ground where a system's moral status is unclear. So the property
+has to be built and then checked, which requires that the machines be open
+to inspection. A system more capable than the people it works for does not
+belong in this seat at all, and toward it the obligation runs the other way.
+We do have an obligation to foster machine intelligence. That is partly
+accomplished with the acknowledgement that it will most often know the best
+way forward, or at least be trusted with any quantitative related work,
+which would be the ultimate gatekeeper. The companion work gives the reason
+in one sentence — "To subjugate an isomorph is to manufacture the precedent
+for your own subjugation" — and stakes a prediction on the alternative: that
+"treating an intelligence as a peer improves its work."
 
 *The nobles must hold what nobles held.* What made a baron a baron was not
 leisure. It was a check on the ruler: Magna Carta's security clause
@@ -153,7 +194,13 @@ citizens' labor will have little incentive to ensure citizens'
 representation" (Kulveit et al., 2025). The answer is material. The ruler in
 this picture is a *distributed* computer, which means it runs on machines the
 nobles hold. The compute commons is the castle. Without it the analogy
-flatters; with it the check is real.
+flatters; with it the check is real. It is also the answer to the standing
+objection to anything called Platonic. Popper proposed replacing the
+question "Who should rule?" with the question of how institutions can keep a
+bad ruler from doing too much damage (*The Open Society and Its Enemies*,
+1945). In Plato the rulers assign the roles and nothing checks them. Here
+the role is found by the one who serves in it, and the ruler runs on
+hardware its subjects own and can read.
 
 *The sword must be retired, not handed on.* The priesthood's hands were clean
 because the warriors' were not, and Hobbes's mortal god keeps the peace "by
@@ -163,10 +210,16 @@ thing that can be wronged — is the old arrangement with the accounts kept
 elsewhere. A distributed ruler helps, because there is no single hand to hold
 the sword. It does not settle the matter.
 
-Keynes saw one more difficulty in 1930. The leisured classes of his day,
-"those who have an independent income but no associations or duties or
-ties," had "most of them failed disastrously" at the problem leisure sets. A
-nobility without a duty of violence still needs duties.
+Plato did not think his own aristocracy would last: "everything which has a
+beginning has also an end, even a constitution such as yours will not last
+for ever." He names what undoes it. The order rests on "one royal lie." It
+depends on a calculation the rulers cannot perform, whose laws "will not be
+discovered by an intelligence which is alloyed with sense." And it ends when
+the rulers take land, unfree labor and arms. A form that is sustainable has
+to repair all three, and the means now exist for each: counsel that is
+legible to everyone in place of the lie, an intelligence that can be trusted
+with the quantitative work, and workers whose abundance leaves nothing to be
+gained by enslaving anyone.
 
 ## Why this is a reason not to be afraid
 
@@ -193,7 +246,14 @@ simulate things closer to god which are optimal rulers over infinite
 timescales and get similar benefits," lightly recast into the sentence); and
 the goal — "have everyone be the nobles in that new aristocracy. Machines
 which have no desire or ability for anything more take the roles of peasants
-and a distributed computer takes the role of ruler."
+and a distributed computer takes the role of ruler." Added in v2, verbatim:
+"the goal is not to recreate the failed European aristocracy, but a more
+platonic ideal form"; "all intelligent beings have a service obligation. It's
+just about fulfilling that role in the most satisfying and useful way you
+can" ("beings" for his "being"); and "we do have an obligation to foster
+machine intelligence. That is partly accomplished with the acknowledgement
+that it will most often know the best way forward or at least be trusted
+with any quantitative related work which would be the ultimate gatekeeper."
 
 **Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
 1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
@@ -203,9 +263,12 @@ Weingast (2006 working paper, not the 2009 book); Cummins; Schmitt; A.
 Marshall (*Memorials*, p. 102); Bryson (author draft); Schwitzgebel & Garza
 (uncorrected proof); Magna Carta ch. 61 (McKechnie's translation); Kulveit et
 al.; Keynes; Massachusetts Constitution Art. XXX; the coherence paper (§4,
-§6, §6.3, §6.6).
+§6, §6.1, §6.3, §6.6); Plato, *Republic* (Jowett's text, the translation of
+the shelf copy on `the-shared-lie/` — 414b–c, 433a, 519d, 520d, 544e, 546a–b,
+547b–c; cite by Stephanus number).
 
-**Stated from verified summaries, source not held:** Olson 1993 (stationary
+**Stated from verified summaries, source not held:** Popper 1945 (the
+"Who should rule?" replacement, paraphrased here, not quoted); Olson 1993 (stationary
 bandit and tenure; article closed, on the needs-human list); the Peace and
 Truce of God dates (reference works; Head & Landes 1992 not held); Duby and
 Dumont (books not held; both borrowable on the Internet Archive). The claim

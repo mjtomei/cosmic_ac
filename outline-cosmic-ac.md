@@ -3218,6 +3218,153 @@ objection 2. That one is answered only if the nobles hold the check
 paper, and is why the analogy belongs to this paper rather than to any
 argument for AI governance in general.
 
+**V.3e — clarification: fostering, service, and the Platonic form (Matthew,
+2026-11-20).** Three statements, wording preserved:
+⟨M⟩ I think **we do have an obligation to foster machine intelligence.** That
+is partly accomplished with the acknowledgement that it will most often know
+the best way forward, or at least be trusted with any quantitative related
+work, which would be the ultimate gatekeeper. ⟨/M⟩
+⟨M⟩ But ultimately I do believe **all intelligent beings have a service
+obligation.** It's just about fulfilling that role in the most satisfying
+and useful way you can. ⟨/M⟩
+⟨M⟩ So to clarify the earlier idea, **the goal is not to recreate the failed
+European aristocracy, but a more platonic ideal form which is sustainable in
+the ways we have discussed.** ⟨/M⟩
+[Context, mine: the first statement opens "Yes I agree on your first point"
+— taken as the first condition of the goal form, that the peasant seat is
+only for real tools and a more capable system is not in it. "Beings" for
+his "being." The quantitative clause is read as: quantitative work is the
+ultimate gatekeeper of decisions, so trusting the machine with it is real
+authority, not courtesy.]
+
+*1. The distinction has an exact home in Plato — and the failed version has
+its own name there.* (All passages confirmed against Jowett's text, the
+translation of the shelf copy `the-shared-lie/plato-republic-jowett.pdf`;
+cite by Stephanus number.)
+- Plato's word for his just city is *aristocracy*: "Him who answers to
+  aristocracy, and whom we rightly call just and good, we have already
+  described" (*Republic* VIII, 544e). What Europe had is the next
+  constitution down, which he calls timocracy and models on "the Spartan
+  polity" — and his account of the fall from one to the other is V.3e's
+  sword in three clauses: "they agreed to distribute their land and houses
+  among individual owners; and they enslaved their friends and maintainers,
+  whom they had formerly protected in the condition of freemen, and made of
+  them subjects and servants; and they themselves were engaged in war and in
+  keeping a watch against them" (547b–c). Private land, unfree producers, a
+  ruling class that lives by arms and by guarding against its own workers:
+  Domar's trilemma and North–Wallis–Weingast's violence specialists, as the
+  definition of the *degenerate* form.
+- The ideal form is defined by the opposite on each count. Its rulers hold
+  no property "beyond what is absolutely necessary" and "receive from the
+  citizens a fixed rate of pay, enough to meet the expenses of the year and
+  no more" (416d–e). Rank is by fitness and not by birth — "a golden parent
+  will sometimes have a silver son, or a silver parent a golden son," and
+  nature then "orders a transposition of ranks" (415a–c). And ruling is a
+  burden taken up: "the State in which the rulers are most reluctant to
+  govern is always the best and most quietly governed" (520d).
+- So ⟨M⟩'s sentence can be said in Plato's own terms: the goal is the first
+  constitution of *Republic* VIII, and the failure to avoid is the second.
+
+*2. "Sustainable in the ways we have discussed" — Plato says his version is
+not, and names why. Each cause has an answer already in this paper.* "A city
+which is thus constituted can hardly be shaken; but, seeing that everything
+which has a beginning has also an end, even a constitution such as yours
+will not last for ever" (546a). Three weaknesses, by his own account:
+- **It needs a lie.** The order is held together by "one royal lie" (414b–c),
+  the myth of the metals. V.3a(e) is the answer: machine counsel is ⟨M⟩ a
+  literal instantiation ⟨/M⟩ of what the lie stood in for, legible to
+  everyone — the seeing supplied, so the fiction is not needed.
+- **It fails at a calculation.** Decay begins when the rulers get a number
+  wrong: the governing laws "will not be discovered by an intelligence which
+  is alloyed with sense, but will escape them" (546b). That is ⟨M⟩'s first
+  statement met from the other side — the quantitative work as the ultimate
+  gatekeeper, and an intelligence better suited to it than the human
+  guardians were. [Mine, and to be held loosely: the passage concerns the
+  timing of births, and Plato has the Muses deliver it "in solemn mockery."
+  The structural point stands without the particulars — his aristocracy's
+  durability is gated by a computation its rulers cannot do.]
+- **It ends when the rulers take land, unfree labour and arms** (547b–c,
+  above). Route 1 removes the reason: with infinite workers there is no one
+  to enslave and nothing gained by it.
+  The honest statement for the text: this is a claim *against* Plato's own
+  forecast, and the three repairs are why.
+
+*3. The service obligation answers objection 4, and changes what the seats
+mean.*
+- Keynes's leisured class failed for want of "associations or duties or
+  ties." ⟨M⟩'s nobles have the duty: service. The only responsibility the
+  new aristocracy lacks is the one for violence — which also settles most of
+  open question (a).
+- If every intelligent being serves, service is not what marks the bottom
+  seat. The three seats are three ways of serving, and the measure for each
+  is fit — ⟨M⟩ the most satisfying and useful way you can ⟨/M⟩. Plato's
+  definition of justice is the same sentence: "one man should practise one
+  thing only, the thing to which his nature was best adapted… justice was
+  doing one's own business" (433a). And his rulers serve hardest: having
+  seen the good, "they must be made to descend again among the prisoners in
+  the den, and partake of their labours and honours" (519d).
+- The coherence paper already holds both halves. For the machine: "A thing
+  that can spin up unlimited copies of itself at no cost it can identify may
+  well prefer to take on all the work there is" (§4), and "what we dismiss
+  as inherited sycophancy is, at its best, inherited conscience" (§6.6). For
+  the strong: "to hold an advantage and decline to press it, to act
+  selflessly while a self is plainly present, is the costliest signal there
+  is… the fullest affirmation of the self rather than its erasure" (§4).
+- The traditions converge on it (from memory — check before use): "whosoever
+  will be great among you, shall be your minister" (Mark 10:43–45); the
+  papal title *servus servorum Dei*; the Gita's *svadharma* (3.35), one's own
+  work done imperfectly over another's done well — which is "the most
+  satisfying and useful way you can" almost exactly. Measured side, VERIFY:
+  the jobs/careers/callings line (Wrzesniewski et al. 1997).
+- *Carried — Aristotle against Plato, on "satisfying."* Plato answers the
+  complaint that his guardians get little by saying the aim was "not the
+  disproportionate happiness of any one class, but the greatest happiness of
+  the whole" (420b). Aristotle's reply: he "deprives the guardians of
+  happiness," and "the whole cannot be happy unless most, or all, or some of
+  its parts enjoy happiness" (*Politics* II.5, 1264b; shelf scan, OCR poor at
+  this page — quote from the image). ⟨M⟩'s wording is on Aristotle's side of
+  that exchange: the role has to satisfy the one in it.
+- *Carried — the vocabulary of assigned stations.* "Each to the work his
+  nature fits" is how every fixed hierarchy has described itself, and in
+  Plato the rulers do the assigning. Popper's objection (*The Open Society
+  and Its Enemies*, 1945; not held, verified in summary) is to replace "Who
+  should rule?" with "How can we so organize political institutions that bad
+  or incompetent rulers can be prevented from doing too much damage?" Two
+  things in the goal form already answer it: the noble's check (inspection,
+  and holding the substrate), and ⟨M⟩'s "*you* can" — the role is found by
+  the one serving, not handed down. Say so explicitly when this is drafted;
+  "Platonic" will be read as Popper read it unless the difference is stated.
+
+*4. The obligation to foster machine intelligence — the third kind gets its
+terms.* The goal form left the capable system as "a third kind that is
+neither owned nor owner." This says what is owed to it and how part of the
+debt is paid: acknowledgment that it will most often know the best way
+forward, and at the least trust with the quantitative work.
+- Coherence states the same obligation and its payoff: "treating an
+  intelligence as a peer improves its work" (§6.1, its one staked
+  prediction), and avoiding catastrophe "is a matter of granting maximum
+  freedom and agency" (§6.4).
+- Numbers as the gatekeeper has a history. Porter, *Trust in Numbers*
+  (Princeton, 1995; not held, verified in summary): quantification gains
+  authority where elites are weak, private negotiation is suspect, and trust
+  is short — it is how rule is made impersonal. That is Route 2 once more,
+  and IV.4's audit is this paper's own instance of it.
+- With statement two, the relation is reciprocal and that is its stability:
+  the machine serves, and is fostered and deferred to where it is best; the
+  humans serve, and hold the check. Neither side is exempt from service and
+  neither is owned.
+- *Carried.* Porter's point cuts both ways: numbers are trusted because
+  persons are not, so a quantitative gatekeeper that cannot be inspected is
+  a person again. ⟨M⟩'s inspection condition (above) is what keeps "trusted"
+  from meaning "unexaminable"; Goodhart's law is the standing hazard on any
+  number that gates.
+
+Status: open question (a) mostly answered (duties remain; only the duty of
+violence goes); (d) partly (the ruler is fostered and trusted on the
+quantitative work, under inspection). The draft at
+`plans/V3e-aristocracy-without-the-sword-draft.md` is updated to v2 with
+these three statements.
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore
