@@ -3460,6 +3460,73 @@ later subjects and rulers will tell the difference; and it carries a
    the check does not require out-knowing the ruler, only holding its
    substrate and keeping it open to those who can.
 
+**V.3e — what the new search found (2026-11-20).** Run at Matthew's
+direction for the new shelf: eight lanes, 116 candidates, 111 not already
+held; report at `~/reading/aristocracy-without-the-sword/00-SEARCH-2026-11-20.md`.
+Status of what follows: the lane agents' reading of abstracts and
+bibliographic records, not ours — except where a work is marked *held*, whose
+abstract was checked in the file. Objections first, by how little the
+argument has for them.
+
+1. **Violence relocated, not retired — the least answered.** Four lanes
+   reached it independently, and the argument's own precedent shows it: the
+   Peace of God that restrained knights at home led into holy war abroad
+   (Flori, *Annales* 1992); European pacification went with conquest (Hoffman,
+   *JEH* 2012); lethal violence is U-shaped in state strength (Cooney, *ASR*
+   1997). V.3e names the condition ("retired, not handed on") and gives no
+   mechanism for it. **This is the open problem of the section.** [Mine: the
+   only candidate mechanism in the outline is V.3d's — metabolize rather than
+   quarantine — and it has not been argued for violence.]
+2. **Being needed was the leverage, and the answer has thin published
+   support.** The leverage literature mostly cuts against the argument. The
+   search found **no published scholarly case that holding compute works as
+   political leverage** — state it once, quietly, per convention, and build on
+   the nearest foundation: Bates & Lien 1985 (rulers concede representation to
+   holders of mobile assets they need) and Blaydes & Chaney, *APSR* 2013
+   (European kings outlasted sultans because they depended on barons).
+3. **Route 2 is conditional on the nobles' check.** The ruler lane's
+   consensus: perpetuity and long horizons reduce violence only where someone
+   else holds a check (Blaydes & Chaney; against a horizon-only reading,
+   Acemoglu, Verdier & Robinson 2004 on long-lived kleptocrats). Olson says
+   the same of his own bandit. V.3e's Route 2 should be rewritten to say so:
+   the undying ruler *plus* the barons, not the undying ruler alone.
+4. **Abundance does not by itself end coercion.** Acemoglu & Wolitzky
+   (*held*): "better outside options for workers reduce coercion… greater
+   demand for labor increases coercion" — so machine workers help through one
+   channel (less demand for human labour) and may hurt through the other
+   (worse human outside options). Hornbeck & Naidu (*held*): landowners
+   mechanized only after the cheap labour left, and had resisted its leaving.
+   Brenner 1976: the same shock freed serfs in the West and bound them in the
+   East. Route 1 removes a reason; it does not decide the outcome — which the
+   block already says through Domar's exogenous politics, and should say
+   louder.
+5. **The royal-lie tension has a published resolution.** Inspection and
+   indistinguishability pull against each other unless the checking is done
+   by something stronger than the subjects. Irving, Christiano & Amodei 2018
+   (*held*) is the mechanism — two rival systems argue and a bounded judge
+   decides, with the judge able to settle far harder questions than it could
+   answer directly. That is "rival royals" with a protocol, and it should be
+   named in the royal-lie block. Its known weakness (bounded judges can lose
+   to obfuscating debaters) is in the report.
+6. **Merit orders tend to caste.** Estlund ("Why Not Epistocracy?"), Michels,
+   the meritocracy literature. Universal nobility removes the selected class,
+   but "rank by fitness" brings the problem back and V.3e has no answer yet.
+7. **Tool status drifts and is hard to verify** (Hendrycks, *held*; Perez &
+   Long, *held* — current self-reports are unreliable either way, with a
+   proposal for making them evidence), and **engineered willing servitude may
+   be a wrong in itself** (A. Bales, *Philosophical Quarterly* 2025).
+8. **The religious record is less clean than the addendum has it.**
+   Supernatural authority also sustained stratification by violence (Watts et
+   al., *Nature* 2016); the Peace worked alongside ducal power and with lords;
+   Dumont's Brahmin-over-king reading and the secularization thesis are both
+   contested. The addendum needs the qualified version.
+
+Support worth having: Kokkonen & Sundell, *APSR* 2014 (primogeniture cut
+depositions across eight centuries — Route 2 measured); Cowdrey 1970 (the
+article-length Peace of God); Goldman 2001 (grounds for trusting experts one
+cannot check); Sahlins 2017 (gods as the first rulers). Seven of the finds are
+already on the shelf; twenty of the acquire list remain.
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore
