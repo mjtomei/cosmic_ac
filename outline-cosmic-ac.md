@@ -489,7 +489,9 @@ primary-verification ledger: `analysis/capital-cycle/VERIFICATION.md`; models:
   §2.2.3 already argues incumbents hold capacity claims on perceived expertise
   and that ambient competence dissolves them — this is the same mechanism one
   level up, applied to the oldest incumbency of all. Candidate spine sentence
-  for the widened paper's political story.
+  for the widened paper's political story. (2026-11-20: the
+  complement — an aristocracy that never needs the force pillar — is jotted
+  at V.3e.)
   **What it enables (Matthew, 2026-07-30): actual democracy, and a truer
   meritocracy — the scales refined until only physical genetic reality and
   virtue are weighed.** Two claims, each with a clean anchor:
@@ -2078,8 +2080,9 @@ kind of tulpa for the leader of the United States** — and the switching betwee
 different humans is itself a reinforcement of that: **a way to avoid too much of
 the individual leaking into the instantiation.** ⟨/M⟩ This is not a novel
 reading; it is the oldest doctrine in constitutional theory. Kantorowicz, *The
-King's Two Bodies* (Princeton, 1957 — canonical tier, from model knowledge,
-flag for verification) reconstructs the medieval jurists' distinction between the
+King's Two Bodies* (Princeton, 1957 — now on the artificial-persons shelf in full;
+Plowden's "never dies" is at p. 13 of the reading edition; V.3e puts the
+doctrine to further use) reconstructs the medieval jurists' distinction between the
 king's *body natural* (mortal, fallible) and *body politic* (the office-persona
 that "never dies") — the persona persists while humans rotate through it, which
 is why "the king is dead, long live the king" is not a contradiction. Hobbes
@@ -2784,6 +2787,146 @@ experiments are cheap, measurable (the AI-MC field's own instruments), and
 implementable without any new model training. *(Candidate study — Matthew
 decides whether it enters the register and at what priority against the econ
 queue.)*
+
+**V.3e Aristocracy without the sword (Matthew, 2026-11-20) — JOTTED; he
+wants to think about it more. Recorded so the wording survives and the
+published ground is in reach; not yet argued, not yet placed in a movement.**
+His statement, wording preserved:
+⟨M⟩ Infinite workers enable **a type of aristocracy which doesn't have a
+responsibility for violence or conflict.** And similarly, even though AI may
+enable that depending on how AI consciousness develops, it also is something
+we have seen arising even before AI **as we simulate things closer to god
+which are optimal rulers over infinite timescales and get similar
+benefits.** ⟨/M⟩
+
+[Reading, mine — to be corrected.] Two routes to one result. To live from
+other people's work has historically meant holding the sword: the labour had
+to be coerced and the claim to it defended. Route 1 removes the reason on
+the *labour* side — workers are no longer scarce or unwilling. Route 2
+removes it on the *ruler* side — the ruler is no longer mortal and
+short-sighted — and it is older than AI. "Responsibility" is read here as
+the duty and necessity of violence (the *bellatores'* job), not as
+culpability; the second sense is where objection 1 bites.
+
+*Route 1, the labour side — published ground.*
+- **Domar 1970** ("The Causes of Slavery or Serfdom: A Hypothesis," *JEH*
+  30(1): 18–32 — verified): of free land, free peasants and non-working
+  landowners, only two of the three can be present at once. A leisured class
+  on abundant land needs unfree labour; the coercion is the answer to labour
+  scarcity. Infinite workers end the scarcity the trilemma runs on, so the
+  third leg becomes available without unfreeing anyone. Domar's own caveat
+  carries: the behaviour of political authority is the exogenous piece, so
+  the trilemma dissolving is necessary, not sufficient.
+- The thought is as old as the institution. Aristotle, *Politics* I.4
+  (c. 1253b–1254a): if instruments could do their own work — the shuttle
+  weaving by itself — masters would have no need of slaves (passage verified
+  to exist; wording varies by translation — quote from a named edition).
+  Wilde 1891, "The Soul of Man under Socialism": "On mechanical slavery, on
+  the slavery of the machine, the future of the world depends" (verified).
+  Keynes 1930 (on the shelf): the economic problem "is not… the permanent
+  problem of the human race."
+- IV's own line — "the other pillars of aristocracy fell one by one — force
+  to the state…" — is the other half of this: the old aristocracy lost its
+  sword; this is the one that never needs it.
+
+*Route 2, the ruler side, before AI — published ground.*
+- **Hobbes says it nearly in ⟨M⟩'s words** (*Leviathan*, shelf copy, both
+  passages read there). Ch. 17: the commonwealth is "that Mortall God, to
+  which wee owe under the Immortall God, our peace and defence." Ch. 19: "as
+  there was order taken for an Artificiall Man, so there be order also
+  taken, for an Artificiall Eternity of life; without which, men that are
+  governed by an Assembly, should return into the condition of Warre in
+  every age; and they that are governed by One man, as soon as their
+  Governour dyeth." A simulated god, an engineered infinite horizon, and the
+  benefit named as peace.
+- **Kantorowicz shows the engineering** (*The King's Two Bodies*, reading
+  edition on the shelf; the scan is the authority before anything is quoted
+  in text). Plowden's body politic "is not subject to Passions as the other
+  is, nor to Death, for as to this Body the King never dies" (p. 13); the
+  jurists gave it "all the features and attributes of an 'angel'" (p. 382).
+  And it was built to do a job: remedies "to neutralize the dangers of
+  interregna and to secure the continuity of the royal head" (p. 316), with
+  France and England "abolishing the 'little interregnum'" between accession
+  and coronation (p. 329). The succession gap is where aristocratic violence
+  concentrated; the fiction closed it. Marshall carries the same property to
+  the corporation — "immortality… by which a perpetual succession of many
+  persons are considered as the same" (*Dartmouth*, 17 U.S. at 636, shelf).
+- **Why the horizon is the active ingredient.** Olson 1993 ("Dictatorship,
+  Democracy, and Development," *APSR* 87(3): 567–576 — verified): the
+  stationary bandit taxes rather than plunders because he will be there
+  tomorrow; rulers with short expected tenure confiscate, and succession
+  uncertainty is why autocracies rarely do well for more than a generation.
+  An undying persona is that argument's limit case. North, Wallis & Weingast
+  2009 (*Violence and Social Orders*): the natural state is run by
+  specialists in violence, and the three doorstep conditions out of it are
+  rule of law for elites, **perpetually lived organizations**, and
+  consolidated control of the military (conditions verified from the table
+  of contents; read ch. 5 before leaning on the definitions). Their
+  "perpetually lived organization" is the simulated immortal, listed as a
+  precondition for elites putting the sword down.
+- **Measured.** Cummins 2017 ("Lifespans of the European Elite, 800–1800,"
+  *JEH* 77(2): 406–439; 115,650 nobles — verified): before 1550 about 30% of
+  noble men died in battle; after 1550, under 5%. An aristocracy that
+  stopped dying by the sword while the state consolidated. Honest flag: the
+  timing is suggestive only — Cummins does not test this cause. (Elias's
+  "courtization of the warriors" is the classic narrative, and Eisner 2003
+  the homicide series — both from model knowledge, VERIFY.)
+- **Ties already in the outline.** V.3d's "simulation moves the cost to the
+  present" is the mechanism: a ruler with an infinite horizon prices today
+  what a mortal one leaves to a successor ("optimal over infinite
+  timescales" is the discount factor going to one — folk-theorem ground,
+  Fudenberg–Maskin 1986, VERIFY). V.3c reads the presidency's rotation as
+  regularisation; this reads the same construction for what it buys. The
+  "Big Gods" papers on the shared-lie shelf (Norenzayan; Shariff) are the
+  god as a watcher who needs no police.
+
+*The hinge ⟨M⟩ names — consciousness.* If the workers are moral patients,
+Route 1 has not removed the coercion; it has moved it onto them. Domar's
+trilemma comes back with the machines as the unfree leg, and V.3d's
+cost-relocation accounting applies unchanged. Route 2 does not carry this
+hinge in the same way: the Crown and the corporation are persons in law that
+nobody takes to be conscious (the artificial-persons shelf's whole subject —
+Pettit 2018, Bryson 2017 there; Kim 2026 on model-behavior). That asymmetry
+may be why the pre-AI case is the cleaner demonstration.
+
+*Objections, carried.*
+1. **The sword was moved, not melted.** IV's sentence already says where it
+   went: "force to the state." Hobbes's mortal god keeps the peace "by terror
+   thereof." The aristocracy is relieved of violence because the artificial
+   person does it — which is Davies's accountability sink (V.3c) at the top
+   of the structure. The defensible form of the claim is that the
+   long-horizon holder uses *less* of it (Olson; the Cummins series), not
+   none, and that someone can still be made to answer for it.
+2. **Being needed was the commons' leverage.** Elites extended the franchise
+   under threat of unrest (Acemoglu & Robinson 2000, on the shelf), and a
+   state funded by machine output rather than its citizens' labour has
+   little reason to represent them (Kulveit et al., "Gradual Disempowerment,"
+   arXiv:2501.16946 / ICML 2025 — verified; Korinek & Vipra 2024 on the
+   shelf). An aristocracy that needs no workers and no soldiers is also one
+   that needs no consent. So everything turns on **who is in it**: universal
+   (Wilde, Keynes; V.4's every-device-any-authority; ⟨M⟩'s "individual
+   empires" from the Licklider session, `reading/notes/licklider-taylor-1968.md`)
+   or narrow. The same infinite workers produce either.
+3. **Positional goods stay finite.** Nobles fought one another over land,
+   rank and succession, not for want of hands. Infinite workers do not make
+   rank infinite (Hirsch 1976, VERIFY). Route 2 handled part of this — the
+   succession — and Route 1 handles none of it.
+4. **Keynes's warning about exactly this class** (shelf copy): the already
+   leisured, "those who have an independent income but no associations or
+   duties or ties," "have most of them failed disastrously" at the problem
+   leisure sets. If the duty of violence came bundled with other duties,
+   what replaces the bundle? (V.4's obligation "enforced by societal and
+   individual fitness, not decree" is the outline's current answer.)
+
+*Open, for Matthew.* (a) Which sense of "responsibility" — the duty of
+violence, or answerability for it? The idea is strong in the first and
+exposed in the second. (b) Is the aristocracy everyone? If so this is the
+political name for V.4, and it joins IV's democratization-of-counsel
+synthesis as its endpoint. (c) Are the two routes one — is the simulated
+ruler simply the first infinite worker, set to the job of ruling (never
+asleep, never a minor, never dead)? (d) What gates the simulated ruler? The
+god-analogue of V.3d is scheduled after metabolization; a simulated ruler
+installed before it is Hobbes's version, peace by terror.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
