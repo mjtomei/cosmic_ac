@@ -2790,8 +2790,11 @@ queue.)*
 
 **V.3e Aristocracy without the sword (Matthew, 2026-11-20) — jotted, then
 confirmed and restated as a description of the goal the same day ("the goal
-form," at the end of this block). Published ground gathered; not yet
-drafted, not yet placed in a movement.**
+form," at the end of this block). Published ground gathered and shelved
+(cluster 6 of `~/reading/artificial-persons/`, 13 works with a reading path;
+passages below re-verified in the files 2026-11-20). Connected prose staged
+at `plans/V3e-aristocracy-without-the-sword-draft.md`; not yet placed in a
+movement.**
 His statement, wording preserved:
 ⟨M⟩ Infinite workers enable **a type of aristocracy which doesn't have a
 responsibility for violence or conflict.** And similarly, even though AI may
@@ -2811,8 +2814,10 @@ culpability; the second sense is where objection 1 bites.
 
 *Route 1, the labour side — published ground.*
 - **Domar 1970** ("The Causes of Slavery or Serfdom: A Hypothesis," *JEH*
-  30(1): 18–32 — verified): of free land, free peasants and non-working
-  landowners, only two of the three can be present at once. A leisured class
+  30(1): 18–32; the 1969 MIT working-paper version is on the shelf and
+  carries the sentence): "free land, free peasants and non-working
+  landowners — any two elements but never all three can exist
+  simultaneously." A leisured class
   on abundant land needs unfree labour; the coercion is the answer to labour
   scarcity. Infinite workers end the scarcity the trilemma runs on, so the
   third leg becomes available without unfreeing anyone. Domar's own caveat
@@ -2857,21 +2862,26 @@ culpability; the second sense is where objection 1 bites.
   stationary bandit taxes rather than plunders because he will be there
   tomorrow; rulers with short expected tenure confiscate, and succession
   uncertainty is why autocracies rarely do well for more than a generation.
-  An undying persona is that argument's limit case. North, Wallis & Weingast
-  2009 (*Violence and Social Orders*): the natural state is run by
-  specialists in violence, and the three doorstep conditions out of it are
-  rule of law for elites, **perpetually lived organizations**, and
-  consolidated control of the military (conditions verified from the table
-  of contents; read ch. 5 before leaning on the definitions). Their
-  "perpetually lived organization" is the simulated immortal, listed as a
-  precondition for elites putting the sword down.
+  An undying persona is that argument's limit case. North, Wallis &
+  Weingast (NBER WP 12795, 2006 — on the shelf; the 2009 book, *Violence and
+  Social Orders*, is not): the natural state is a coalition of specialists
+  in violence, and the three doorstep conditions out of it are "Rule of law
+  for elites," "**Perpetual forms of organizations** for elites (including
+  the state itself)," and "Political control of the military" (pdf p. 52).
+  Their definition is the simulated immortal in plain terms — "an
+  organization that lives beyond the life of its individual members" — and
+  it is listed as a precondition for elites putting the sword down. (Their
+  own check on the simple story: "few natural states possess a monopoly on
+  the use of violence.")
 - **Measured.** Cummins 2017 ("Lifespans of the European Elite, 800–1800,"
   *JEH* 77(2): 406–439; 115,650 nobles — verified): before 1550 about 30% of
   noble men died in battle; after 1550, under 5%. An aristocracy that
   stopped dying by the sword while the state consolidated. Honest flag: the
-  timing is suggestive only — Cummins does not test this cause. (Elias's
-  "courtization of the warriors" is the classic narrative, and Eisner 2003
-  the homicide series — both from model knowledge, VERIFY.)
+  timing is suggestive only — Cummins does not test this cause. (Cummins makes
+  the Elias connection himself — the "civilizing process" as "the
+  transformation of warrior nobles into gentleman courtiers." Eisner 2003,
+  the homicide series, is still from model knowledge — VERIFY; DOI on the
+  shelf's needs-human list.)
 - **Ties already in the outline.** V.3d's "simulation moves the cost to the
   present" is the mechanism: a ruler with an infinite horizon prices today
   what a mortal one leaves to a successor ("optimal over infinite
@@ -3098,12 +3108,17 @@ goal for Movement V's opening or the conclusion — not placed; Matthew
 decides. Each seat below has published ground and one carried objection.
 
 *Nobles — everyone.*
-- The economists' version: Alfred Marshall's 1873 paper "The Future of the
-  Working Classes" asks whether heavy labour can be reduced until working
-  men are "steadily becoming gentlemen," and T. H. Marshall builds the first
-  chapter of *Citizenship and Social Class* (1950) on it — citizenship as a
-  once-reserved status extended to all (source verified; check the exact
-  wording against the text). Wilde and Keynes, above, are the same wish.
+- The economists' version is ⟨M⟩'s sentence, in 1873. Alfred Marshall, "The
+  Future of the Working Classes": "The question is not whether all men will
+  ultimately be equal — that they certainly will not — but whether progress
+  may not go on steadily if slowly, till the official distinction between
+  working man and gentleman has passed away; till, by occupation at least,
+  every man is a gentleman. I hold that it may, and that it will."
+  (*Memorials of Alfred Marshall*, 1925, p. 102 — on the shelf, wording
+  confirmed in the text.) His mechanism is the reduction of heavy labour.
+  T. H. Marshall builds the first chapter of *Citizenship and Social Class*
+  (1950; not held) on this paper — citizenship as a once-reserved status
+  extended to all. Wilde and Keynes, above, are the same wish.
 - The religious version, joining the addendum: "a kingdom of priests"
   (Ex. 19:6) is the whole people in the first order under a ruler who is not
   one of them. And the same tradition speaks to the fear directly: when the
@@ -3141,9 +3156,15 @@ decides. Each seat below has published ground and one carried objection.
   shelf). Drexler 2019 (*Reframing Superintelligence*) is the engineering
   form: services, not agents. Petersen 2011 ("Designing People to Serve")
   goes further and defends building servants that *do* have desires.
-- And published opposition: Schwitzgebel & Garza 2020 hold that designing
-  human-grade AI to be cheerfully self-sacrificing is itself the wrong,
-  however content the result (verified). Gwern's "Why Tool AIs Want to Be
+- And published opposition, which turns out to carry the rule: Schwitzgebel
+  & Garza 2020 are "especially concerned about the temptation to create
+  human-grade AI preinstalled with the desire to cheerfully sacrifice itself
+  for its creators' benefit" (proof copy on the shelf) — and the same
+  chapter proposes a **Design Policy of the Excluded Middle**: do not build
+  systems whose moral status is unclear. Bryson's tools on one side, their
+  rights-bearers on the other, and the thing not to build is the middle —
+  which is ⟨M⟩'s "no desire or ability for anything more" stated as a
+  design rule by its critics. Gwern's "Why Tool AIs Want to Be
   Agent AIs" is the competitive objection — agency is more useful, so "no
   ability for anything more" is hard to hold as a resting point (verified in
   gist; read both originals before leaning).

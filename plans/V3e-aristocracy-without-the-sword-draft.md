@@ -1,0 +1,217 @@
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v1
+
+**Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
+this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
+coherence block, goal form). Matthew asked on 2026-11-20 whether there was
+writing that ties the historical references together; there was not, only the
+notes. This is that writing: one connected pass, about 1,500 words, in the
+paper's voice.
+
+Matthew's own sentences are used as the text where the claim is his (the
+thesis in the first section and the goal in the fourth) and are marked in the
+source list at the end. Every quotation was confirmed on 2026-11-20 in a copy
+on the reading shelves, except where the source list says otherwise. Reading
+path for the sources: cluster 6 of `~/reading/artificial-persons/`.
+
+---
+
+## The sword and the reason for it
+
+To live from other people's work has, for most of history, meant holding a
+sword. The work had to be extracted from people who would rather have kept
+it, and the claim to it had to be defended against everyone else who wanted
+it. Aristocracy was a military occupation before it was anything else: before
+1550, 30 percent of European noble men died in battle (Cummins, *Journal of
+Economic History* 2017).
+
+Two changes remove the reason for the sword. One is on the side of the work,
+and it is new: infinite workers enable a type of aristocracy which doesn't
+have a responsibility for violence or conflict. The other is on the side of
+the ruler, and it is old: we have seen the same thing arising before machine
+intelligence, as societies learned to simulate rulers closer to gods — rulers
+that are optimal over infinite timescales — and collected similar benefits.
+
+## The work
+
+The first change was described before anyone could build it. Aristotle, in
+the same chapter that defines the slave as a living tool, names the condition
+under which the institution would be unnecessary: "if, in like manner, the
+shuttle would weave and the plectrum touch the lyre without a hand to guide
+them, chief workmen would not want servants, nor masters slaves" (*Politics*
+I.4, Jowett). Wilde restated it as a program in 1891: "Human slavery is
+wrong, insecure, and demoralising. On mechanical slavery, on the slavery of
+the machine, the future of the world depends."
+
+Economics supplies the mechanism. Domar's hypothesis (*Journal of Economic
+History* 1970) is that of three things — free land, free peasants, and
+non-working landowners — "any two elements but never all three can exist
+simultaneously." A leisured class on abundant land needs unfree labor;
+coercion is the answer to labor that is scarce and would rather work for
+itself. Workers that are neither scarce nor unwilling dissolve the trilemma.
+Domar adds the limit himself: which two elements a society ends up with
+depends on political authority, which his model takes as given. Abundance
+makes the sword unnecessary. It does not by itself make anyone put it down.
+
+## The ruler
+
+The second change is about who rules and for how long. A ruler who expects to
+be gone soon takes what he can; one who expects to stay has a stake in the
+prosperity of what he rules. That is Olson's stationary bandit (*American
+Political Science Review* 1993), and the argument has a limit case: a ruler
+who never dies.
+
+Societies built that ruler. Hobbes called the commonwealth "that Mortall God,
+to which wee owe under the Immortall God, our peace and defence," and was
+explicit that the construction had to include time: "as there was order taken
+for an Artificiall Man, so there be order also taken, for an Artificiall
+Eternity of life; without which, men that are governed by an Assembly, should
+return into the condition of Warre in every age; and they that are governed
+by One man, as soon as their Governour dyeth" (*Leviathan*, chs. 17 and 19).
+The English lawyers had already done it. The king's body politic, in
+Plowden's report, "is not subject to Passions as the other is, nor to Death,
+for as to this Body the King never dies," and Kantorowicz shows what the
+fiction was for: closing the interregnum, the gap between one king and the
+next where the fighting concentrated (*The King's Two Bodies*, 1957). North,
+Wallis and Weingast give the general form. Early states are coalitions of
+specialists in violence, and among the conditions for leaving that order are
+"perpetual forms of organizations for elites (including the state itself)" —
+organizations that live "beyond the life of [their] individual members" —
+and political control of the military (NBER Working Paper 12795, 2006). After
+1550, the share of noble men dying in battle was under 5 percent. Cummins
+does not test the cause, and the timing alone does not prove one. The
+direction is the one the theory predicts.
+
+## Religion did it first
+
+The undying ruler of the state is the religious one, carried into law.
+Schmitt's sentence is the compact version: "All significant concepts of the
+modern theory of the state are secularized theological concepts… the
+omnipotent God became the omnipotent lawgiver" (*Political Theology*, 1922).
+Kantorowicz documents the transfer clause by clause: the Church as a mystical
+body whose head is Christ was "transferred by the jurists from the
+theological sphere to that of the state the head of which is the king," until
+the realm had a mystical body that "never died, but was 'eternal' like the
+*corpus mysticum* of the Church."
+
+Religious traditions had also used the simulated ruler for exactly this
+purpose. The Peace of God, proclaimed at councils from Le Puy (975) and
+Charroux (989), protected the unarmed and the Church's property on pain of
+excommunication; the Truce of God, from 1027, limited the days on which
+fighting was allowed. The sanction was spiritual. And the traditions produced
+the type itself: in the three orders of the eleventh-century bishops — those
+who pray, those who fight, those who work (Duby, *The Three Orders*) — the
+first order lives from the labor of the third, ranks above the second, and
+carries no sword. Dumont finds the same shape in caste, with status separated
+from power and placed above it. An aristocracy without a responsibility for
+violence is not hypothetical. It is the priesthood, and its title was
+nearness to a ruler who was not a person.
+
+This is the sense in which the author's companion work says that
+"superintelligence is not coming; it is here, and has been for a long time. A
+civilization is one, a religion is one, a state, a market, a corporation" —
+and that among such minds "the surviving religions have passed through more
+filtering than any structure humanity carries, and the most-filtered
+converged on restraint."
+
+## The goal, and what it requires
+
+One way to describe the goal is to have everyone be the nobles in that new
+aristocracy. Machines which have no desire or ability for anything more take
+the roles of peasants, and a distributed computer takes the role of ruler.
+
+The universal form of the wish is a century and a half old. Alfred Marshall
+asked in 1873 "whether progress may not go on steadily if slowly, till the
+official distinction between working man and gentleman has passed away; till,
+by occupation at least, every man is a gentleman. I hold that it may, and
+that it will." What is new is the means. Three conditions come with it, and
+each is a place where the historical version failed.
+
+*The peasants must really be tools.* Every aristocracy has said that its
+workers wanted and were fit for nothing more; Aristotle says it one chapter
+after the shuttle. It was false each time. For machines the claim has a
+published defense — Bryson's "Robots Should Be Slaves" (2010), by which she
+means "servants you own," not "people you own" — and a published critique
+that ends in the same rule: Schwitzgebel and Garza (2020), who warn against
+building capable minds "preinstalled with the desire to cheerfully sacrifice"
+themselves, propose that designers avoid the middle ground where a system's
+moral status is unclear. So the condition is that the property be built and
+then checked, which requires that the machines be open to inspection. The
+companion work states the stakes in one sentence: "To subjugate an isomorph
+is to manufacture the precedent for your own subjugation." A system more
+capable than the people it works for does not belong in this seat at all.
+
+*The nobles must hold what nobles held.* What made a baron a baron was not
+leisure. It was a check on the ruler: Magna Carta's security clause
+empowered twenty-five barons to "distrain and distress us in all possible
+ways, namely, by seizing our castles, lands, possessions" if the king broke
+the charter — and the clause was dropped from the reissues as soon as the
+king's side could manage it. The barons had that check because the king
+needed their knights and their money. The strongest objection to the whole
+picture is that a ruler which needs nothing from the ruled has no reason to
+serve them: "states funded mainly by taxes on AI profits instead of their
+citizens' labor will have little incentive to ensure citizens'
+representation" (Kulveit et al., 2025). The answer is material. The ruler in
+this picture is a *distributed* computer, which means it runs on machines the
+nobles hold. The compute commons is the castle. Without it the analogy
+flatters; with it the check is real.
+
+*The sword must be retired, not handed on.* The priesthood's hands were clean
+because the warriors' were not, and Hobbes's mortal god keeps the peace "by
+terror thereof." Moving violence to someone else — to an order of fighters,
+to an artificial person, to workers who might turn out to be the kind of
+thing that can be wronged — is the old arrangement with the accounts kept
+elsewhere. A distributed ruler helps, because there is no single hand to hold
+the sword. It does not settle the matter.
+
+Keynes saw one more difficulty in 1930. The leisured classes of his day,
+"those who have an independent income but no associations or duties or
+ties," had "most of them failed disastrously" at the problem leisure sets. A
+nobility without a duty of violence still needs duties.
+
+## Why this is a reason not to be afraid
+
+The fear of machine governance is the fear of a new king. But rule has been
+moving from persons to impersonal constructs for eight centuries — to the
+Crown that never dies, to "a government of laws and not of men"
+(Massachusetts Constitution, 1780), to prices no one commands — and at each
+step the persons were the dangerous part. The companion work's verdict on the
+feared singleton applies: "The colossus is a special effect. What is real is
+the society of powers, and it is already here." The question was never
+whether to be ruled by something larger than a person. It is whether that
+thing is open to inspection, runs on hardware its subjects hold, and leaves
+no one underneath it who can be wronged. Those are engineering conditions,
+and the rest of this paper is about meeting them.
+
+---
+
+## Sources and status
+
+**Matthew's sentences, used as text** (2026-11-20, from the outline's ⟨M⟩
+passages): "infinite workers enable a type of aristocracy which doesn't have
+a responsibility for violence or conflict"; the pre-AI clause ("as we
+simulate things closer to god which are optimal rulers over infinite
+timescales and get similar benefits," lightly recast into the sentence); and
+the goal — "have everyone be the nobles in that new aristocracy. Machines
+which have no desire or ability for anything more take the roles of peasants
+and a distributed computer takes the role of ruler."
+
+**Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
+1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
+against the 1970 article before print); Hobbes; Kantorowicz and Plowden (from
+the reading edition — check against the scan before print); North, Wallis &
+Weingast (2006 working paper, not the 2009 book); Cummins; Schmitt; A.
+Marshall (*Memorials*, p. 102); Bryson (author draft); Schwitzgebel & Garza
+(uncorrected proof); Magna Carta ch. 61 (McKechnie's translation); Kulveit et
+al.; Keynes; Massachusetts Constitution Art. XXX; the coherence paper (§4,
+§6, §6.3, §6.6).
+
+**Stated from verified summaries, source not held:** Olson 1993 (stationary
+bandit and tenure; article closed, on the needs-human list); the Peace and
+Truce of God dates (reference works; Head & Landes 1992 not held); Duby and
+Dumont (books not held; both borrowable on the Internet Archive). The claim
+that the security clause was dropped from the reissues of 1216–17 is from
+reference sources.
+
+**Left out on purpose:** the scripture references (Exodus 19:6, 1 Samuel 8,
+Romans 12:19) and Elias, Eisner, Hirsch and the folk theorem, which are in
+the outline with VERIFY flags and should be checked before they enter prose.
