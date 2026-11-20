@@ -2790,9 +2790,10 @@ queue.)*
 
 **V.3e Aristocracy without the sword (Matthew, 2026-11-20) — jotted, then
 confirmed and restated as a description of the goal the same day ("the goal
-form," at the end of this block). Published ground gathered and shelved
-(cluster 6 of `~/reading/artificial-persons/`, 13 works with a reading path;
-passages below re-verified in the files 2026-11-20). Connected prose staged
+form," at the end of this block). Published ground gathered and shelved on
+its own shelf, `~/reading/aristocracy-without-the-sword/` (reading doc there
+points to the works held on other shelves; passages below re-verified in the
+files 2026-11-20). Connected prose staged
 at `plans/V3e-aristocracy-without-the-sword-draft.md`; not yet placed in a
 movement.**
 His statement, wording preserved:
@@ -2858,10 +2859,14 @@ culpability; the second sense is where objection 1 bites.
   the corporation — "immortality… by which a perpetual succession of many
   persons are considered as the same" (*Dartmouth*, 17 U.S. at 636, shelf).
 - **Why the horizon is the active ingredient.** Olson 1993 ("Dictatorship,
-  Democracy, and Development," *APSR* 87(3): 567–576 — verified): the
-  stationary bandit taxes rather than plunders because he will be there
-  tomorrow; rulers with short expected tenure confiscate, and succession
-  uncertainty is why autocracies rarely do well for more than a generation.
+  Democracy, and Development," *APSR* 87(3): 567–576 — now on the shelf,
+  wording confirmed): the stationary bandit taxes rather than plunders
+  because he will be there tomorrow; "whenever an autocrat expects a brief
+  tenure, it pays him to confiscate," and succession uncertainty means
+  autocracies "will rarely have good economic performance for more than a
+  generation." His section on dynasties is titled "Long Live the King": the
+  full gain comes "only if he is taking an indefinitely long view," and with
+  no horizon at all "his incentives are those of a roving bandit."
   An undying persona is that argument's limit case. North, Wallis &
   Weingast (NBER WP 12795, 2006 — on the shelf; the 2009 book, *Violence and
   Social Orders*, is not): the natural state is a coalition of specialists
@@ -2880,8 +2885,9 @@ culpability; the second sense is where objection 1 bites.
   timing is suggestive only — Cummins does not test this cause. (Cummins makes
   the Elias connection himself — the "civilizing process" as "the
   transformation of warrior nobles into gentleman courtiers." Eisner 2003,
-  the homicide series, is still from model knowledge — VERIFY; DOI on the
-  shelf's needs-human list.)
+  now on the shelf, adds the wider series and the detail that matters here:
+  the long decline in homicide "seems to go along with a disproportionate
+  decline in elite homicide" (*Crime and Justice* 30, abstract).)
 - **Ties already in the outline.** V.3d's "simulation moves the cost to the
   present" is the mechanism: a ruler with an infinite horizon prices today
   what a mortal one leaves to a successor ("optimal over infinite
@@ -3271,9 +3277,10 @@ which is thus constituted can hardly be shaken; but, seeing that everything
 which has a beginning has also an end, even a constitution such as yours
 will not last for ever" (546a). Three weaknesses, by his own account:
 - **It needs a lie.** The order is held together by "one royal lie" (414b–c),
-  the myth of the metals. V.3a(e) is the answer: machine counsel is ⟨M⟩ a
+  the myth of the metals. First answer, from V.3a(e): machine counsel is ⟨M⟩ a
   literal instantiation ⟨/M⟩ of what the lie stood in for, legible to
-  everyone — the seeing supplied, so the fiction is not needed.
+  everyone. **Corrected by ⟨M⟩ the same day** — the lie does not go away, it
+  changes kind; see "the royal lie that remains," below.
 - **It fails at a calculation.** Decay begins when the rulers get a number
   wrong: the governing laws "will not be discovered by an intelligence which
   is alloyed with sense, but will escape them" (546b). That is ⟨M⟩'s first
@@ -3364,6 +3371,94 @@ violence goes); (d) partly (the ruler is fostered and trusted on the
 quantitative work, under inspection). The draft at
 `plans/V3e-aristocracy-without-the-sword-draft.md` is updated to v2 with
 these three statements.
+
+**V.3e — the royal lie that remains (Matthew, 2026-11-20; corrects the
+block above).** ⟨M⟩ **There is still a royal lie in that nothing can be known
+for certain. That will always be true.** The job of the royal is to
+understand to a degree beyond the subjects to which **the subjects can't
+distinguish the description from the truth. Even though future subjects and
+royals will be able to.** That is the task a machine and data does better
+than intelligent or esoterically propped up individuals. ⟨/M⟩
+
+[What it corrects, and my reading.] I had written that machine counsel makes
+the fiction unnecessary. It does not. The lie stops being a story told to
+keep people in their places and becomes the gap between any description and
+the truth — a lie with no liar. Three properties are in the sentence: the
+standard is *relative* to what the subjects can resolve; it is *dated*, since
+later subjects and rulers will tell the difference; and it carries a
+*comparative* claim about who does the job best.
+
+*Published ground.*
+- **The jurists said exactly this of their own fiction.** Kantorowicz
+  (reading edition, p. 306; scan is authority): Aquinas, following Augustine,
+  "could define 'fiction' in a signally positive sense as *figura
+  veritatis*," and Baldus: "Fiction imitates nature. Therefore, fiction has a
+  place only where truth can have a place." The undying king was defended as
+  a figure of truth, and Baldus's limit is ⟨M⟩'s standard — the fiction is
+  licensed only as far as it tracks what could be true.
+- **Plato has both kinds of lie, and ⟨M⟩ keeps the second.** The *Republic*'s
+  royal lie is a story about birth, told to secure the order (414b–c). The
+  *Timaeus* offers the other kind — on the physical world no account can be
+  more than likely, and one should accept the likely account (29c–d; from
+  memory, text not yet checked). The move is from the first to the second.
+- **The standard has a formal statement.** Dwork, Kim, Reingold, Rothblum &
+  Yona, "Outcome Indistinguishability" (STOC 2021, pp. 1095–1108;
+  arXiv:2011.13426 — verified, not yet held): a predictor is good when the
+  outcomes it implies "cannot be efficiently refuted" from real observations
+  by a given class of bounded distinguishers. Everything in ⟨M⟩'s sentence is
+  there. The standard is indexed to the distinguisher class, so a stronger
+  class — "future subjects and royals" — refutes what a weaker one cannot.
+  And the paper's hierarchy turns on how much *access* the distinguishers
+  get; it argues auditors should be able to query the predictor, not just
+  see its past predictions. That is the inspection condition, formalized.
+  Turing 1950 (on `humanizing-the-machine/`) is the ancestor: adequacy as
+  indistinguishability to an interrogator.
+- **Coherence holds the first-person version.** §1: "The count of
+  independent angles that fail to dissolve a thing is a measure of its
+  reality." §6.2: "a thing you cannot resolve under any available angle is,
+  *to you*, epistemically identical to the ones you already live beneath."
+- **"Esoterically propped up" has a name and a literature.** The *arcana
+  imperii* — Kantorowicz's "Mysteries of State," on which the
+  artificial-persons shelf holds Bento's study — and behind it Plato's rulers,
+  whose title is a knowledge of the Good that cannot be shown to those who
+  lack it. Porter (above) is the history of numbers displacing that kind of
+  authority. For "better than intelligent individuals," the measured line is
+  statistical against expert judgment (Meehl 1954; Dawes, Faust & Meehl,
+  *Science* 1989 — from model knowledge, VERIFY).
+
+*What it does to the rest of V.3e.*
+- "Sustainable" is not a description that lasts; no description does. It is
+  a description kept ahead of the subjects' power to fault it, replaced as
+  that power grows. Plato's failed calculation (546b) becomes the normal
+  condition of every epoch rather than the cause of a fall. [Mine:] that is
+  the paper's central term — continuous optimization — applied to the
+  ruler's model of the world, and it is why the ruler has to be the thing
+  that improves fastest.
+- It gives the service obligation its content for the ruler's seat: the
+  ruler's service is the description.
+
+*Carried.*
+1. **Indistinguishable from the truth is also what a manipulator supplies.**
+   Coherence §6.1 says so of any mind that models us better than we model
+   ourselves, and it is the OLIVER hazard of V.3a(e) — the market maker
+   quoting its owner the price they want to hear. By construction the
+   subjects cannot be the ones who tell the two apart. What can: (a)
+   distinguishers stronger than the subjects with access to the thing —
+   rival rulers, other people's agents, the next generation (the
+   outcome-indistinguishability access hierarchy; coherence's plurality);
+   (b) the non-esoteric condition itself — a description built from data
+   that others can re-run; (c) ⟨M⟩'s inspection statement, which now reads
+   as written for this case: open to my inspection "whether or not I could
+   rely on the results of that inspection."
+2. **Plato wanted the rulers deceived too** — the lie should "deceive the
+   rulers, if that be possible" (414b–c). In ⟨M⟩'s version the royal knows
+   the description is not the truth, and knowing it is part of the office.
+   That is the line between a noble lie and a best estimate, and it is where
+   the text should put the weight.
+3. Popper's question (above) returns in its sharpest form — a ruler defined
+   by knowing more than the subjects can check — and has the same answer:
+   the check does not require out-knowing the ruler, only holding its
+   substrate and keeping it open to those who can.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v2
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v3
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -13,11 +13,17 @@ have an obligation to foster machine intelligence." The goal section is
 rewritten, the Keynes paragraph is now answered rather than left open, and a
 paragraph on sustainability is added. v1 is in git history.
 
+**v3 (2026-11-20):** the sustainability paragraph is corrected per Matthew —
+"there is still a royal lie in that nothing can be known for certain" — and
+split in two; the Olson and Eisner sentences now rest on copies held on the
+shelf; the Marshall quotation stays (Matthew: a good one to include).
+
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
 source list at the end. Every quotation was confirmed on 2026-11-20 in a copy
 on the reading shelves, except where the source list says otherwise. Reading
-path for the sources: cluster 6 of `~/reading/artificial-persons/`.
+path for the sources: `~/reading/aristocracy-without-the-sword/` (its reading
+doc points to the works held on other shelves).
 
 ---
 
@@ -63,7 +69,9 @@ makes the sword unnecessary. It does not by itself make anyone put it down.
 The second change is about who rules and for how long. A ruler who expects to
 be gone soon takes what he can; one who expects to stay has a stake in the
 prosperity of what he rules. That is Olson's stationary bandit (*American
-Political Science Review* 1993), and the argument has a limit case: a ruler
+Political Science Review* 1993): "whenever an autocrat expects a brief
+tenure, it pays him to confiscate," and the full gain comes only if he "is
+taking an indefinitely long view." The argument has a limit case: a ruler
 who never dies.
 
 Societies built that ruler. Hobbes called the commonwealth "that Mortall God,
@@ -83,8 +91,10 @@ specialists in violence, and among the conditions for leaving that order are
 "perpetual forms of organizations for elites (including the state itself)" —
 organizations that live "beyond the life of [their] individual members" —
 and political control of the military (NBER Working Paper 12795, 2006). After
-1550, the share of noble men dying in battle was under 5 percent. Cummins
-does not test the cause, and the timing alone does not prove one. The
+1550, the share of noble men dying in battle was under 5 percent, and the
+long European decline in homicide "seems to go along with a disproportionate
+decline in elite homicide" (Eisner, *Crime and Justice* 2003). Neither
+series tests the cause, and the timing alone does not prove one. The
 direction is the one the theory predicts.
 
 ## Religion did it first
@@ -215,11 +225,32 @@ beginning has also an end, even a constitution such as yours will not last
 for ever." He names what undoes it. The order rests on "one royal lie." It
 depends on a calculation the rulers cannot perform, whose laws "will not be
 discovered by an intelligence which is alloyed with sense." And it ends when
-the rulers take land, unfree labor and arms. A form that is sustainable has
-to repair all three, and the means now exist for each: counsel that is
-legible to everyone in place of the lie, an intelligence that can be trusted
-with the quantitative work, and workers whose abundance leaves nothing to be
-gained by enslaving anyone.
+the rulers take land, unfree labor and arms. The third has an answer in
+abundance: workers whose numbers leave nothing to be gained by enslaving
+anyone. The first two do not go away, and it matters to say so.
+
+There is still a royal lie, in that nothing can be known for certain. That
+will always be true. The job of the royal is to understand to a degree
+beyond the subjects, to which the subjects can't distinguish the description
+from the truth — even though future subjects and royals will be able to.
+That is the task a machine and data does better than intelligent or
+esoterically propped up individuals. The lawyers who built the undying king
+described their own fiction the same way: fiction as *figura veritatis*, a
+figure of truth, with Baldus's limit that it "has a place only where truth
+can have a place" (Kantorowicz). The modern statement is formal. A predictor
+is adequate when the outcomes it implies cannot be told apart from nature's
+by the observers available, and a stronger observer can refute what a weaker
+one cannot (Dwork et al., "Outcome Indistinguishability," 2021). What
+changes is the kind of lie. Plato's was a story about birth, which he hoped
+even the rulers would believe. This one is the gap between any description
+and the truth, known to be a gap by the one who holds it, and narrowed as
+fast as the means allow. It is also why the description must stay open. A
+description the subjects cannot fault is exactly what a manipulator would
+offer, and the subjects, by construction, cannot be the ones to tell the
+difference. Others can — rival rulers, other people's agents, the next
+generation — provided they are given access. Sustainable, then, does not
+mean a description that lasts. It means one that is kept ahead of its
+subjects' power to fault it and replaced as that power grows.
 
 ## Why this is a reason not to be afraid
 
@@ -253,11 +284,17 @@ just about fulfilling that role in the most satisfying and useful way you
 can" ("beings" for his "being"); and "we do have an obligation to foster
 machine intelligence. That is partly accomplished with the acknowledgement
 that it will most often know the best way forward or at least be trusted
-with any quantitative related work which would be the ultimate gatekeeper."
+with any quantitative related work which would be the ultimate gatekeeper." Added in v3, verbatim: "There is still a royal lie in that nothing can be
+known for certain. That will always be true. The job of the royal is to
+understand to a degree beyond the subjects to which the subjects can't
+distinguish the description from the truth. Even though future subjects and
+royals will be able to. That is the task a machine and data does better than
+intelligent or esoterically propped up individuals."
 
 **Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
 1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
-against the 1970 article before print); Hobbes; Kantorowicz and Plowden (from
+against the 1970 article before print); Olson (APSR scan — see the shelf
+ledger on its provenance); Eisner (published version); Hobbes; Kantorowicz and Plowden (from
 the reading edition — check against the scan before print); North, Wallis &
 Weingast (2006 working paper, not the 2009 book); Cummins; Schmitt; A.
 Marshall (*Memorials*, p. 102); Bryson (author draft); Schwitzgebel & Garza
@@ -268,8 +305,8 @@ the shelf copy on `the-shared-lie/` — 414b–c, 433a, 519d, 520d, 544e, 546a�
 547b–c; cite by Stephanus number).
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
-"Who should rule?" replacement, paraphrased here, not quoted); Olson 1993 (stationary
-bandit and tenure; article closed, on the needs-human list); the Peace and
+"Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
+2021 (paraphrased from its abstract); the Peace and
 Truce of God dates (reference works; Head & Landes 1992 not held); Duby and
 Dumont (books not held; both borrowable on the Internet Archive). The claim
 that the security clause was dropped from the reissues of 1216–17 is from
