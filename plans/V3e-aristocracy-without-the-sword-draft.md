@@ -668,8 +668,9 @@ literature — check the article before print). Added in v9: Wolpert 2008
 Prosecutor," 1940 (wording checked on the Jackson List transcription; the
 Justice Department's typescript is held since 2026-11-21 and the sentence is
 on its p. 4, though the scan's text layer is poor); Goldstein 1960 (not
-held; the phrase is in the article's title); Goncalves & Mello 2021 (not
-held; from the abstract as indexed).
+held; the phrase is in the article's title); Goncalves & Mello 2021 (the
+sentence follows the published abstract as indexed; the 2020 working paper
+is held since 2026-11-21 and says the same of the discount).
 
 **Shelf update, 2026-11-20 (no change to the prose):** now held and checked
 in the files - Hume (Green & Grose 1889, vol. I, pp. 109-110), James (the
