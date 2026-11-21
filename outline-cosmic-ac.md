@@ -4326,9 +4326,9 @@ guardian question.*
   guardians are everyone. Brin's reciprocal transparency; omerta's "anyone
   can verify the calculation."
 - It is also the whole difference from the Panopticon, in one clause: the
-  watching is symmetric because verification needs it to be. *(This is
-  ⟨M⟩'s own response, in the outline since 2026-08-06 at V.3a(e) — not a
-  new reading; see the block below.)*
+  watching is symmetric because verification needs it to be. *(Also
+  ⟨M⟩'s own response, in the outline since 2026-08-06 at V.3a(e); reached
+  here a second time by way of verification — see the block below.)*
 
 *The test applied to the strongest result found on the other side.*
 - The Hirshleifer effect (Hirshleifer, *AER* 61(4), 1971: 561–574; verified
@@ -4372,9 +4372,14 @@ problems.** Again similar to states today, but **you have a computer in
 your pocket that always tells you what to do to get what you want in a way
 that also gets others what they want.** ⟨/M⟩
 
-*Where the earlier discussion is.* [Correction to the block above: the
-symmetry answer to the Panopticon is not a reading of mine. It is ⟨M⟩'s and
-has been in this outline since August.]
+*Where the earlier discussion is.* [Attribution: the symmetry answer to the
+Panopticon is ⟨M⟩'s and has been in this outline since August. The block
+above reached it a second time, from the verifiability clause. ⟨M⟩,
+2026-11-20: ⟨M⟩ It's ok to credit yourself. It's good that we independently
+arrived at it. ⟨/M⟩ Caveat, mine: his August statement was written into the
+outline earlier in this same working session, so I cannot vouch that the
+second arrival was fully independent. What the second route adds is the
+*reason* for the symmetry — verification needs it.]
 - V.3a(e), 2026-08-06: ⟨M⟩ the panopticon worry requires a power imbalance —
   which is what the solution is trying to address ⟨/M⟩; and 2026-10-12,
   "the only way out is through."

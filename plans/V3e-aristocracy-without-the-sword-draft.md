@@ -585,8 +585,9 @@ what you want in a way that also gets others what they want."
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
 to train out"; the framing of "or from each other to make it verifiable"
-as the answer to who guards the guardians (the symmetry point itself is
-Matthew's, since 2026-08-06; only the Hurwicz framing is mine), the
+as the answer to who guards the guardians (the symmetry point is Matthew's,
+since 2026-08-06, and was reached again here by way of verification; the
+Hurwicz framing is mine), the
 Laplace-demon gloss on "uncomputable" (v9), and the Hirshleifer point about
 "agrees" (v8; the three "conditions" of v7 were rejected by Matthew as
 criticisms and are gone); and the gloss on
