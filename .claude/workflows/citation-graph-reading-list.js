@@ -61,12 +61,18 @@ const found = await parallel(SEEDS.map((seeds, i) => () => agent(
 YOUR SEEDS:
 ${seeds.map(s => '  - ' + s).join('\n')}
 
-For each seed, walk its citation graph using the OpenAlex API (api.openalex.org,
-no key needed; use https://api.openalex.org/works?search=... to find the work,
-then its referenced_works and cites filter for citers, e.g.
-https://api.openalex.org/works?filter=cites:W123 sorted by cited_by_count).
-Semantic Scholar api.semanticscholar.org/graph/v1 as fallback (handle 429s by
-slowing down). For each seed collect:
+For each seed, walk its citation graph with the project's cached client, NOT
+with raw API calls (OpenAlex meters anonymous use by a daily credit budget
+shared by every session on this machine; keyword search there costs 10
+credits a call and exhausted the budget on 2026-11-20):
+  python3 reading/tools/citegraph.py id "<author, title, venue, year>"   # identity via Crossref, free
+  python3 reading/tools/citegraph.py refs <doi>                          # references, about 1 credit
+  python3 reading/tools/citegraph.py citers <doi> --top 200              # most-cited citers, 1 credit
+  python3 reading/tools/citegraph.py oa <doi> [<doi> ...]                # open-access status, free
+Add --json for structured output. Confirm every identity by author AND year,
+not title words alone. Never call api.openalex.org/works?search=... directly.
+If the tool prints CHECK-FAILED, record the check as failed, not as a
+negative. For each seed collect:
   - its most-cited REFERENCES (the shoulders it stands on),
   - its most-cited and most-relevant CITERS (who built on it since),
 and filter hard against the project purpose - return only works a careful

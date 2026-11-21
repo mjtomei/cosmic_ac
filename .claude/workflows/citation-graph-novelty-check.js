@@ -7,7 +7,7 @@ export const meta = {
   ],
 }
 
-const API_HELP = `USE THE CITATION APIS VIA curl (Google Scholar itself is bot-walled and must not be scraped):
+const API_HELP = `PREFER THE PROJECT'S CACHED CLIENT: python3 reading/tools/citegraph.py {id|refs|citers|oa} ... (see its --help). OpenAlex meters anonymous use by a daily credit budget shared by every session on this machine, and keyword search there (works?search=) costs 10 credits a call - never use it; resolve identity with the client's id command (Crossref, free). The raw API notes below are for cases the client does not cover.\n\nUSE THE CITATION APIS VIA curl (Google Scholar itself is bot-walled and must not be scraped):
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/DOI:<doi>/citations?fields=title,year,venue,abstract,authors,externalIds&limit=100
   (also /references for backward; search: /graph/v1/paper/search?query=...&fields=title,year,venue,abstract)
 - OpenAlex: resolve id via https://api.openalex.org/works/doi:<doi> then forward cites via

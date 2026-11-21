@@ -84,6 +84,48 @@ which indexes said so), or UNRESOLVED-IDENTITY / CHECK-FAILED (retry queue —
 never silently dropped). Re-hunts read the prior ledger and skip exhausted
 angles by name.
 
+## Index budgets, and the cached client (added 2026-11-20)
+
+OpenAlex is no longer unmetered. Measured 2026-11-20 from response headers:
+
+| Call | Cost |
+|---|---|
+| one work by DOI or OpenAlex id (includes `referenced_works` and OA locations) | 0 credits |
+| list or filter call, up to 200 results a page (`filter=cites:W…`) | 1 credit |
+| keyword search (`?search=…`) | 10 credits |
+
+Without a key the budget is 1,000 credits a day and is **shared by everyone on
+the same IP address** — every Claude session on this machine and every agent
+they spawn. A free key (openalex.org/settings/api) has its own 10,000 a day.
+The 2026-11-20 search ran dry because eight agents each used keyword search
+to find works, as the old workflow templates told them to.
+
+Rules that follow:
+
+1. **Use `reading/tools/citegraph.py`, not raw calls.** It caches every
+   response in `~/reading/.citegraph-cache/` (shared by all sessions), resolves
+   identity through Crossref (free), reads references from the free
+   single-work call, pulls citers 200 a page most-cited first, and falls back
+   to Semantic Scholar and then OpenCitations when the budget is gone. Seventeen
+   seeds — references and the top 200 citers each, 3,723 distinct works — cost
+   46 credits.
+2. **Never call OpenAlex keyword search from an agent.** One hundred such calls
+   are the whole day.
+3. **Walk once, by script, before any fan-out.** The graph walk is
+   deterministic; do it in one process and hand agents the candidate table.
+   Agents spend their effort reading and judging, which is what they are for.
+4. **Confirm identity by author and year, not title words.** A title-keyword
+   match took Gopalan et al. 2023 for Hébert-Johnson et al. 2018, and returned
+   working-paper or reprint records for Acemoglu & Wolitzky and McGuire &
+   Olson. Crossref has no record for many books, arXiv-only papers and PMLR
+   proceedings; those are CHECK-FAILED, not absent.
+5. **Open-access status is free.** `citegraph.py oa <doi> …` reads it from the
+   single-work call. Unpaywall wants a contact e-mail in every request; do not
+   send one without Matthew's say-so.
+6. The client sets `OPENALEX_API_KEY` from the environment if present and
+   never prints or caches it. Getting a key means creating an account, which
+   is Matthew's to do or approve.
+
 ## Sibling: transcription
 
 Turning an acquired scan into a readable, citable markdown edition has its

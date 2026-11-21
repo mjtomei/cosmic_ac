@@ -21,6 +21,12 @@ The three-stage pipeline, as used per collection:
    Both carry an API_HELP block: Semantic Scholar + OpenAlex via curl,
    pagination, DOI resolution — and the rule that Google Scholar is
    bot-walled and must not be scraped. All agents opus/medium.
+   **Since 2026-11-20 both point agents at `reading/tools/citegraph.py`**
+   instead of raw OpenAlex calls: OpenAlex now meters anonymous use by a
+   daily credit budget shared by every session on the machine, and the
+   templates' old keyword-search instruction is what exhausted it. Better
+   still, run the walks once by script before the fan-out and hand the
+   agents the candidate table (see `reading/00-FETCH-METHODOLOGY.md`).
 2. **Acquire** — `citgraph-acquire.js`: batched fetch agents with hard
    verification rules (%PDF magic, >50KB, page-1 text matches
    title/author, version reported), known techniques (aeaweb needs
