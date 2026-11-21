@@ -625,6 +625,15 @@ verified in secondary sources). Added in v8: Akerlof 1970 (held); Hirshleifer
 literature — check the article before print). Added in v9: Wolpert 2008
 (abstract verified, not held).
 
+**Shelf update, 2026-11-20 (no change to the prose):** now held and checked
+in the files - Hume (Green & Grose 1889, vol. I, pp. 109-110), James (the
+1910 pamphlet, pp. 16-17, read from page images), Kocherlakota (the 1996
+staff-report version; the sentence quoted is in its abstract), Wolpert (arXiv
+version). Still not held: Fearon, Scott, Young, Arrow, Myerson &
+Satterthwaite, Hirshleifer, Bernstein, Ostrom. The citation screen of the
+same day (outline, last V.3e block) proposes four changes to this draft; none
+is applied.
+
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
 2021 (paraphrased from its abstract); the Peace and
