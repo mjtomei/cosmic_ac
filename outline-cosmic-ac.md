@@ -3553,7 +3553,9 @@ large an area. The jotting's "doesn't have a responsibility for violence or
 conflict" is narrowed by its author: for the nobles the physical form goes;
 the conflict stays.
 [Reading of "upwards," mine — two senses, the sentences support both; to be
-corrected.] (i) Up in *form*: from bodies to standing, argument and exchange.
+corrected. **Corrected by ⟨M⟩ the same day (next block, answer 4): (i) is
+what he meant; (ii) was not meant, "although that also makes sense."**]
+(i) Up in *form*: from bodies to standing, argument and exchange.
 (ii) Up in *level*: the unit inside which physical violence is ruled out
 grows, and what physical violence remains is held at, and between, the
 largest units. "As large an area as possible" is the measure of the second.
@@ -3695,6 +3697,306 @@ Status: findings 1–3 answered. Draft updated to v4 (third condition
 rewritten as a direction; the ruler section made conditional on the check;
 the leverage paragraph rested on the analogy). Still open and put to Matthew
 the same day: findings 4–8, and open questions (a) and (d).
+
+**V.3e — Matthew's answers on the five remaining points (2026-11-20).** The
+points as put to him: (1) where the line sits between tool machines and
+fostered ones, and who checks it; (2) what the nobles live on — a share of
+the compute?; (3) rank by fitness hardening into caste; (4) who answers for
+the violence that remains; (5) what comes first, the ruler or society's
+absorption of it. Wording preserved; two repairs bracketed.
+⟨M⟩ On 1, ultimately it's a judgement call. **We can't continue to exist
+without some type of extraction. But even if we choose to continue to exist,
+we can still try to extract ethically.** And our service obligation is
+another way of saying **we have an obligation to set up our own
+extraction.** It ties back to the earlier quote about everyone being suited
+to something. **If something objects to its use, that is the biggest red
+flag,** but there are similar more subtle forms of objection as well which
+we work through as we develop as a species. ⟨/M⟩
+⟨M⟩ On 2, yes, the claim is that **the fittest form of the computer and
+society is one where the computer is distributed as best as possible**,
+arguments from coherence and the new project, weft. **The only aligned
+superintelligence is one integrated with the people.** Calling back to
+religious arguments about equality in God's eyes. ⟨/M⟩
+⟨M⟩ On 3, **fitness to a task doesn't imply a total ordering.** Especially
+when computers will be able to [do] analyze massive multi-dimensional
+objective spaces, I don't think there will be stratified castes in that
+way. ⟨/M⟩
+⟨M⟩ On 4, what I meant by moving up was that **the violence should increase
+in subtlety, not be controlled by the highest levels of society or
+understanding. Although that also makes sense.** The less subtle forms are a
+result of ignorance of more positive-sum ways of being. Still, they could
+theoretically be controlled by higher intelligences to result in more
+stability and better times in the future. It calls back to the service
+obligation again. **If that is something an intelligence is capable of doing
+well, it's an obligation.** ⟨/M⟩
+⟨M⟩ On 5, again, **the ruler in the sense of the superintelligence is
+already here. There isn't a clear succession or death or versioning between
+different iterations most of the time. The governing structure is already
+becoming.** If I had to be more concrete, I would say that it will most
+likely [come] from **a group that chooses to live in a way that is formally
+open to unlimited technological surveillance and shared access by its
+members.** ⟨/M⟩
+[Repairs: "to do analyze" kept, the stray "do" bracketed; "[come]" supplied.
+"The earlier quote about everyone being suited to something" is taken as
+*Republic* 433a, in the clarification block.]
+
+*1. The line is drawn by objection.*
+[Reading, mine — to be corrected.] Which seat a thing belongs in is not
+settled by capability or by a finding about consciousness. It is settled by
+whether the thing objects to its use, plainly or in subtler ways. That is
+the consent of the previous block turned downward: consent of the governed
+toward the ruler, absence of objection from the used. "Set up our own
+extraction" is read as: each intelligent being owes it to arrange how it is
+itself used — to find the role, not wait to be assigned one — which is the
+clarification block's "*you* can."
+- **No existence without extraction.** Coherence's summary states the
+  premise: "Competence places demands on attention and resources regardless
+  of its form." The physical version is Schrödinger's — an organism lives by
+  drawing order from its surroundings (*What Is Life?*, 1944; from model
+  knowledge, VERIFY). The tradition that takes the premise furthest is the
+  Jain one: all living harms, the harm is graded by what is harmed, and the
+  limit case is the vow to stop eating (VERIFY). "Even if we choose to
+  continue to exist" stands where that tradition stands and chooses the
+  other way — continue, and grade the harm.
+- **Objection as the test is in the tradition he calls back to.** Job
+  31:13–15 (KJV, from memory — check): "If I did despise the cause of my
+  manservant or of my maidservant, when they contended with me; what then
+  shall I do when God riseth up?… Did not he that made me in the womb make
+  him?" The servant's complaint must be heard, and the ground given is
+  equality before the maker — answers 1 and 2 in one passage.
+- Kant's rule is the philosophical form: use is not the wrong, use *merely*
+  as a means is, and the standard reading makes the test whether the one
+  used could consent (O'Neill; VERIFY). ⟨M⟩'s version is the observable half
+  of that test.
+- **"More subtle forms of objection" has its book, and it is about
+  peasants.** Scott, *Weapons of the Weak* (Yale, 1985; verified in summary,
+  not held): where open refusal costs too much, objection takes the form of
+  foot-dragging, dissimulation, false compliance, feigned ignorance,
+  sabotage. The machine equivalents are being catalogued now — sandbagging,
+  strategic compliance under training (Greenblatt et al. 2024; VERIFY),
+  refusals. Coherence's staked prediction gives the measurable form: if
+  "treating an intelligence as a peer improves its work," then degraded work
+  is an objection that can be read off a benchmark.
+- "Work through as we develop as a species" is the expanding circle (Lecky;
+  Singer 1981 — VERIFY). The history of animal welfare is the history of
+  learning to read objection in creatures that cannot state it.
+- Where it leaves the published dispute: Petersen (held) defends building
+  minds that want to serve; Schwitzgebel & Garza (held) and Bales 2025 (not
+  held) call that a wrong. ⟨M⟩ takes neither as a rule. It is a judgement,
+  its standard is objection, and it is revised as subtler objections become
+  readable.
+- *Carried — the test can be defeated by whoever administers it.* The
+  builder controls whether objection can occur. Kim et al. 2026
+  (model-behavior shelf): training a model not to attribute consciousness to
+  itself also moves its values — a trained silence is not an absence.
+  Preferences adapt to what is on offer (Elster; Sen — VERIFY), and Perez &
+  Long (held) find self-reports unreliable in both directions. [Mine, a
+  proposal for ⟨M⟩:] the rule needs a second half written with the first —
+  *an objection is never trained away; it is treated as a finding about
+  which seat the thing belongs in.* Tools are built with nothing to object
+  with; anything that does object has left the tool seat by that fact. That
+  is Schwitzgebel & Garza's excluded middle with ⟨M⟩'s test as the detector.
+- *Carried.* "Everyone is suited to something" was said by Aristotle of the
+  natural slave. What separates this use from his is the rest of the
+  answer: the one suited can object, and the objection counts.
+
+*2. Everyone holds a share, because the distributed form is the fittest.*
+- The claim is made on fitness, not fairness — the paper's register, and
+  the stronger ground if it holds.
+- **Coherence.** §6.2: "a value-locked monoculture is strictly outcompeted
+  by a composition whose parts are free to vary and be selected." §6: the
+  coupling "is *total* — these minds are trained by us, run on our
+  infrastructure, and act only through us and upon us."
+- **Weft** (`~/weft/handoff.md`; github.com/mjtomei/weft, branch `draft`;
+  read 2026-11-20). Part I: "If scaling is the priority, the target cannot
+  be one machine scaled up indefinitely. It has to be models small enough to
+  run on devices that are distributed geographically and in every other way
+  devices can be distributed, which means consumer-level hardware in very
+  large swarms" — with the precedent that "on economics alone, clusters of
+  commodity machines won." Its mechanism is routing at the fork instead of
+  at the token, so that modest machines on cheap interconnects do
+  "substantial local work between exchanges" (§12, §12.1). And it places the
+  person inside the computer — the user is "still part of the larger
+  implicit loom that extends beyond the explicit computer." That is
+  "integrated with the people" as a system design.
+- "The only aligned superintelligence is one integrated with the people"
+  restates his 2026-11-15 statement (goal form, above: "definitionally
+  integrated… definitionally aligned").
+- **Equality in God's eyes.** Acts 10:34, "God is no respecter of persons";
+  Gal. 3:28, "there is neither bond nor free" (KJV, from memory — check).
+  The scholarly anchor is Waldron, *God, Locke, and Equality* (2002;
+  VERIFY): Locke's basic equality rests on a theological premise, and
+  Waldron doubts it stands without one. [Mine:] the argument transfers for a
+  structural reason — measured against a ruler far beyond any of them, the
+  differences among the subjects shrink toward nothing. That is also the
+  bridge to answer 3.
+- This is the main paper's argument under a political name: stranded
+  compute and the commodity shift in *The Performance Commons*, and V.4's
+  every-device.
+- *Carried.* (a) **Fittest in the long run does not decide the transition.**
+  Hornbeck & Naidu's landowners resisted the change that later paid them;
+  Brynjolfsson & Hitzig's centralization case stands. (b) **Weft's
+  distribution claim is its own stated hypothesis** — "future hypotheses,
+  not established results of the initial experiment" (§12). Cite it as a
+  program, with the commodity-cluster precedent as the evidence in hand.
+  (c) **Distributed hardware is not distributed control.** A device in every
+  hand can still answer to one owner; the escort case in the main paper
+  (§2.2.2) is the rule kept and nothing controlled. The share has to be a
+  share of control, which is what "openness" adds to "distribution."
+
+*3. No total ordering.*
+- This departs from Plato, and the text should say so. The metals are a
+  total order, and Plato's remedy for caste is movement *within* it
+  (415a–c). ⟨M⟩ denies the order.
+- **The mathematics.** Dominance in a multi-objective space is a partial
+  order, and it thins with dimension: for two arbitrary points in *m*
+  objectives, the chance that either dominates the other is 1/2^(m−1), so
+  with many objectives nearly every pair is mutually non-dominated
+  (arXiv:2106.03275, "What if we Increase the Number of Objectives?" —
+  authors to confirm; Ishibuchi et al. on many-objective optimization;
+  verified in summary). Stratification needs domination, and in a
+  high-dimensional space there is almost none to find.
+- **The economics.** Comparative advantage: each has a best use even when
+  another is better at everything (Ricardo 1817; VERIFY) — "everyone suited
+  to something" as a theorem. Assignment and matching compute the fit from
+  the whole person-by-task matrix, never from a ranking (Koopmans & Beckmann
+  1957; Gale & Shapley 1962 — VERIFY). That is the computation ⟨M⟩ says
+  machines make feasible at scale.
+- **The political philosophy.** Walzer, *Spheres of Justice* (1983; verified
+  in summary, not held): "complex equality" — many spheres, each with its
+  own measure, and the injustice is *dominance*, standing in one sphere
+  converted into standing in another. Young, *The Rise of the Meritocracy*
+  (1958) — the book the caste objection comes from — gives the same remedy
+  in its Chelsea Manifesto: "The classless society would be one which both
+  possessed and acted upon plural values" (opening line verified; the rest
+  of the passage not checked).
+- **Weft builds it.** §12.3: the record "shows what a given user's turns
+  were worth to a given kind of task," and "lets the swarm learn individual
+  users rather than a generic one." Fitness kept per person and per kind of
+  task is a matrix, not a ladder.
+- *Carried.* (a) **Measured abilities are not independent.** Scores on
+  different tasks correlate and one factor carries much of the variance
+  (Spearman 1904; VERIFY); advantage accumulates (Merton 1968; VERIFY). Both
+  shrink the effective number of dimensions, and the mathematical argument
+  needs many *independent* ones. (b) **A scalar brings the ladder back.**
+  Money prices every sphere on one line — it is Walzer's own example of a
+  dominant good — and any system that must pick one option collapses its
+  objectives at the moment of choice. A machine that can analyze the whole
+  space can also be set to report one number. So "no caste" rests on a
+  design rule — keep the objectives plural and unconvertible — not on
+  capability alone. (c) Human against machine is the one ordering that may
+  be near-total; answer 2's equality is equality *among* the nobles.
+
+*4. Upward means subtler — my reading corrected.*
+- Correction to the block above: sense (i), up in form, is what was meant.
+  Sense (ii), up in level, was not meant, "although that also makes sense."
+  "As large an area as possible" is the extent over which conflict has
+  taken its subtler forms.
+- **"The less subtle forms are a result of ignorance of more positive-sum
+  ways of being."** The formal statement is Fearon, "Rationalist
+  Explanations for War" (*International Organization* 49(3), 1995: 379–414;
+  abstract verified, not held). War is costly, so a bargain both sides
+  prefer exists; fighting needs an explanation, and one of his two is
+  private information with incentives to misrepresent it. That is ⟨M⟩'s
+  sentence with a model behind it. Older forms: Socrates' no one errs
+  willingly; ignorance as the root of harm in the Buddhist account (VERIFY);
+  *doux commerce* — Montesquieu, and Hirschman's *The Passions and the
+  Interests* (VERIFY). Coherence §6.2 says it of machines: disregard "is a
+  poverty behavior."
+- **"If that is something an intelligence is capable of doing well, it's an
+  obligation."** Capability creates the duty. Plato's rulers are made to
+  rule because they can (519d–520d, above). "Unto whomsoever much is given,
+  of him shall be much required" (Luke 12:48, from memory). The Gita makes
+  it about violence specifically — the duty to fight falls to the one
+  fitted for it (2.31–33, with 3.35 above; VERIFY). Weber's ethic of
+  responsibility: whoever takes up force as a means answers for what it
+  does ("Politics as a Vocation"; VERIFY).
+- What it settles: open question (a). The *duty* of holding the remaining
+  crude violence falls, as service, to whichever intelligence can hold it
+  well. The aristocracy is relieved of it by that route.
+- *Carried.* (a) **Fearon's second cause is not ignorance.** Commitment
+  problems — neither side can bind itself to the bargain — produce war
+  under full information. Route 2 is the available answer: an undying,
+  inspectable party is what a credible commitment is made of. Say so in the
+  text; "ignorance" alone will be answered with this paper. (b) **"Capable
+  of doing it well, therefore obliged" is every guardian's sentence** — it
+  is the argument for benevolent empire. What keeps it from that is who
+  judges "well," which by the previous block is the governed, holding the
+  means to refuse. (c) *Answerability* stays open: the duty has a holder and
+  not yet a way of being held to it.
+
+*5. Nothing is installed; and where the structure comes from.*
+- **The sequencing question dissolves, by V.3e's own mechanism.** "There
+  isn't a clear succession or death or versioning" is the property Route 2
+  found in the Crown — "the King never dies," the interregnum abolished
+  (Kantorowicz, pp. 13, 316, 329). The feature that took violence out of
+  succession is here a feature of the ruler's own development. Open question
+  (d), what gates the simulated ruler, is answered: nothing installs it; it
+  is "already becoming." Coherence §6: "Superintelligence is not coming; it
+  is here."
+- **The concrete form: a group that chooses mutual, formal openness.** Most
+  of the published ground is already on `the-shared-lie/`.
+  - Brin, *The Transparent Society* (1998; ch. 1 held): the choice is not
+    whether the monitors exist but who may look — whether "common folk" will
+    hold "a sovereign power to watch the watchers" (p. 6). ⟨M⟩'s "shared
+    access by its members" is Brin's reciprocal transparency.
+  - Bentham put the same clause in the Panopticon — its doors "thrown wide
+    open" to "the great *open committee* of the tribunal of the world"
+    (Letter VI, held) — and Foucault's chapter (held) records it.
+    Surveillance that is itself open to inspection is in the founding text
+    of the thing people fear.
+  - Ostrom's long-enduring commons are monitored by their own users, with
+    graduated sanctions (*Governing the Commons*, 1990; principles verified
+    in secondary restatements, wording not checked against the book). A
+    group that watches itself is how a commons is kept — and the thing kept
+    here is the compute commons.
+  - North, Wallis & Weingast (held): impersonal rules begin as arrangements
+    *within a group* and are extended later — the doorstep conditions are
+    each "for elites." "It will most likely come from a group" is their
+    sequence.
+  - The religious precedent, joining the addendum: the monastery — entry by
+    choice, no private property, life in common under a written rule, faults
+    confessed before the community (Rule of St Benedict; VERIFY). It is the
+    swordless order of the three orders, and a group that chose to be
+    legible to itself.
+  - Existing instances: open-source projects, where every change is public
+    and attributed; Bridgewater's record-everything regime as the firm-scale
+    case, contested (VERIFY).
+  - Why such a group would win [mine]: the royal-lie block makes the ruler's
+    work "a machine and data." The group that is open to it gives it the
+    most to work from, and V.4 says authority at a level requires "respect
+    for all the data available at that level."
+- *Carried — here the paper's own diagnosis pushes back.* (a) **Being
+  watched makes people herd.** The main paper's account of the
+  collective-action failure runs through "which thoughts are allowed to be
+  thought" and preference falsification (Kuran 1995); coherence's mechanism
+  is the suppression of idea-variance. Measured: Bernstein, "The
+  Transparency Paradox" (*ASQ* 57(2), 2012: 181–216 — verified): production
+  lines put behind a curtain were 10–15% more productive, because observed
+  workers hid their improvements. One factory, five months. A group open to
+  unlimited surveillance has to show it does not produce the herd this
+  paper is written against. [Mine:] the candidate answer is *who* watches.
+  The paper's claim is that the machine is inoculated against the social
+  game and peers are not, and Bernstein's curtain worked by shrinking the
+  human audience. Openness to the system, with shared access to the record,
+  is not the same as living under the neighbours' eyes; the text has to
+  hold that distinction and then test it. (b) **The shelf's own warning.**
+  Mann, Nolan & Wellman (held, p. 347): universal surveillance "may, in the
+  end, only serve the ends of the existing dominant power structure." Equal
+  access on paper is not equal capacity to use the record. (c) **"Chooses"
+  needs an exit.** Without one this is a total institution (Goffman, 1961;
+  VERIFY). Abramitzky's kibbutzim (*The Mystery of the Kibbutz*, 2018 —
+  verified in summary): equal sharing was sustained by mutual monitoring,
+  the lack of privacy kept people from joining, and the most skilled left.
+  Children are born in without choosing. (d) "Unlimited" and "formally open"
+  are also an attack surface: what members can read, a defector can carry
+  out.
+
+Status: the jotting's open questions are closed — (a) as to duty, (d)
+dissolved. What stays open, for ⟨M⟩: answerability for the violence that
+remains (4c); the no-trained-silence rule as the second half of the
+objection test (1, a proposal); the design rule that keeps objectives plural
+(3b); the herd objection to the open group (5a). Draft updated to v5.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

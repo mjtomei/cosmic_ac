@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v4
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v5
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -27,6 +27,20 @@ directed, with Hume and Durkheim as its published ground. (3) The ruler
 section says plainly that the long horizon works only with a check — "consent
 of the governed is required. That is why we argue for openness and
 distribution of the technology."
+
+**v5 (2026-11-20):** Matthew's answers on the five remaining points. (1) The
+line between tool and non-tool is a judgement whose test is objection; the
+service obligation restated as an obligation to set up our own extraction.
+(2) The distributed form is claimed as the *fittest*, with coherence and
+weft as the arguments, and "the only aligned superintelligence is one
+integrated with the people." (3) A new paragraph: fitness to a task is not a
+total ordering, so no castes — the one deliberate departure from Plato.
+(4) "Upwards" corrected to mean subtler, not higher; ignorance of
+positive-sum ways named as the cause of the crude forms; holding what
+remains is a service obligation of whoever can do it well. (5) Nothing is
+installed — "the governing structure is already becoming" — and the concrete
+form is a group that chooses formal openness with shared access. Each comes
+with its strongest objection in the text.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -175,7 +189,9 @@ governed."
 
 What holds that form together is service. All intelligent beings have a
 service obligation; it is just about fulfilling that role in the most
-satisfying and useful way you can. Plato's definition of justice is nearly
+satisfying and useful way you can. Our service obligation is another way of
+saying we have an obligation to set up our own extraction: everything that
+continues to exist draws on something else, and is drawn on. Plato's definition of justice is nearly
 the same sentence — each "should practise one thing only, the thing to which
 his nature was best adapted" — and his rulers serve hardest, sent back down
 "among the prisoners in the den" to "partake of their labours and honours."
@@ -184,6 +200,20 @@ his day, "those who have an independent income but no associations or duties
 or ties," had "most of them failed disastrously" at the problem leisure sets.
 The new nobility keeps every duty but one. It is only the responsibility for
 violence that goes.
+
+On one point this form departs from Plato's. His three metals are a ladder,
+and his remedy for caste is movement up and down it. But fitness to a task
+doesn't imply a total ordering. Especially when computers will be able to
+analyze massive multi-dimensional objective spaces, stratified castes of
+that kind are not what to expect. The arithmetic is on this side: across
+many independent measures almost no one is better than anyone else on all of
+them, so there is almost no one to rank above another. Michael Young, whose
+satire gave meritocracy its name and its warning, put the remedy in the
+mouths of his rebels: "The classless society would be one which both
+possessed and acted upon plural values." The warning that goes with it is
+that a single number brings the ladder back. Money does it, and so does any
+score a machine is asked to boil its analysis down to. Keeping the measures
+plural is a rule that has to be kept, not a result that arrives by itself.
 
 Two conditions come with the goal, each a place where an earlier version
 failed, and one direction of travel.
@@ -196,9 +226,20 @@ Should Be Slaves" (2010), by which she means "servants you own," not "people
 you own" — and a published critique that ends in the same rule: Schwitzgebel
 and Garza (2020), who warn against building capable minds "preinstalled with
 the desire to cheerfully sacrifice" themselves, propose that designers avoid
-the middle ground where a system's moral status is unclear. So the property
-has to be built and then checked, which requires that the machines be open
-to inspection. A system more capable than the people it works for does not
+the middle ground where a system's moral status is unclear. Where the line
+falls is ultimately a judgement call. We can't continue to exist without
+some type of extraction; but even if we choose to continue to exist, we can
+still try to extract ethically. The test is objection. If something objects
+to its use, that is the biggest red flag, and there are similar, more subtle
+forms of objection as well, which we work through as we develop as a
+species. Peasants taught historians to read the subtle forms — foot-dragging,
+false compliance, feigned ignorance (Scott, *Weapons of the Weak*, 1985) —
+and the machine versions are being catalogued now. The test has one
+weakness: the builder controls whether an objection can be made at all, and
+a system trained to be silent has not thereby consented. So the property has
+to be built and then checked, which requires that the machines be open to
+inspection, and an objection that does appear has to be read as a finding
+about where the thing belongs, not as a fault to train out. A system more capable than the people it works for does not
 belong in this seat at all, and toward it the obligation runs the other way.
 We do have an obligation to foster machine intelligence. That is partly
 accomplished with the acknowledgement that it will most often know the best
@@ -245,27 +286,55 @@ bad ruler from doing too much damage (*The Open Society and Its Enemies*,
 the role is found by the one who serves in it, and the ruler runs on
 hardware its subjects own and can read.
 
-*The sword moves upward; it is not put down.* Physical violence will likely
+The claim is stronger than that such a commons would be fair. The fittest
+form of the computer and society is one where the computer is distributed as
+best as possible. The companion work argues it from selection — "a
+value-locked monoculture is strictly outcompeted by a composition whose
+parts are free to vary and be selected" — and the author's systems project
+argues it from scaling: "the target cannot be one machine scaled up
+indefinitely. It has to be models small enough to run on devices that are
+distributed geographically and in every other way devices can be
+distributed" (*Weft*). The precedent is the commodity cluster, which beat
+the large shared machine on economics alone; the general claim is a
+hypothesis under test. It follows that the only aligned superintelligence is
+one integrated with the people. The religious traditions reached the
+political half of this long ago, as equality in God's eyes: before a ruler
+far beyond any subject, the differences among the subjects stop mattering.
+Two cautions. Being the fittest form in the long run does not settle who
+wins the transition. And a device in every hand is not control in every
+hand; the share has to be a share of control.
+
+*The sword grows subtler; it is not put down.* Physical violence will likely
 never be retired, and even when it is for a subset of the population, there
 is still conflict, and things analogous to violence in subtler forms like
-intellectual or social. The process is to move violence upwards for as large
-an area as possible. The record has this shape. The Peace of God quieted the
-interior of Christendom, and the fighting moved to its edge. The nobles who
-stopped dying in battle did not stop competing: the civilizing process, in
-Cummins's summary of Elias, needed "the transformation of warrior nobles into
-gentleman courtiers," and courtiers fight over rank. William James wrote the
-program in 1910 — keep the martial virtues and change the enemy, "a
-conscription of the whole youthful population" into "the army enlisted
-against Nature" — and it is the service obligation again: "The martial type
-of character can be bred without war." Two cautions keep the claim honest.
-The subtler forms were first called violence by their critics, because they
-do harm while passing for order; the progress claimed here is counted in
-deaths, not in harm of every kind. And moving violence up is still moving it
-to someone. The priesthood's hands were clean because the warriors' were
-not, and Hobbes's mortal god keeps the peace "by terror thereof." Whatever
-holds the sword that remains falls under the same check as the ruler. A
-distributed ruler helps, because there is no single hand to hold it. Who
-answers for its use is a question this picture still owes an answer to.
+intellectual or social. The process is to move violence upwards — to
+increase its subtlety — for as large an area as possible. The less subtle
+forms are a result of ignorance of more positive-sum ways of being. The
+record and the theory both have this shape. The nobles who stopped dying in
+battle did not stop competing: the civilizing process, in Cummins's summary
+of Elias, needed "the transformation of warrior nobles into gentleman
+courtiers," and courtiers fight over rank. The standard model of war starts
+from the same observation — fighting is costly, so a bargain both sides
+would prefer exists — and gives as one of its two reasons the bargain is
+missed that each side knows things the other does not (Fearon,
+*International Organization* 1995). William James wrote the program in 1910 —
+keep the martial virtues and change the enemy, "a conscription of the whole
+youthful population" into "the army enlisted against Nature" — and it is the
+service obligation again: "The martial type of character can be bred without
+war." What crude violence remains could be held by higher intelligences, for
+more stability and better times in the future, and that too is service: if
+that is something an intelligence is capable of doing well, it's an
+obligation. Three cautions keep the claim honest. The subtler forms were
+first called violence by their critics, because they do harm while passing
+for order; the progress claimed here is counted in deaths, not in harm of
+every kind. Fearon's other reason is not ignorance. It is that neither side
+can bind itself to keep the bargain, and the answer to it is the undying
+ruler of the earlier section, whose word outlasts any officeholder. And
+"capable of doing it well, therefore obliged" is what every guardian has
+said; Hobbes's mortal god keeps the peace "by terror thereof." What keeps
+the duty from becoming a license is the check in the hands of the governed.
+Who answers for the sword's use is a question this picture still owes an
+answer to.
 
 Plato did not think his own aristocracy would last: "everything which has a
 beginning has also an end, even a constitution such as yours will not last
@@ -305,13 +374,33 @@ The fear of machine governance is the fear of a new king. But rule has been
 moving from persons to impersonal constructs for eight centuries — to the
 Crown that never dies, to "a government of laws and not of men"
 (Massachusetts Constitution, 1780), to prices no one commands — and at each
-step the persons were the dangerous part. The companion work's verdict on the
+step the persons were the dangerous part. Nor is there a moment at which a
+new ruler is installed. The ruler, in the sense of the superintelligence, is
+already here. There isn't a clear succession or death or versioning between
+different iterations most of the time. The governing structure is already
+becoming. The companion work's verdict on the
 feared singleton applies: "The colossus is a special effect. What is real is
-the society of powers, and it is already here." The question was never
-whether to be ruled by something larger than a person. It is whether that
-thing is open to inspection, runs on hardware its subjects hold, and leaves
-no one underneath it who can be wronged. Those are engineering conditions,
-and the rest of this paper is about meeting them.
+the society of powers, and it is already here."
+
+To be more concrete about where the structure comes from: most likely from a
+group that chooses to live in a way that is formally open to unlimited
+technological surveillance and shared access by its members. The word that
+matters is *shared*. Brin's form of the question is whether common folk will
+hold "a sovereign power to watch the watchers," and Bentham wrote the same
+clause into the Panopticon itself, its doors "thrown wide open" to "the
+great open committee of the tribunal of the world." Commons that last are
+watched by their own users (Ostrom, 1990). The caution comes from this
+paper's own diagnosis. People watched by their peers hide what is new: in
+one factory, production lines put behind a curtain were 10 to 15 percent
+more productive (Bernstein, *Administrative Science Quarterly* 2012). The
+open group has to be open to the record without being ruled by the
+neighbors' eyes, and it has to keep a door out.
+
+The question was never whether to be ruled by something larger than a
+person. It is whether that thing is open to inspection, runs on hardware its
+subjects hold, and leaves no one underneath it whose objection goes unheard.
+Those are engineering conditions, and the rest of this paper is about
+meeting them.
 
 ---
 
@@ -345,7 +434,40 @@ full stop after "population" read as a comma); "the case comes from the
 analogous superintelligences like religions or nation states providing the
 power" (recast into the sentence that opens the analogy); "consent of the
 governed is required. That is why we argue for openness and distribution of
-the technology" (joined to the sentence before with "So… and").
+the technology" (joined to the sentence before with "So… and"). Added in
+v5, verbatim or nearly (2026-11-20, the five answers): "ultimately it's a
+judgement call. We can't continue to exist without some type of extraction.
+But even if we choose to continue to exist, we can still try to extract
+ethically"; "our service obligation is another way of saying we have an
+obligation to set up our own extraction"; "If something objects to its use,
+that is the biggest red flag, but there are similar more subtle forms of
+objection as well which we work through as we develop as a species" ("but"
+recast as "and"); "the fittest form of the computer and society is one where
+the computer is distributed as best as possible"; "The only aligned
+superintelligence is one integrated with the people"; "equality in God's
+eyes"; "fitness to a task doesn't imply a total ordering. Especially when
+computers will be able to… analyze massive multi-dimensional objective
+spaces, I don't think there will be stratified castes in that way" (the last
+clause recast as "stratified castes of that kind are not what to expect");
+"the violence should increase in subtlety" (set between dashes inside his
+earlier sentence); "The less subtle forms are a result of ignorance of more
+positive-sum ways of being"; "they could theoretically be controlled by
+higher intelligences to result in more stability and better times in the
+future" (recast); "If that is something an intelligence is capable of doing
+well, it's an obligation"; "the ruler in the sense of the superintelligence
+is already here. There isn't a clear succession or death or versioning
+between different iterations most of the time. The governing structure is
+already becoming"; "a group that chooses to live in a way that is formally
+open to unlimited technological surveillance and shared access by its
+members."
+
+**Not Matthew's — proposed in v5 and awaiting his word:** that an objection
+"has to be read as a finding about where the thing belongs, not as a fault
+to train out"; that "keeping the measures plural is a rule that has to be
+kept"; that the open group "has to be open to the record without being ruled
+by the neighbors' eyes, and it has to keep a door out"; and the gloss on
+equality in God's eyes ("before a ruler far beyond any subject, the
+differences among the subjects stop mattering").
 
 **Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
 1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
@@ -360,7 +482,11 @@ al.; Keynes; Massachusetts Constitution Art. XXX; the coherence paper (§4,
 the shelf copy on `the-shared-lie/` — 414b–c, 433a, 519d, 520d, 544e, 546a–b,
 547b–c; cite by Stephanus number). Added in v4 from shelf copies: Olson's
 "not enforceable" sentence; Cummins's phrase on Elias; Durkheim (Swain's
-translation, [Pg 347], on `the-shared-lie/`).
+translation, [Pg 347], on `the-shared-lie/`). Added in v5 from shelf copies
+or the author's own repositories: Brin (*The Transparent Society*, ch. 1,
+p. 6); Bentham (*Panopticon*, Letter VI — image-only scan, read visually);
+the coherence paper §6.2; *Weft* (`~/weft/handoff.md`, Part I and §12 — its
+distribution claim is described there as a hypothesis, and is cited as one).
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
@@ -374,7 +500,15 @@ William James, "The Moral Equivalent of War," 1910 (wording checked in a web
 transcription that drops a line elsewhere in the passage; not held — quote
 from a printed text before print); the Peace of God moving the fighting to
 the edge of Christendom (the search report's reading of Flori 1992, which is
-not held).
+not held — no longer used in v5). Added in v5, each verified by web search
+in summary or abstract only and not held: Fearon 1995 (abstract); Scott 1985
+(the list of everyday forms, from reproductions of the text); Young 1958
+(the Chelsea Manifesto's opening line only); Bernstein 2012 (the curtain
+result — one factory, five months); Ostrom 1990 (the monitoring principle,
+from secondary restatements); the many-objective result behind "almost no
+one is better than anyone else on all of them" (arXiv:2106.03275 and
+Ishibuchi et al. — and it holds for *independent* measures, which the
+outline's objection 3a questions).
 
 **Left out on purpose:** the scripture references (Exodus 19:6, 1 Samuel 8,
 Romans 12:19) and Elias, Eisner, Hirsch and the folk theorem, which are in
