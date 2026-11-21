@@ -4701,7 +4701,8 @@ New today — five things, none in the outline before:
 5. **The asymmetry of awareness, and a cost of pretending.** October's cost
    was hidden misuse. Here there is a second: those who act as though
    privacy still held fail to act, and people are hurt by that.
-[Reading, mine — to be corrected.] It also locates what yesterday's block
+[Reading, mine; confirmed by ⟨M⟩ the same day — "You are right on your
+integration."] It also locates what yesterday's block
 left open under "too many problems": today the band is drawn by the limits
 of detection and by unreviewed discretion. Nobody chose it. The open society
 has to choose it. That does not say who chooses; it says the question can no
@@ -4788,11 +4789,13 @@ the pages named, unless marked. Not held unless marked.
   move as prices: a tolerance need not be a line. It can be a computation —
   what was done, what it cost anyone, the record of the person who did it.
   The 2026-11-16 leeway sentence is this already, said of a firm.
-- **Uncomputability (yesterday) gives the slack a reason.** [Mine.] If the
+- **Uncomputability (yesterday) gives the slack a reason.** [Mine; not among
+  the points put to ⟨M⟩ when he confirmed the others.] If the
   final answer about what is best cannot be computed, a system that punished
   every departure from its present rules would be enforcing a guess. The
   written tolerance is the room in which the rules get tested.
-- **Reputational liquidity.** [Mine.] Its question — why aren't those
+- **Reputational liquidity.** [Mine; confirmed by ⟨M⟩ the same day.] Its
+  question — why aren't those
   executives punished? "not enough manpower" — and today's are one fact seen
   from two sides. Scarce attention has protected the powerful wrongdoer and
   the harmless technical offender alike. Agents make attention abundant. The
@@ -4827,12 +4830,137 @@ the pages named, unless marked. Not held unless marked.
    candidate, from secondary reports only: the Virginia Tech Review Panel
    (2007) found university offices had misread privacy law and withheld
    information from one another. That is good actors over-applying privacy,
-   which is near his point and may not be it. He should say which cases he
-   has in mind.
+   which is near his point and may not be it. *Answered the same day — see
+   the next block: the worst cases cannot be listed, because being hidden is
+   what makes them the worst.*
 
 Status: recorded. Draft updated to v10 with one paragraph, in his sentences.
-Shelf: of the works above only Yokum, HRW and the Reuters piece are held;
-the rest are listed in the shelf README as not held.
+Shelf, after the fetch of 2026-11-21: held — Yokum, HRW and the Reuters piece
+(`the-shared-lie/`), and on the V.3e shelf Stigler (the NBER reprint), Kerr
+(book proofs), Casey & Niblett (published version), Kleinberg et al. (the
+NBER working paper), Jackson (the Justice Department's release) and
+Marlinspike (rendered from his site). The quotations from Jackson, Kerr,
+Casey & Niblett and Stigler were checked in those files. Not held: Surden,
+Stuntz, Goncalves & Mello, Kaplow (open copies that refused a script — on
+Matthew's browser list) and Becker, Goldstein, Rehavi & Starr, Black,
+McCubbins & Schwartz, Shay et al. (no open copy reported).
+
+**V.3e — the worst harms are the hidden ones (Matthew, 2026-11-21; his answer
+to carried item 5 above, which asked for cases).**
+⟨M⟩ We definitionally can't say what the worst harms are because they are
+hidden, both **the criminals who don't get caught because they use
+surveillance technologies for their benefit or otherwise avoid detection, and
+the lesser criminals who would not have been targeted if those worse
+criminals were seen.** Any case of parallel construction or entrapment
+(including things which would be colloquially understood as entrapment but
+not currently legally) point to the harm. ⟨/M⟩
+And on the integration section of the block above: ⟨M⟩ You are right on your
+integration. ⟨/M⟩ [That covers the three points as they were put to him: a
+tolerance can be a computation; the band is today drawn by the limits of
+detection and by unreviewed discretion; scarce attention has protected the
+powerful wrongdoer and the harmless offender alike.]
+
+[What it corrects.] The request for cases mistook the claim. A list of cases
+is a list of what was seen. His claim is about what is not: the absence of a
+count is the content of the claim, not a hole in it. What can be shown is
+the visible edge — parallel construction, and entrapment in the wide sense.
+
+*New in this statement.*
+1. **Two hidden harms, and the second is a displacement.** The serious
+   offender who is never seen; and the lesser offender who is punished in
+   that offender's place, because enforcement goes where it can see.
+2. **Surveillance is used by criminals too, to avoid detection.** The
+   earlier statements had it used by governments and vendors.
+3. **Parallel construction and entrapment are evidence, not the harm
+   itself.** Each is a place where the selection of the target shows.
+4. **Entrapment in the colloquial sense counts.** The legal test is narrower
+   than the thing people mean by the word.
+
+*Published ground, by claim.* Verified 2026-11-21 as marked.
+- **"Definitionally can't say… because they are hidden."** The "dark figure"
+  of crime: Biderman & Reiss, "On Exploring the 'Dark Figure' of Crime"
+  (*Annals of the American Academy of Political and Social Science* 374,
+  1967; abstract read, not held). Their conclusion is his second clause as
+  well as his first: the question is not how much of the dark figure a new
+  instrument reveals but "what will be the selective properties" of that
+  instrument. A way of seeing chooses whom it sees.
+- **Criminals who use surveillance for their benefit.** US Department of
+  Justice, Office of the Inspector General, *Audit of the FBI's Efforts to
+  Mitigate the Effects of Ubiquitous Technical Surveillance* (Audit 25-065,
+  June 2025, redacted version; **held**, passage read in the file): in 2018,
+  during the "El Chapo" case, a hacker hired by the cartel obtained an FBI
+  official's call records and phone location and used "Mexico City's camera
+  system" to follow him and identify the people he met; by the case agent's
+  account the cartel used the information "to intimidate and, in some
+  instances, kill potential sources or cooperating witnesses." The
+  report says some in the FBI and CIA call the threat "existential." This is
+  "bad actors are aware of the true state of things… and take advantage of
+  it," from the government's own auditor.
+- **"The lesser criminals who would not have been targeted."** Enforcement
+  follows visibility. Jackson again (held): the prosecutor is supposed to
+  choose the cases where "the offense is the most flagrant, the public harm
+  the greatest, and the proof the most certain" (wording from the Jackson
+  List transcription; the held scan's text layer is poor). When the first two
+  are hidden, the third decides. Stuntz, "Race, Class, and Drugs" (*Columbia
+  Law Review* 1998 — content from model knowledge, VERIFY): drug enforcement
+  concentrates on street markets because they are cheap to watch. Lum &
+  Isaac, "To Predict and Serve?" (*Significance* 2016 — abstract only,
+  VERIFY the result): a system trained on police records sends police back
+  to where records already are.
+- **Parallel construction points to it.** HRW 2018 (held; read in the file):
+  with the practice in use, violations "may go unnoticed" and "judges may
+  never evaluate" the surveillance; and HRW "received conflicting
+  information about the frequency of parallel construction." It cannot be
+  counted, by design. [Mine.] It bears on his second harm directly: the
+  person convicted this way is never told how he was picked, so the picking
+  cannot be contested.
+- **Entrapment, legal and colloquial.** The federal defence turns on
+  predisposition (*Jacobson v. United States*, 1992 — from the Justice
+  Department's manual, in summary): if the government shows the defendant
+  was already disposed to the crime, inducing him to commit it is not
+  entrapment. The gap ⟨M⟩ names is documented in two lines of cases, both
+  from secondary reports only and VERIFY before use: the ATF's invented
+  "stash house" robberies, which several federal judges have condemned from
+  the bench while convictions stood; and terrorism stings — Human Rights
+  Watch and Columbia Law School's Human Rights Institute, *Illusion of
+  Justice* (2014), on plots proposed or led by informants. McAdams, "A
+  Tempting State: The Political Economy of Entrapment" (2005 working paper;
+  not read — VERIFY) is the economic treatment.
+  [Mine.] An invented crime is enforcement capacity spent making a visible
+  offender out of someone inducible, while the offender who needs finding
+  stays hidden. It is his displacement in its plainest form.
+
+*How it joins.*
+- **It is the test for objections, run on the present.** Is there a solution
+  with all the data open? The dark figure is the data that is missing. The
+  "upsides of public review" in the block above are, concretely, that the
+  dark figure shrinks for everyone at once and the selection of targets can
+  be read off the record.
+- **One measured instance is already on the shelf.** 404 Media's Flock
+  Safety series (held, `the-shared-lie/`): the misuse was found because
+  audit logs existed and could be requested. A partly open record showed
+  what a closed one would have hidden.
+- **Reputational liquidity.** "Why aren't those executives punished?" is the
+  first hidden harm; the Florida discount and the stings are the second.
+
+*Carried.*
+1. **A claim about what is hidden cannot be sized from inside.** Its honest
+   form is a prediction: open a record and it will show worse offenders than
+   the ones now punished, and targets chosen for convenience. The partial
+   openings so far — records requests, inspectors' audits, leaks — are the
+   only tests, and they are not samples.
+2. **The capacity to hide does not vanish equally.** The OIG report is about
+   an adversary with money and skill. In a society with almost no privacy,
+   whoever can still buy some has what the cartel had. This is the unequal
+   capacity already carried against the open group, with a case.
+3. **Seeing the worse offender does not by itself spare the lesser one.**
+   Under statutes written for partial visibility, an enforcer who sees both
+   can punish both. The displacement ends only with item 3 of the block
+   above — the law narrowed first or together.
+
+Status: recorded; no change to the draft. Sources: the OIG audit is new to
+the shelf; Biderman & Reiss, McAdams and Lum & Isaac have open copies that
+refused a script and are on Matthew's browser list.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
