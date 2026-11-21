@@ -4118,7 +4118,9 @@ draft; github.com/mjtomei/omerta; read 2026-11-20).
    Hayek's ground — does it economize on knowledge as well as a price does? —
    and that is a measurable claim belonging with the Hayek-criterion section.
 2. **A dimension that can be traded will be priced, and prices are one line
-   again.** The Tiv spheres fell this way. So the dimensions that matter must
+   again.** *(Corrected by ⟨M⟩, next block: prices can be multidimensional
+   and can be computations; reputation is itself a market. Withdrawn as
+   stated.)* The Tiv spheres fell this way. So the dimensions that matter must
    not transfer — omerta's "trust must be earned locally, not imported," its
    transfer burns. But what cannot be transferred is reputation, not
    currency. The structure is two layers, one that circulates and one that
@@ -4142,6 +4144,128 @@ draft; github.com/mjtomei/omerta; read 2026-11-20).
 Status: objection 3b answered in principle by ⟨M⟩; objection 5a answered
 from omerta's text. Open for ⟨M⟩: which layer is the money (2), and how
 "holistic" squares with "only verifiable harm" (3). Draft updated to v6.
+
+**V.3e — prices as computations; reputation as a market (Matthew,
+2026-11-20; corrects carried objection 2 of the money block).** Two
+messages, wording preserved.
+⟨M⟩ That's not true about pricing. In an economy with computer intelligence
+controlled transactions, **prices can be multidimensional and can be
+computations themselves.** They don't have to be kept as simple as they are
+today. It goes back to the money is memory idea. Ultimately what is being
+done is, **you are trying to collapse the future into the present in the
+computer.** Any quantified criticism you can make can be incorporated into
+the pricing algorithm. ⟨/M⟩
+⟨M⟩ Yes, I am saying **reputation is a market in a meaningful sense.** The
+same thing is computable, and even better versions are as well. ⟨/M⟩
+
+[What it corrects.] I wrote that any dimension that can be traded will be
+priced, "and prices are one line again," and that what cannot be transferred
+"is reputation, not currency." Both rested on prices as they are kept today:
+one number per good, the same for every buyer, with free resale. Under those
+three conditions exchange rates are forced to agree and a holding reduces to
+one number. None of the three is a law. Remove them and a price is a
+function — of the parties, their histories, the state of the world — and
+nothing forces it onto a line. The correction stands. The line I drew
+between reputation and currency he denies directly: reputation is itself a
+market.
+
+*Published ground — prices that are already computations.*
+- **In theory a price system was never one number.** Arrow–Debreu: a price
+  for each good *at each date in each state of the world*; Arrow's
+  securities paper shows contingent claims can carry it (*RES* 31(2), 1964:
+  91–96; citation verified, text not held). That model is also "collapse the
+  future into the present" stated exactly — every future delivery under
+  every contingency, traded now. What stood between the model and the world
+  was bookkeeping: no one can keep that many markets. ⟨M⟩'s sentence is that
+  the computer keeps them.
+- **Prices that differ by buyer and by bundle are sometimes *required*.**
+  Bikhchandani & Ostroy, "The Package Assignment Model" (*JET* 107(2), 2002:
+  377–406; abstract verified, not held): where goods are valued in packages,
+  equilibrium may need "non-linear non-anonymous pricing." The simple price
+  is the special case.
+- **Deployed.** Electricity: the price at each node of the grid is the dual
+  variable of an optimization over the whole network (locational marginal
+  pricing, after Schweppe et al.; verified in secondary sources). Ad
+  auctions compute a price per query per bidder; automated market makers and
+  Hanson's market scoring rule define the price as a function (VERIFY both).
+  Kantorovich's shadow prices are the origin — a price as the output of a
+  computation (VERIFY).
+- **"Any quantified criticism… can be incorporated" is the mechanism-design
+  program.** Pigou: a harm the market leaves out is put into the price. On
+  the shelf: Myerson 2008, Hurwicz 2008, and Shahidi et al. 2025 ("The
+  Coasean Singularity"): by lowering the costs of "preference elicitation,
+  contract enforcement, and identity verification, agents expand the
+  feasible set of market designs."
+- **The computational side of the calculation debate is held too.** Cottrell
+  & Cockshott 1993: calculation without market prices "is now technically
+  feasible."
+- **Tie in this outline — V.3d.** ⟨M⟩, 2026-08-21: "that simulation is what
+  moves the cost to the present moment." A price computed over simulated
+  futures is that sentence as an economic instrument: the cost that had no
+  present holder gets one. With "money is memory" it makes a pair — money
+  collapses the past into the present, the computed price collapses the
+  future into it.
+
+*Reputation as a market.*
+- **Economists have treated it as one.** Tadelis, "What's in a Name?
+  Reputation as a Tradeable Asset" (*AER* 89(3), 1999: 548–563; verified in
+  summary, not held): a firm whose only asset is its name, and a market in
+  names that stays active. Shapiro 1983 — the price premium as the return on
+  reputation (VERIFY). Omerta cites Tadelis 2016 and Resnick for the measured
+  side.
+- **The philosophers' version is closer to ⟨M⟩'s.** Brennan & Pettit, *The
+  Economy of Esteem* (OUP, 2004; abstract verified, not held): no one can
+  buy another's good opinion, yet esteem is in limited supply and real
+  demand and "is allocated in society according to systematic determinants."
+  An economy without sale; they call it the "intangible hand." That is "a
+  market in a meaningful sense."
+- **Computable:** PageRank and EigenTrust compute standing from the record
+  (omerta's related work). "Even better versions" is omerta's trust relative
+  to the observer.
+- **In this outline** it is *reputational liquidity* (V.3a(e)), said
+  outright.
+
+*What survives of the objection — conditions, not the claim.*
+1. **Prices that differ by person need resale to be on the record.** A
+   price that depends on who is buying invites the favoured buyer to buy for
+   everyone else, and that arbitrage is what flattens prices into one line
+   (the textbook condition for price discrimination; VERIFY). Computed
+   prices are stable only where transfers are visible — omerta's transfer
+   burns do exactly this. So the open record of answer 5 is not a separate
+   commitment. It is what makes multidimensional pricing possible.
+2. **Each criticism can be incorporated; not all of them together.**
+   Myerson & Satterthwaite (*JET* 29(2), 1983: 265–281; abstract verified):
+   no mechanism for trade between two parties is at once efficient,
+   incentive-compatible, voluntary and unsubsidized. Arrow's theorem is the
+   general form. The pricing algorithm absorbs any quantified objection, and
+   then has to rank the objections it cannot satisfy together. That ranking
+   is a choice, and by the consent answer it belongs to the governed.
+3. **Whose computer.** A price computed for each person from that person's
+   record is, in a seller's hands, perfect price discrimination. Dubé &
+   Misra, "Personalized Pricing and Consumer Welfare" (*JPE* 131(1), 2023;
+   held, `democratization-of-counsel/`): machine-set personal prices raised
+   profit, and "total consumer surplus declines under personalized pricing,"
+   though "over 60% of consumers benefit." Same instrument, opposite
+   distributions. What decides between them is whether the computation is
+   open — omerta: "Trust scores are deterministic — anyone can verify the
+   calculation" — and whether each side has its own agent (V.3a(e), OLIVER).
+4. **Computation has limits of its own.** Finding market-clearing prices is
+   hard in general (Papadimitriou & Yannakakis 2010; Daskalakis, Goldberg &
+   Papadimitriou 2009 — both held, not re-read for this), and the future can
+   be collapsed into the present only as far as it can be described; the
+   list of states is never complete (Knight 1921; VERIFY). [Mine:] this is
+   less an objection than ⟨M⟩'s royal-lie statement applied to prices — the
+   computed price is the description the parties cannot yet fault, replaced
+   when they can.
+5. **"Quantified."** What cannot be put as a number stays outside the
+   algorithm — Neurath's point, and weft's own caveat about "an objective
+   humans were shaped by and cannot state."
+
+Status: carried objection 2 of the money block is withdrawn as stated and
+replaced by condition 1 here. The two questions put to ⟨M⟩ are answered —
+there is no line between the money and the reputation (both markets, both
+computed), and [my reading] "holistic" means everything that can be
+quantified. Draft updated to v7.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

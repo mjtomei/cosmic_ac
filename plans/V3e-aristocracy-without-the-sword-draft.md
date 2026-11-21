@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v6
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v7
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -49,6 +49,12 @@ cryptocurrency," as in his Omerta work. The no-total-ordering paragraph now
 ends on that. The closing section's caution about peer surveillance is
 answered from the Omerta whitepaper's own text ("fair surveillance"), which
 replaces a sentence of mine.
+
+**v7 (2026-11-20):** Matthew's correction on pricing. v6 said any tradable
+dimension gets priced onto one line; he answered that "prices can be
+multidimensional and can be computations themselves," and that "reputation
+is a market in a meaningful sense." The money paragraph is rewritten on that
+basis, with the three conditions under which it holds.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -233,11 +239,32 @@ depends on who is asking, and about what. So you end up with something like
 a multi-dimensional trust-based cryptocurrency. The author's Omerta project
 is an early step: "Trust is not global. Each observer computes trust
 relative to their position in the network," which is "exactly how human
-trust works." The old objection still has to be met. Mises held that without
-money nothing can be reduced "to a common denominator," and so nothing can
-be compared; and any dimension that can be traded will be priced, which is
-one line again. So what carries the trust must not be transferable, and the
-weighing is done by each person's own agent and by no center.
+trust works." Reputation is a market in a meaningful sense, and the same thing
+is computable.
+
+Mises held that without money nothing can be reduced "to a common
+denominator," and so nothing can be compared. That describes prices as they
+have had to be kept. In an economy with computer intelligence controlled
+transactions, prices can be multidimensional and can be computations
+themselves; they don't have to be kept as simple as they are today. The
+theory always allowed it — a complete price system has a price for every
+good at every date in every state of the world (Arrow, 1964) — and some
+markets already work this way: the price of electricity at each point on a
+grid is read off an optimization over the whole network. It goes back to
+money as memory. Ultimately what is being done is trying to collapse the
+future into the present in the computer, and any quantified criticism one
+can make can be incorporated into the pricing algorithm.
+
+Three conditions come with this. Prices that differ from person to person
+hold only where resale is on the record, which is one more reason the record
+is open. Every quantified criticism can be incorporated, but they cannot all
+be satisfied together (Myerson and Satterthwaite, 1983), so someone ranks
+them, and that ranking belongs to the governed. And a price computed from a
+person's record is, in a seller's hands, a way to take the whole surplus:
+where machine-set personal prices were tested, "total consumer surplus
+declines under personalized pricing" (Dubé and Misra, *Journal of Political
+Economy* 2023). The computation has to be open, and each side needs its own
+agent.
 
 Two conditions come with the goal, each a place where an earlier version
 failed, and one direction of travel.
@@ -495,13 +522,21 @@ first is that computers can easily keep track of much more holistic and
 multi-dimensional scores. The second is that more intelligent computers can
 implement systems of trust much more similar to what humans use. So you end
 up with something like a multi-dimensional trust-based cryptocurrency"
-("intelligent" for his "intelligenct").
+("intelligent" for his "intelligenct"). Added in v7, verbatim or nearly: "In
+an economy with computer intelligence controlled transactions, prices can be
+multidimensional and can be computations themselves. They don't have to be
+kept as simple as they are today. It goes back to the money is memory idea.
+Ultimately what is being done is, you are trying to collapse the future into
+the present in the computer. Any quantified criticism you can make can be
+incorporated into the pricing algorithm"; "reputation is a market in a
+meaningful sense. The same thing is computable."
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
-to train out"; that "what carries the trust must not be transferable, and
-the weighing is done by each person's own agent and by no center" (v6;
-replaces the v5 sentence on keeping the measures plural); and the gloss on
+to train out"; the three conditions on computed prices in v7 (resale on
+the record; the ranking of criticisms belongs to the governed; the
+computation open and each side with its own agent) — these replace the v6
+sentence that Matthew corrected; and the gloss on
 equality in God's eyes ("before a ruler far beyond any subject, the
 differences among the subjects stop mattering").
 
@@ -527,7 +562,11 @@ Added in v6: the Omerta whitepaper draft (`~/omerta/papers/sections/`,
 trust-model and discussion — the economic layer is described in that
 repository as an early research prototype, not yet functional); Mises 1920
 (held on `software-economies-and-the-knowledge-problem/`). Kocherlakota 1998
-is quoted from its abstract, verified by web search, not held.
+is quoted from its abstract, verified by web search, not held. Added in v7:
+Dubé & Misra 2023 (held, `democratization-of-counsel/`); Arrow 1964 and
+Myerson & Satterthwaite 1983 (citations and abstracts verified, not held);
+the electricity example (locational marginal prices as dual variables,
+verified in secondary sources).
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
