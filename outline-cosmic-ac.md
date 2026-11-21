@@ -4326,7 +4326,9 @@ guardian question.*
   guardians are everyone. Brin's reciprocal transparency; omerta's "anyone
   can verify the calculation."
 - It is also the whole difference from the Panopticon, in one clause: the
-  watching is symmetric because verification needs it to be.
+  watching is symmetric because verification needs it to be. *(This is
+  ⟨M⟩'s own response, in the outline since 2026-08-06 at V.3a(e) — not a
+  new reading; see the block below.)*
 
 *The test applied to the strongest result found on the other side.*
 - The Hirshleifer effect (Hirshleifer, *AER* 61(4), 1971: 561–574; verified
@@ -4357,6 +4359,125 @@ guardian question.*
 
 Status: the three conditions are withdrawn as criticisms and kept as
 derivations of the premise. Draft updated to v8.
+
+**V.3e — why it would not feel like a panopticon (Matthew, 2026-11-20, with
+the earlier statements it calls back to).**
+⟨M⟩ That panopticon response should already be in our transcript. I think
+we talked about it sometime within the past week. We talked about how such
+a society would feel to individuals and why it would not feel like a
+panopticon. It is for the reason you state, plus the fact that **the
+ultimate royal power is known by all participants to be uncomputable. So
+you still have free will as long as you are not causing too many
+problems.** Again similar to states today, but **you have a computer in
+your pocket that always tells you what to do to get what you want in a way
+that also gets others what they want.** ⟨/M⟩
+
+*Where the earlier discussion is.* [Correction to the block above: the
+symmetry answer to the Panopticon is not a reading of mine. It is ⟨M⟩'s and
+has been in this outline since August.]
+- V.3a(e), 2026-08-06: ⟨M⟩ the panopticon worry requires a power imbalance —
+  which is what the solution is trying to address ⟨/M⟩; and 2026-10-12,
+  "the only way out is through."
+- V.3, the computer-management block — the Rietschin glasses session of
+  2026-11-16, which is the discussion "within the past week" and the one
+  about how it feels: ⟨M⟩ there's no fear, because everybody just has to
+  work on that together ⟨/M⟩; ⟨M⟩ This isn't that they don't have freedom…
+  you're allowed to give people leeway… It's not a top-down control kind of
+  thing. It's just an observability and verification type of thing. ⟨/M⟩
+  And, from the same session, the society itself (in the reading note):
+  ⟨M⟩ things are maximally visible and everyone has constant advice from the
+  computer, and we make sure that we're always making positive-sum decisions
+  wherever we can, and that when there's people around us who aren't, we can
+  see. ⟨/M⟩
+- **Not recorded until now** — a session in `~/coherence` on 2026-11-11 (a
+  review of the coherence work run with a Gemini model), where the objection
+  was put as a tension between total openness and protecting the vulnerable.
+  His reply: ⟨M⟩ What seems to be coming as a result of a technology that
+  can develop any other technology is **a choice between an unavoidable loss
+  of privacy or lack of access to those technologies.** ⟨/M⟩ That is today's
+  prediction stated as a fork, nine days earlier.
+- Reputational liquidity (V.3a(e), 2026-11-16/17), and omerta's "fair
+  surveillance" (the money block above).
+
+*What is new today: the limit is common knowledge.*
+[Reading, mine — to be corrected.] Three things keep it from feeling like
+Bentham's building. Two were already on the page: the watching is
+symmetric, and the computer is relied on to propose and to verify, not to
+command. The third is new. Everyone knows that the final authority — the
+whole truth about what is best — cannot be computed, by the computer or by
+anyone. So no one lives under a judge who has the answer. What is enforced
+is a boundary, not a prescription, and inside it the choice is one's own.
+- **It is the royal-lie statement turned to face the subject.** There:
+  "nothing can be known for certain," and the royal's description is only
+  beyond the subjects' present power to fault. Here the subjects *know*
+  that, and knowing it is what leaves them free. Coherence already says it:
+  "It seems likely that there will always be unanswered questions, so we
+  don't need to be worried about becoming too powerful from God's
+  perspective" (note to §6); and §6.2, a mind with complete foresight "is a
+  still point, not a conqueror."
+- **It reverses the old basis of rule.** The *arcana imperii* —
+  Kantorowicz's "Mysteries of State" — were a secret the ruler held and the
+  subjects did not. This is a limit everyone holds in common. Esoteric
+  knowledge props up a person; a publicly known limit props up no one.
+- **"Uncomputable" can be meant literally.** No device inside a universe can
+  infer everything about it, and no universe can contain more than one
+  "strong inference device" — results "analogous to the Halting theorem"
+  (Wolpert, "Physical Limits of Inference," *Physica D* 237, 2008:
+  1257–1281; abstract verified, not held). A ruler that is part of the
+  society cannot be its Laplace demon, and two such rulers cannot each
+  predict the other.
+- **That is where free will is placed by those who have worked on it
+  formally.** Lloyd, "A Turing Test for Free Will" (*Phil. Trans. R. Soc. A*
+  370, 2012: 3597–3610; abstract verified): because of the halting problem,
+  "even fully deterministic decisions can be intrinsically unpredictable to
+  the decider." MacKay, "On the Logical Indeterminacy of a Free Choice"
+  (*Mind* 69, 1960: 31–40; verified in summary, and contested — Watkins
+  1971, Dewitt 1973): a prediction *offered to* the chooser cannot bind
+  them, because being told changes what is true of them. That is exactly
+  the position of a person holding a computer that tells them what to do.
+  Popper's version for a whole society — its course depends on future
+  knowledge, which cannot be predicted (VERIFY).
+- **"As long as you are not causing too many problems… similar to states
+  today."** Mill: "the only purpose for which power can be rightfully
+  exercised over any member of a civilized community, against his will, is
+  to prevent harm to others" (*On Liberty*, 1859, ch. 1; verified). Omerta's
+  version: participants "retain freedom for any behavior that doesn't
+  demonstrably harm others."
+- **"A computer in your pocket that always tells you what to do to get what
+  you want in a way that also gets others what they want."** The Rietschin
+  session's "present the positive-sum solution," seen from the individual's
+  side. In the literature it is incentive compatibility — arrangements in
+  which following one's own interest serves the common end (Hurwicz, held) —
+  and before that Smith's invisible hand; here the hand is computed and
+  shown to the person it guides. In this outline: machine counsel (IV),
+  OLIVER (V.3a(e)).
+
+*Why the feel differs, element by element.* Bentham's inspector works
+through an inmate who cannot see him and must assume a judge is always
+present; Foucault's reading (held) is that the inmate ends by doing the
+watching himself. Each element is changed here. The inmate can see back.
+The watcher proposes and does not sentence. And all parties know the
+watcher cannot have the last word.
+
+*Carried.*
+1. **A known limit can be invoked by anyone, the ruler included.** "It
+   cannot be computed" excuses error as readily as it protects freedom. What
+   keeps it honest is that the limit is the same for everyone and the record
+   is open, so a description still has to beat its subjects' power to fault
+   it.
+2. **"Too many problems" is where the weight sits** — who draws the band and
+   how wide. Omerta's rule is the narrow one, only verifiable harm; Mill's is
+   the classic. The band is set by consent, and it is the thing a bad
+   version of this society would move.
+3. **Advice that is always right is hard to refuse.** Foucault's point
+   survives symmetry: a person who always follows the pocket computer may
+   feel free and be shaped. MacKay's argument is the formal answer (a
+   disclosed prediction does not bind) and ⟨M⟩'s inspection condition the
+   practical one. Whether it *feels* free is an empirical question, and the
+   place to measure it is the first group that tries.
+
+Status: recorded; the 2026-11-11 sentence is new to the outline. Draft
+updated to v9 with a paragraph on how it feels.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v8
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v9
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -62,6 +62,12 @@ market is run by a computer with full access to all the data a society has
 generated? The answer in all your objections is yes." The conditions
 paragraph is replaced: the objections are shown to be one objection (missing
 information), and his prediction follows from it.
+
+**v9 (2026-11-20):** a paragraph on how such a society would feel, built
+from Matthew's earlier statements (2026-08-06; the Rietschin session of
+2026-11-16) and today's addition — "the ultimate royal power is known by all
+participants to be uncomputable. So you still have free will as long as you
+are not causing too many problems."
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -470,6 +476,20 @@ uniform, and challengeable." Those who want anonymity "should use different
 systems." Open to the record, not ruled by the neighbors, and with a door
 out.
 
+How would it feel to live there? Not like Bentham's building, for three
+reasons. The panopticon worry requires a power imbalance, which is what the
+arrangement is built to remove: the watching runs in every direction. The
+computer is relied on for little — to present the positive-sum solution, and
+to let everyone check. "It's not a top-down control kind of thing. It's just
+an observability and verification type of thing." And the ultimate royal
+power is known by all participants to be uncomputable. No one, the computer
+included, holds the last word on what is best; a ruler that is part of a
+society cannot be that society's Laplace demon (Wolpert, *Physica D* 2008).
+So you still have free will as long as you are not causing too many
+problems. That is how states work today, with one addition: a computer in
+your pocket that always tells you what to do to get what you want in a way
+that also gets others what they want.
+
 The question was never whether to be ruled by something larger than a
 person. It is whether that thing is open to inspection, runs on hardware its
 subjects hold, and leaves no one underneath it whose objection goes unheard.
@@ -551,12 +571,23 @@ meaningful sense. The same thing is computable." Added in v8, verbatim: "is
 there a solution to this problem if the market is run by a computer with
 full access to all the data a society has generated?" and "such a society
 will arise somewhere that everyone agrees to have almost no privacy from the
-computer, or from each other to make it verifiable."
+computer, or from each other to make it verifiable." Added in v9: "the
+panopticon worry requires a power imbalance — which is what the solution is
+trying to address" (2026-08-06, outline V.3a(e)); "present the positive-sum
+solution" and "It's not a top-down control kind of thing. It's just an
+observability and verification type of thing" (the Rietschin session,
+2026-11-16, outline V.3); and today's "the ultimate royal power is known by
+all participants to be uncomputable. So you still have free will as long as
+you are not causing too many problems. Again similar to states today, but
+you have a computer in your pocket that always tells you what to do to get
+what you want in a way that also gets others what they want."
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
-to train out"; the reading of "or from each other to make it verifiable"
-as the answer to who guards the guardians, and the Hirshleifer point about
+to train out"; the framing of "or from each other to make it verifiable"
+as the answer to who guards the guardians (the symmetry point itself is
+Matthew's, since 2026-08-06; only the Hurwicz framing is mine), the
+Laplace-demon gloss on "uncomputable" (v9), and the Hirshleifer point about
 "agrees" (v8; the three "conditions" of v7 were rejected by Matthew as
 criticisms and are gone); and the gloss on
 equality in God's eyes ("before a ruler far beyond any subject, the
@@ -590,7 +621,8 @@ Myerson & Satterthwaite 1983 (citations and abstracts verified, not held);
 the electricity example (locational marginal prices as dual variables,
 verified in secondary sources). Added in v8: Akerlof 1970 (held); Hirshleifer
 1971 (citation verified; the insurance reading is from the secondary
-literature — check the article before print).
+literature — check the article before print). Added in v9: Wolpert 2008
+(abstract verified, not held).
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
