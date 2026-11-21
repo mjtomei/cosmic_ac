@@ -4711,15 +4711,16 @@ longer be left to friction.
 *Published ground, by claim.* Verified 2026-11-21 in indexed abstracts or on
 the pages named, unless marked. Not held unless marked.
 - **The law relies on unseen conduct, and the reliance is unwritten.**
-  Surden, "Structural Rights in Privacy" (*SMU Law Review* 60(4), 2007):
+  Surden, "Structural Rights in Privacy" (60 *SMU Law Review* 1605, 2007;
+  **held** since later the same day, abstract read in the file):
   society depends on "latent structural constraints" — the cost of finding
   things out — to do work "functionally comparable" to law, and these are
   "vulnerable to sudden dissipation due to emerging technologies." This is
   the nearest published statement of ⟨M⟩'s first sentence, and it bears on
-  the fourth point: Surden offers policymakers a framework for finding such
-  constraints before the technology removes them. (The indexed abstract is
-  cut off before its recommendation; the essay is open at SMU and should be
-  read before more is claimed.)
+  the fourth point: Surden offers policymakers a framework "to identify
+  non-obvious privacy interests which may be threatened by emerging
+  technologies" — find the unwritten protections before the technology
+  removes them.
 - **"Breaking down already."** The doctrine is the "reasonable expectation
   of privacy" (*Katz v. United States*, 1967 — VERIFY, model knowledge).
   Kerr, "An Equilibrium-Adjustment Theory of the Fourth Amendment" (*Harvard
@@ -4736,9 +4737,10 @@ the pages named, unless marked. Not held unless marked.
   matters is the penalty times the chance of being caught, and no society
   buys full enforcement (content from model knowledge; citations confirmed).
   Stuntz, "The Pathological Politics of Criminal Law" (*Michigan Law Review*
-  2001): criminal law is written broad on the understanding that it will be
-  enforced selectively, so liability is in practice "defined by law
-  enforcers, not by the law."
+  100: 505, 2001; **held**): criminal law is written broad on the
+  understanding that it will be enforced selectively, so that "law
+  enforcers, not the law, determine who goes to prison and for how long"
+  (p. 509).
 - **"No visible negative impact which would spur investigation."**
   Enforcement mostly waits for a complaint (Black, "The Social Organization
   of Arrest," *Stanford Law Review* 1971 — content VERIFY); the general form
@@ -4761,12 +4763,15 @@ the pages named, unless marked. Not held unless marked.
   Measured: Goncalves & Mello, "A Few Bad Apples? Racial Bias in Policing"
   (*AER* 2021) — Florida Highway Patrol officers write speeding tickets down
   to a lower speed, minority drivers get the discount less often, and 42
-  percent of officers discriminate. Rehavi & Starr (*JPE* 2014): most of the
+  percent of officers discriminate (the published abstract; the 2020 working
+  paper, which is the version **held**, says 40 percent of officers account
+  for all of the aggregate discrimination). Rehavi & Starr (*JPE* 2014): most of the
   racial gap in federal sentences is explained by prosecutors' first
   charging decisions. Kindness at the officer's discretion, unequal in
   aggregate, visible only when someone assembles the record.
 - **"Formalized in the system."** Three published forms.
-  (a) Rules as against standards (Kaplow, *Duke Law Journal* 1992), and the
+  (a) Rules as against standards (Kaplow, 42 *Duke Law Journal* 557, 1992;
+  **held**), and the
   claim that prediction and cheap communication dissolve the choice: Casey &
   Niblett, "The Death of Rules and Standards" (*Indiana Law Journal* 92,
   2017: 1401) — law as "micro-directives" tailored to each situation. That
@@ -4840,10 +4845,11 @@ Shelf, after the fetch of 2026-11-21: held — Yokum, HRW and the Reuters piece
 (book proofs), Casey & Niblett (published version), Kleinberg et al. (the
 NBER working paper), Jackson (the Justice Department's release) and
 Marlinspike (rendered from his site). The quotations from Jackson, Kerr,
-Casey & Niblett and Stigler were checked in those files. Not held: Surden,
-Stuntz, Goncalves & Mello, Kaplow (open copies that refused a script — on
-Matthew's browser list) and Becker, Goldstein, Rehavi & Starr, Black,
-McCubbins & Schwartz, Shay et al. (no open copy reported).
+Casey & Niblett and Stigler were checked in those files. Added later the
+same day from Matthew's browser: Surden, Stuntz, Goncalves & Mello (working
+paper), Kaplow, and the published Kleinberg et al.; the Surden and Stuntz
+quotations above are from those files. Not held: Becker, Goldstein, Rehavi &
+Starr, Black, McCubbins & Schwartz, Shay et al. (no open copy reported).
 
 **V.3e — the worst harms are the hidden ones (Matthew, 2026-11-21; his answer
 to carried item 5 above, which asked for cases).**
@@ -4880,7 +4886,7 @@ the visible edge — parallel construction, and entrapment in the wide sense.
 - **"Definitionally can't say… because they are hidden."** The "dark figure"
   of crime: Biderman & Reiss, "On Exploring the 'Dark Figure' of Crime"
   (*Annals of the American Academy of Political and Social Science* 374,
-  1967; abstract read, not held). Their conclusion is his second clause as
+  1967: 1–15; **held**, the sentence is in the abstract and on p. 15). Their conclusion is his second clause as
   well as his first: the question is not how much of the dark figure a new
   instrument reveals but "what will be the selective properties" of that
   instrument. A way of seeing chooses whom it sees.
@@ -4925,7 +4931,15 @@ the visible edge — parallel construction, and entrapment in the wide sense.
   Watch and Columbia Law School's Human Rights Institute, *Illusion of
   Justice* (2014), on plots proposed or led by informants. McAdams, "A
   Tempting State: The Political Economy of Entrapment" (2005 working paper;
-  not read — VERIFY) is the economic treatment.
+  **held**, abstract read) is the economic treatment, and it makes both of
+  ⟨M⟩'s points. Existing law "refuses to recognize unfairness… in highly
+  selective law enforcement"; whether a person stays within the law is
+  largely fortune, which the state can manipulate for political ends; and
+  police have reason "to favor unproductive tactics yielding high numbers of
+  low value arrests." McAdams concludes the defence should not be thought of
+  as protecting only those who would never have offended — the legal line
+  is in the wrong place, which is what "colloquially understood as
+  entrapment but not currently legally" says.
   [Mine.] An invented crime is enforcement capacity spent making a visible
   offender out of someone inducible, while the offender who needs finding
   stays hidden. It is his displacement in its plainest form.
@@ -4958,9 +4972,10 @@ the visible edge — parallel construction, and entrapment in the wide sense.
    can punish both. The displacement ends only with item 3 of the block
    above — the law narrowed first or together.
 
-Status: recorded; no change to the draft. Sources: the OIG audit is new to
-the shelf; Biderman & Reiss, McAdams and Lum & Isaac have open copies that
-refused a script and are on Matthew's browser list.
+Status: recorded; no change to the draft. Sources: the OIG audit, Biderman &
+Reiss and McAdams are on the shelf (the last two from Matthew's browser,
+later the same day). Lum & Isaac was not obtained and is on the library
+list with Stuntz 1998.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
