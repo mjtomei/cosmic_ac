@@ -3879,7 +3879,7 @@ clarification block's "*you* can."
   (Spearman 1904; VERIFY); advantage accumulates (Merton 1968; VERIFY). Both
   shrink the effective number of dimensions, and the mathematical argument
   needs many *independent* ones. (b) **A scalar brings the ladder back.**
-  Money prices every sphere on one line — it is Walzer's own example of a
+  *(Answered by ⟨M⟩ — the money block below.)* Money prices every sphere on one line — it is Walzer's own example of a
   dominant good — and any system that must pick one option collapses its
   objectives at the moment of choice. A machine that can analyze the whole
   space can also be set to report one number. So "no caste" rests on a
@@ -3967,7 +3967,8 @@ clarification block's "*you* can."
     most to work from, and V.4 says authority at a level requires "respect
     for all the data available at that level."
 - *Carried — here the paper's own diagnosis pushes back.* (a) **Being
-  watched makes people herd.** The main paper's account of the
+  watched makes people herd.** *(Answered from ⟨M⟩'s omerta whitepaper — the
+  money block below.)* The main paper's account of the
   collective-action failure runs through "which thoughts are allowed to be
   thought" and preference falsification (Kuran 1995); coherence's mechanism
   is the suppression of idea-variance. Measured: Bernstein, "The
@@ -3997,6 +3998,150 @@ dissolved. What stays open, for ⟨M⟩: answerability for the violence that
 remains (4c); the no-trained-silence rule as the second half of the
 objection test (1, a proposal); the design rule that keeps objectives plural
 (3b); the herd objection to the open group (5a). Draft updated to v5.
+
+**V.3e — money: the single number is a bookkeeping limit (Matthew,
+2026-11-20).** On objection 3b of the block above ("a scalar brings the
+ladder back"). Wording preserved; one typo fixed.
+⟨M⟩ The money point is interesting too. I agree that is a weakness of our
+current scoring system, but **only necessary because of our traditionally
+limited ability to keep track of numbers.** Two parts to the solution, the
+first is that computers can easily keep track of much more holistic and
+multi-dimensional scores. The second is that more intelligent computers can
+implement systems of trust much more similar to what humans use. **So you
+end up with something like a multi-dimensional trust-based cryptocurrency.**
+Similar to what I have written about and started some work on in the omerta
+repository. ⟨/M⟩
+[Typo fixed: "intelligenct."]
+
+[Reading, mine — to be corrected.] Money is treated as a scoring system: a
+record of standing, compressed to one transferable number because nothing
+richer could be kept. Lift the record-keeping limit and the compression is
+no longer forced. Two things take its place — scores with many dimensions,
+which is bookkeeping, and trust that depends on who is asking and about
+what, which is judgement. The second is the harder half, and it is why the
+claim needs *intelligent* computers and not only large ledgers.
+
+*What omerta already says* (`~/omerta/papers/sections/`, the whitepaper
+draft; github.com/mjtomei/omerta; read 2026-11-20).
+- **Trust is relative, not a ranking.** "Trust is not global. Each observer
+  computes trust relative to their position in the network," and an attacker
+  "must build trust directly with each community they wish to exploit —
+  exactly how human trust works" (trust-model). The architecture: "Verifiable
+  Facts, Subjective Trust… Trust scores are computed locally by each
+  participant from these facts according to their own criteria," and "Trust
+  score IS the stake."
+- **Why now is ⟨M⟩'s first sentence.** "Fair trust at scale was
+  computationally intractable"; the trust systems of the 2000s (EigenTrust,
+  TidalTrust, FIRE) "remained academic exercises" because running them
+  "exceeded human capacity to manage at scale" (discussion).
+- **The human model is named — the village.** "The village knew; the
+  internet forgot; we're teaching it to remember."
+- **Status, stated plainly.** As written, omerta has one coin whose flows
+  are governed by trust (payment splits, transfer burns). Its trust has two
+  components and is relative to the observer. And it *narrows* its inputs on
+  purpose, dropping witness and certified reputation "to eliminate
+  subjective input vectors." The README calls the economic layer an "early
+  research prototype," "not yet functional." The many-dimensional score is
+  ⟨M⟩'s statement of today, ahead of the written text.
+- **Omerta answers objection 5a of the block above, in ⟨M⟩'s own published
+  words** — and with more than my proposed sentence had. "Omerta is not a
+  privacy technology. It is an anti-privacy technology that trades
+  surveillance for trust." "Unlike villages with arbitrary social
+  punishment, gossip, and hidden power structures… only provably harmful
+  actions affect scores… The goal is *fair* surveillance: comprehensive but
+  explicit, uniform, and challengeable." And the exit: those who value
+  anonymity "should use different systems." This is the open group of
+  answer 5, already specified — open to the record, not ruled by the
+  neighbours. It also names its own price: "The system explicitly trades
+  freedom for trust."
+
+*Published ground.*
+- **Money as a stand-in for record-keeping is a theorem.** Kocherlakota,
+  "Money Is Memory" (*JET* 81(2), 1998: 232–251; abstract verified, not
+  held): "any allocation that is feasible in an environment with money is
+  also feasible in the same environment with memory," memory being knowledge
+  of the full histories of those one deals with; "money is equivalent to a
+  primitive form of memory." That is ⟨M⟩'s first sentence, proved. The
+  paper's other half — memory may do what money cannot — is the room his
+  proposal occupies.
+- **Many-dimensional value has existed, and one-number money is what ended
+  it.** Bohannan on the Tiv (*JEH* 19(4), 1959; verified in summary, not
+  held): a "multi-centric" economy of three ranked spheres whose goods were
+  kept from crossing, dissolved when colonial general-purpose money gave
+  everything one standard. Contested — Douglas (1971) and Guyer read the
+  spheres as the rationing of status. Zelizer, *The Social Meaning of Money*
+  (1994; VERIFY): people still earmark money into kinds that do not mix.
+  This is Walzer's spheres as ethnography.
+- **It is one side of the calculation debate, which the outline already
+  carries** (V.5; the Hayek-criterion section). Mises 1920 (held,
+  `software-economies-and-the-knowledge-problem/`): without money "it would
+  not be possible to reduce all exchange-relationships to a common
+  denominator," and "it is an illusion to imagine that in a socialist state
+  calculation *in natura* can take the place of monetary calculation." His
+  opponent was Neurath, who held that the things weighed are incommensurable
+  and no one unit captures them — calculation in kind (verified in summary;
+  Uebel 2008, O'Neill — not held). ⟨M⟩'s position is Neurath's with the two
+  things Neurath lacked: the bookkeeping, and a mechanism of trust in place
+  of a planner.
+- **Trust-based money has a formal literature.** Credit networks: nodes
+  issue their own IOUs and extend credit to those they trust, payments route
+  along chains of trust with no common currency, and liquidity in several
+  network families is "comparable to that in equivalent centralized currency
+  systems" (Dandekar, Goel, Govindan & Post, arXiv:1007.0515 — abstract
+  verified, not held). Omerta's related-work section covers the reputation
+  line (Resnick; EigenTrust; FIRE; Jøsang), with its citations checked in
+  that repository.
+- **Markets that clear without money already run on computation.** Kidney
+  exchange and school choice: money is ruled out and an algorithm finds the
+  trades (Roth, Sönmez & Ünver 2004; Shapley & Scarf 1974 — VERIFY). The
+  existence proof that computation can do the job the common unit did.
+- **"Similar to what humans use."** Trust is a three-place relation — A
+  trusts B *to do X* (Hardin 2002; VERIFY) — which is the person-by-task
+  matrix of answer 3. Exchange carried on reputation and not on courts:
+  Greif's Maghribi traders; the law merchant as a record-keeper that let
+  reputation work among strangers (Milgrom, North & Weingast 1990) — VERIFY
+  both.
+- **In this outline:** V.3a(e)'s *reputational liquidity* is the same
+  diagnosis — "there's not enough manpower to provide liquidity of
+  reputation" — with the same remedy, agents. A many-dimensional trust
+  currency is reputational liquidity given a unit of account.
+
+*Carried.*
+1. **Hayek: the single number is the achievement, not the defect.** The
+   price lets each actor act knowing almost nothing else (Hayek 1945, held).
+   A vector tells no one what to do until its dimensions are weighed against
+   each other, and whoever sets the weights governs. [Mine:] the answer
+   consistent with the rest of V.3e is that no one sets them centrally —
+   each person's own agent weighs by that person's values, which is omerta's
+   "according to their own criteria" and the reason trust there is relative
+   to the observer. The comparison with prices then has to be made on
+   Hayek's ground — does it economize on knowledge as well as a price does? —
+   and that is a measurable claim belonging with the Hayek-criterion section.
+2. **A dimension that can be traded will be priced, and prices are one line
+   again.** The Tiv spheres fell this way. So the dimensions that matter must
+   not transfer — omerta's "trust must be earned locally, not imported," its
+   transfer burns. But what cannot be transferred is reputation, not
+   currency. The structure is two layers, one that circulates and one that
+   does not, with the second governing the first — and the text should say
+   which of them it means by "money."
+3. **Scores that matter get gamed, and scored lives narrow.** Goodhart; the
+   long con and the Sybil limit that omerta lists itself (Douceur 2002); the
+   social-credit reading of any many-dimensional score. Omerta's defence —
+   only verifiable harm moves a score — is a restriction on dimensions, and
+   it pulls against "holistic." The two have to be reconciled in the design.
+4. **Trust concentrates.** Omerta expects it: trust will "follow a similar
+   power-law distribution… arguably a feature (natural meritocracy where
+   proven participants gain influence) and a risk." Observer-relative trust
+   means there is no single ladder. It does not mean there is no top. This
+   is objection 3a again, in ⟨M⟩'s own text.
+5. **More dimensions is more legibility** (Scott, *Seeing Like a State*,
+   1998; VERIFY). The record that makes fair trust possible is the record a
+   dominant holder would want. It comes back to answer 5: chosen, shared,
+   and with an exit.
+
+Status: objection 3b answered in principle by ⟨M⟩; objection 5a answered
+from omerta's text. Open for ⟨M⟩: which layer is the money (2), and how
+"holistic" squares with "only verifiable harm" (3). Draft updated to v6.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

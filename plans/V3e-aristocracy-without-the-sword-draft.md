@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v5
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v6
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -41,6 +41,14 @@ remains is a service obligation of whoever can do it well. (5) Nothing is
 installed — "the governing structure is already becoming" — and the concrete
 form is a group that chooses formal openness with shared access. Each comes
 with its strongest objection in the text.
+
+**v6 (2026-11-20):** Matthew on money — the single number is "only necessary
+because of our traditionally limited ability to keep track of numbers," and
+the replacement is "something like a multi-dimensional trust-based
+cryptocurrency," as in his Omerta work. The no-total-ordering paragraph now
+ends on that. The closing section's caution about peer surveillance is
+answered from the Omerta whitepaper's own text ("fair surveillance"), which
+replaces a sentence of mine.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -211,9 +219,25 @@ them, so there is almost no one to rank above another. Michael Young, whose
 satire gave meritocracy its name and its warning, put the remedy in the
 mouths of his rebels: "The classless society would be one which both
 possessed and acted upon plural values." The warning that goes with it is
-that a single number brings the ladder back. Money does it, and so does any
-score a machine is asked to boil its analysis down to. Keeping the measures
-plural is a rule that has to be kept, not a result that arrives by itself.
+that a single number brings the ladder back, and money is that number.
+
+Money is a weakness of our current scoring system, but one that was only
+necessary because of our traditionally limited ability to keep track of
+numbers. The economics agrees: money "is equivalent to a primitive form of
+memory," a stand-in for a record no one could keep (Kocherlakota, *Journal
+of Economic Theory* 1998). There are two parts to the solution. The first is
+that computers can easily keep track of much more holistic and
+multi-dimensional scores. The second is that more intelligent computers can
+implement systems of trust much more similar to what humans use — trust that
+depends on who is asking, and about what. So you end up with something like
+a multi-dimensional trust-based cryptocurrency. The author's Omerta project
+is an early step: "Trust is not global. Each observer computes trust
+relative to their position in the network," which is "exactly how human
+trust works." The old objection still has to be met. Mises held that without
+money nothing can be reduced "to a common denominator," and so nothing can
+be compared; and any dimension that can be traded will be priced, which is
+one line again. So what carries the trust must not be transferable, and the
+weighing is done by each person's own agent and by no center.
 
 Two conditions come with the goal, each a place where an earlier version
 failed, and one direction of travel.
@@ -393,8 +417,13 @@ watched by their own users (Ostrom, 1990). The caution comes from this
 paper's own diagnosis. People watched by their peers hide what is new: in
 one factory, production lines put behind a curtain were 10 to 15 percent
 more productive (Bernstein, *Administrative Science Quarterly* 2012). The
-open group has to be open to the record without being ruled by the
-neighbors' eyes, and it has to keep a door out.
+author's Omerta design draws the line that is needed. It calls itself "an
+anti-privacy technology that trades surveillance for trust," and then
+separates itself from the village: "only provably harmful actions affect
+scores," and the goal is "fair surveillance: comprehensive but explicit,
+uniform, and challengeable." Those who want anonymity "should use different
+systems." Open to the record, not ruled by the neighbors, and with a door
+out.
 
 The question was never whether to be ruled by something larger than a
 person. It is whether that thing is open to inspection, runs on hardware its
@@ -459,13 +488,20 @@ is already here. There isn't a clear succession or death or versioning
 between different iterations most of the time. The governing structure is
 already becoming"; "a group that chooses to live in a way that is formally
 open to unlimited technological surveillance and shared access by its
-members."
+members." Added in v6, verbatim or nearly: "that is a weakness of our
+current scoring system, but only necessary because of our traditionally
+limited ability to keep track of numbers"; "Two parts to the solution, the
+first is that computers can easily keep track of much more holistic and
+multi-dimensional scores. The second is that more intelligent computers can
+implement systems of trust much more similar to what humans use. So you end
+up with something like a multi-dimensional trust-based cryptocurrency"
+("intelligent" for his "intelligenct").
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
-to train out"; that "keeping the measures plural is a rule that has to be
-kept"; that the open group "has to be open to the record without being ruled
-by the neighbors' eyes, and it has to keep a door out"; and the gloss on
+to train out"; that "what carries the trust must not be transferable, and
+the weighing is done by each person's own agent and by no center" (v6;
+replaces the v5 sentence on keeping the measures plural); and the gloss on
 equality in God's eyes ("before a ruler far beyond any subject, the
 differences among the subjects stop mattering").
 
@@ -487,6 +523,11 @@ or the author's own repositories: Brin (*The Transparent Society*, ch. 1,
 p. 6); Bentham (*Panopticon*, Letter VI — image-only scan, read visually);
 the coherence paper §6.2; *Weft* (`~/weft/handoff.md`, Part I and §12 — its
 distribution claim is described there as a hypothesis, and is cited as one).
+Added in v6: the Omerta whitepaper draft (`~/omerta/papers/sections/`,
+trust-model and discussion — the economic layer is described in that
+repository as an early research prototype, not yet functional); Mises 1920
+(held on `software-economies-and-the-knowledge-problem/`). Kocherlakota 1998
+is quoted from its abstract, verified by web search, not held.
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
