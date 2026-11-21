@@ -3468,7 +3468,8 @@ bibliographic records, not ours — except where a work is marked *held*, whose
 abstract was checked in the file. Objections first, by how little the
 argument has for them.
 
-1. **Violence relocated, not retired — the least answered.** Four lanes
+1. **Violence relocated, not retired — the least answered.** *(Answered by
+   ⟨M⟩, block below: not retired; moved upward.)* Four lanes
    reached it independently, and the argument's own precedent shows it: the
    Peace of God that restrained knights at home led into holy war abroad
    (Flori, *Annales* 1992); European pacification went with conquest (Hoffman,
@@ -3478,13 +3479,14 @@ argument has for them.
    only candidate mechanism in the outline is V.3d's — metabolize rather than
    quarantine — and it has not been argued for violence.]
 2. **Being needed was the leverage, and the answer has thin published
-   support.** The leverage literature mostly cuts against the argument. The
+   support.** *(Answered by ⟨M⟩, block below: the case is the analogy.)* The leverage literature mostly cuts against the argument. The
    search found **no published scholarly case that holding compute works as
    political leverage** — state it once, quietly, per convention, and build on
    the nearest foundation: Bates & Lien 1985 (rulers concede representation to
    holders of mobile assets they need) and Blaydes & Chaney, *APSR* 2013
    (European kings outlasted sultans because they depended on barons).
-3. **Route 2 is conditional on the nobles' check.** The ruler lane's
+3. **Route 2 is conditional on the nobles' check.** *(Agreed by ⟨M⟩, block
+   below.)* The ruler lane's
    consensus: perpetuity and long horizons reduce violence only where someone
    else holds a check (Blaydes & Chaney; against a horizon-only reading,
    Acemoglu, Verdier & Robinson 2004 on long-lived kleptocrats). Olson says
@@ -3526,6 +3528,173 @@ depositions across eight centuries — Route 2 measured); Cowdrey 1970 (the
 article-length Peace of God); Goldman 2001 (grounds for trusting experts one
 cannot check); Sahlins 2017 (gods as the first rulers). Seven of the finds are
 already on the shelf; twenty of the acquire list remain.
+
+**V.3e — Matthew's answers on findings 1–3 (2026-11-20).** Wording preserved;
+one join marked.
+⟨M⟩ On the first point, I agree **physical violence will likely never be
+retired**, and even when it is for a subset of the population[,] there is
+still conflict and things analogous to violence in subtler forms like
+intellectual or social. **The process is to move violence upwards for as
+large an area as possible.** ⟨/M⟩
+⟨M⟩ On the second, it's ok that there's no direct case for compute, **the
+case comes from the analogous superintelligences like religions or nation
+states providing the power.** That analogy is in coherence and I have seen
+it in other sources as well I believe. ⟨/M⟩
+⟨M⟩ On the third, agreed that **consent of the governed is required. That is
+why we argue for openness and distribution of the technology.** ⟨/M⟩
+[Join: the dictation has a full stop after "population"; read as one
+sentence.]
+
+*1. Violence moves upward — the condition becomes a direction.*
+What it changes: the goal form's third condition ("the sword must be retired,
+not handed on") is withdrawn as a condition. The claim is a direction with a
+measure — how much of the conflict has left the physical form, and over how
+large an area. The jotting's "doesn't have a responsibility for violence or
+conflict" is narrowed by its author: for the nobles the physical form goes;
+the conflict stays.
+[Reading of "upwards," mine — two senses, the sentences support both; to be
+corrected.] (i) Up in *form*: from bodies to standing, argument and exchange.
+(ii) Up in *level*: the unit inside which physical violence is ruled out
+grows, and what physical violence remains is held at, and between, the
+largest units. "As large an area as possible" is the measure of the second.
+- **The search's counter-cases are this process seen partway.** The Peace of
+  God pacified Christendom's interior and the fighting went to its edge
+  (Flori); Europe's internal pacification ran with conquest outside
+  (Hoffman). Relocation outward is what upward looks like while the area is
+  smaller than the whole. Finding 1 stops being a refutation and becomes the
+  record of the mechanism — with its cost left on the page (carried, below).
+- **Elias is the standard account of both senses** (*The Civilizing Process*,
+  1939; not held, on the download list — from model knowledge, VERIFY): a
+  monopoly of force makes a pacified space, and inside it the warrior becomes
+  a courtier whose contests are fought in rank and intrigue. Held support:
+  Cummins's gloss ("the transformation of warrior nobles into gentleman
+  courtiers") and Eisner's "disproportionate decline in elite homicide."
+  Weber's definition of the state carries the area in it — the monopoly holds
+  "within a given territory" (VERIFY wording and translation).
+- **William James, "The Moral Equivalent of War" (1910)** — wording checked
+  2026-11-20 in a web transcription (constitution.org); not held, and that
+  transcription drops a line, so quote from a printed text. The martial
+  virtues are kept and their target changed: "instead of military
+  conscription, a conscription of the whole youthful population to form for a
+  certain number of years a part of the army enlisted against Nature"; "The
+  martial type of character can be bred without war"; and all would feel its
+  imperative "if we were conscious of our work as an obligatory service to
+  the state." ⟨M⟩'s upward move and his universal service obligation, in one
+  essay — the best single source for joining this answer to the service
+  paragraph.
+- **The subtler forms have names:** Bourdieu's *symbolic violence*; Galtung's
+  *structural violence* ("Violence, Peace, and Peace Research," *JPR* 1969) —
+  from model knowledge, VERIFY. The constructive account is Mouffe's
+  agonism: not ending antagonism but turning enemies into adversaries
+  (VERIFY).
+- **Already in this outline:** V.4 — "Power struggles persist but become
+  mostly nondestructive when the dispute and its resolution process are
+  shared knowledge." The same claim; this statement gives it a direction and
+  a measure, and V.4 gives it a candidate mechanism.
+- **Coherence gives the reason the area matters** (§4): "Directing harm at
+  anyone requires them to be separate from you. It requires a deep fact about
+  where you end and the other begins, across which the harm can be routed and
+  *kept away from yourself*." Enlarging the area enlarges the set across
+  which harm cannot be routed away.
+- It absorbs the jotting's objection 3 (positional goods stay finite): rank
+  is still fought over, in the upper forms.
+- *Carried.* (a) **The names were given as accusations.** Bourdieu and
+  Galtung call the subtler forms violence because they harm while passing as
+  order — harder to see, so harder to contest. Upward is progress counted in
+  deaths (Eisner's and Cummins's series are in deaths); it is not
+  automatically progress in harm, and the text should say which measure it
+  uses. (b) **The edge.** Any area smaller than the whole has a boundary, and
+  the limit — one area under one holder — is the singleton coherence §6.2
+  argues cannot hold. [Mine:] so "as large an area as possible" has to mean
+  an area of shared rules among plural powers, not one power's territory;
+  V.4's "shared knowledge" reads that way. (c) **Too much at the top brings
+  it back** — Cooney's U. Whatever holds the remaining sword falls under
+  answer 3, not outside it. (d) Open question (a) returns in its second
+  sense: if physical violence stays and sits high, who answers for its use
+  when the holder is a distributed computer? (Davies's accountability sink,
+  V.3c.) (e) What *moves* it upward is still not stated. Candidates on the
+  page: V.3d's metabolize-rather-than-quarantine, V.4's shared knowledge,
+  Route 2's horizon, coherence's widening frame.
+
+*2. Leverage — the case is the analogy.*
+- **Where the analogy is.** Coherence §6: "Superintelligence is not coming;
+  it is here, and has been for a long time. A civilization is one, a
+  religion is one, a state, a market, a corporation." The leverage is stated
+  there too: these minds "are trained by us, run on our infrastructure, and
+  act only through us and upon us, the same bidirectional channel that has
+  always bound a superorganism to the humans inside it"; and a would-be
+  singleton "acquires *real* power only by aligning itself with the actual
+  distributed forces below," or else is "a pretender the forces have declined
+  to fund" (§6.2).
+- **The other sources, on the shelves.** Durkheim 1912 (`the-shared-lie/`;
+  Swain trans., [Pg 347]): "the gods cannot do without their worshippers any
+  more than these can do without their gods; it is because society, of which
+  the gods are only a symbolic expression, cannot do without individuals any
+  more than these can do without society" — the religious case, with the
+  dependence running both ways. Hobbes's "Artificiall Man" (above). Runciman,
+  *The Handover* (2023; Introduction and the opening of ch. 1 held as a
+  publisher preview, `artificial-persons/`): states and corporations are the
+  artificial agents with superhuman powers that people built first, and the
+  state is "a machine built out of human beings" — the closest published
+  match to the coherence sentence. From model knowledge, VERIFY: Bostrom's
+  "collective superintelligence" (*Superintelligence*, 2014, ch. 3 — the book
+  is in coherence's references); Stross's corporations as "slow AIs" (2017);
+  La Boétie, *Discourse on Voluntary Servitude* — the tyrant has only the
+  power the people lend him.
+- **The classical statement of the leverage itself.** Hume, "Of the First
+  Principles of Government" (1741; wording checked 2026-11-20 at Hume Texts
+  Online, FP 1; not held): "as Force is always on the side of the governed,
+  the governors have nothing to support them but opinion. It is therefore, on
+  opinion only that government is founded; and this maxim extends to the most
+  despotic and most military governments." His next sentence carries the
+  objection inside the source: the sultan "might drive his harmless subjects,
+  like brute beasts… But he must, at least, have led his *mamalukes*, or
+  *prætorian bands*, like men, by their opinion."
+- **What it does.** The absence is stated once and nothing rests on it. The
+  weight is on the record of how the old superintelligences were held: they
+  ran on people, so people held them. [Mine:] read exactly, the analogy
+  delivers the leverage on one condition. Hume's Mamelukes are the pinch —
+  the despot needed opinion only where he needed men. Give him soldiers and
+  workers that are machines and he needs no one's; that is Kulveit et al.
+  (held), who use the same analogy to the opposite conclusion. The dependence
+  survives only if the machines are the governed's own. So answer 2 rests on
+  answer 3, and they should be written as one argument: the analogy says
+  where power over a superintelligence has always come from — being what it
+  runs on — and openness and distribution are what keep that true of the new
+  one.
+- *Carried — the one disanalogy, to state once.* Belief and labour cannot be
+  separated from the person and pooled in another's hands; hardware can be
+  bought up or seized. For the old superintelligences force was on the side
+  of the governed by nature. For this one it is there by ownership and
+  design, and has to be kept there. ⟨M⟩'s position that today's
+  concentration is a first-build artifact (goal form, above) is the claim
+  that it can be; IV.3 is where the numbers for and against it sit.
+
+*3. Consent — openness and distribution are how it is given.*
+- Route 2 is restated accordingly: the undying ruler *with* the governed's
+  check. The horizon alone is not claimed to do it (finding 3; Olson; Blaydes
+  & Chaney; Kokkonen & Sundell measure the horizon half).
+- The two words map onto the two parts of the noble's check in the goal form.
+  Openness is inspection — one can see and object. Distribution is the
+  substrate — one can run it oneself, or withhold. [Mine: Hirschman's voice
+  and exit, already in the outline.] Consent that cannot be withdrawn is not
+  consent, and these two are what make withdrawal possible.
+- On the shelf: Massachusetts Constitution 1780, Art. V (held; long-s
+  printing, OCR checked): "All power residing originally in the people, and
+  being derived from them, the several magistrates and officers of
+  government… are their substitutes and agents, and are at all times
+  accountable to them." A ruler defined as the people's agent is the right
+  text for a machine in the seat; Art. XXX is already used. Bates & Lien 1985
+  (finding 2): representation is conceded to holders of mobile assets the
+  ruler needs — distributed compute in the governed's hands is that asset.
+- *Carried.* Consent presumes the capacity to refuse, and the capacity erodes
+  as compute concentrates. The argument for openness and distribution is an
+  argument about what to build, not a description of what is being built.
+
+Status: findings 1–3 answered. Draft updated to v4 (third condition
+rewritten as a direction; the ruler section made conditional on the check;
+the leverage paragraph rested on the analogy). Still open and put to Matthew
+the same day: findings 4–8, and open questions (a) and (d).
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

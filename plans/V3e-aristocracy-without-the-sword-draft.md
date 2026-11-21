@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v3
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v4
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -17,6 +17,16 @@ paragraph on sustainability is added. v1 is in git history.
 "there is still a royal lie in that nothing can be known for certain" — and
 split in two; the Olson and Eisner sentences now rest on copies held on the
 shelf; the Marshall quotation stays (Matthew: a good one to include).
+
+**v4 (2026-11-20):** Matthew's answers to the first three findings of the
+literature search. (1) The third condition is no longer "the sword must be
+retired" — "physical violence will likely never be retired… The process is to
+move violence upwards for as large an area as possible." (2) The leverage
+paragraph now rests on the analogy with the older superintelligences, as he
+directed, with Hume and Durkheim as its published ground. (3) The ruler
+section says plainly that the long horizon works only with a check — "consent
+of the governed is required. That is why we argue for openness and
+distribution of the technology."
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -97,6 +107,13 @@ decline in elite homicide" (Eisner, *Crime and Justice* 2003). Neither
 series tests the cause, and the timing alone does not prove one. The
 direction is the one the theory predicts.
 
+A long horizon is not enough by itself. Olson is clear that an autocrat's
+promise "is not enforceable by an independent judiciary or any other
+independent source of power," however long he expects to stay, and that
+secure rights have lasted only where such powers exist. The undying king kept
+the peace together with the barons who could hold him to his word, not in
+place of them.
+
 ## Religion did it first
 
 The undying ruler of the state is the religious one, carried into law.
@@ -168,8 +185,8 @@ or ties," had "most of them failed disastrously" at the problem leisure sets.
 The new nobility keeps every duty but one. It is only the responsibility for
 violence that goes.
 
-Three conditions come with the goal, and each is a place where an earlier
-version failed.
+Two conditions come with the goal, each a place where an earlier version
+failed, and one direction of travel.
 
 *The peasants must really be tools — and what is not a tool is owed more.*
 Every aristocracy has said that its workers wanted and were fit for nothing
@@ -201,24 +218,54 @@ needed their knights and their money. The strongest objection to the whole
 picture is that a ruler which needs nothing from the ruled has no reason to
 serve them: "states funded mainly by taxes on AI profits instead of their
 citizens' labor will have little incentive to ensure citizens'
-representation" (Kulveit et al., 2025). The answer is material. The ruler in
-this picture is a *distributed* computer, which means it runs on machines the
-nobles hold. The compute commons is the castle. Without it the analogy
-flatters; with it the check is real. It is also the answer to the standing
-objection to anything called Platonic. Popper proposed replacing the
+representation" (Kulveit et al., 2025). The case against that objection
+comes from the superintelligences we already live under — the religions and
+the nation states. Each of them ran on people, and people held them for that
+reason. Durkheim put it for the gods, who "cannot do without their
+worshippers any more than these can do without their gods," and Hume for
+governments: "as Force is always on the side of the governed, the governors
+have nothing to support them but opinion," a maxim he extends "to the most
+despotic and most military governments." Hume also marks where it stops. The
+sultan could drive his subjects "like brute beasts," but "he must, at least,
+have led his mamalukes, or prætorian bands, like men, by their opinion." A
+ruler whose soldiers and workers are machines needs no one's opinion, unless
+the machines belong to the governed. So consent of the governed is required,
+and that is why we argue for openness and distribution of the technology.
+The ruler in this picture is a *distributed* computer, which means it runs
+on machines the nobles hold. The compute commons is the castle. Without it
+the analogy flatters; with it the check is real. One difference has to be
+kept in view: belief and labor cannot be taken from a person and pooled in
+someone else's hands, and hardware can. For the older powers, force was on
+the side of the governed by nature. For this one it is there by ownership
+and design, and has to be kept there. The same check is the answer to the
+standing objection to anything called Platonic. Popper proposed replacing the
 question "Who should rule?" with the question of how institutions can keep a
 bad ruler from doing too much damage (*The Open Society and Its Enemies*,
 1945). In Plato the rulers assign the roles and nothing checks them. Here
 the role is found by the one who serves in it, and the ruler runs on
 hardware its subjects own and can read.
 
-*The sword must be retired, not handed on.* The priesthood's hands were clean
-because the warriors' were not, and Hobbes's mortal god keeps the peace "by
-terror thereof." Moving violence to someone else — to an order of fighters,
-to an artificial person, to workers who might turn out to be the kind of
-thing that can be wronged — is the old arrangement with the accounts kept
-elsewhere. A distributed ruler helps, because there is no single hand to hold
-the sword. It does not settle the matter.
+*The sword moves upward; it is not put down.* Physical violence will likely
+never be retired, and even when it is for a subset of the population, there
+is still conflict, and things analogous to violence in subtler forms like
+intellectual or social. The process is to move violence upwards for as large
+an area as possible. The record has this shape. The Peace of God quieted the
+interior of Christendom, and the fighting moved to its edge. The nobles who
+stopped dying in battle did not stop competing: the civilizing process, in
+Cummins's summary of Elias, needed "the transformation of warrior nobles into
+gentleman courtiers," and courtiers fight over rank. William James wrote the
+program in 1910 — keep the martial virtues and change the enemy, "a
+conscription of the whole youthful population" into "the army enlisted
+against Nature" — and it is the service obligation again: "The martial type
+of character can be bred without war." Two cautions keep the claim honest.
+The subtler forms were first called violence by their critics, because they
+do harm while passing for order; the progress claimed here is counted in
+deaths, not in harm of every kind. And moving violence up is still moving it
+to someone. The priesthood's hands were clean because the warriors' were
+not, and Hobbes's mortal god keeps the peace "by terror thereof." Whatever
+holds the sword that remains falls under the same check as the ruler. A
+distributed ruler helps, because there is no single hand to hold it. Who
+answers for its use is a question this picture still owes an answer to.
 
 Plato did not think his own aristocracy would last: "everything which has a
 beginning has also an end, even a constitution such as yours will not last
@@ -289,7 +336,16 @@ known for certain. That will always be true. The job of the royal is to
 understand to a degree beyond the subjects to which the subjects can't
 distinguish the description from the truth. Even though future subjects and
 royals will be able to. That is the task a machine and data does better than
-intelligent or esoterically propped up individuals."
+intelligent or esoterically propped up individuals." Added in v4, verbatim
+or nearly: "physical violence will likely never be retired, and even when it
+is for a subset of the population[,] there is still conflict and things
+analogous to violence in subtler forms like intellectual or social. The
+process is to move violence upwards for as large an area as possible" (his
+full stop after "population" read as a comma); "the case comes from the
+analogous superintelligences like religions or nation states providing the
+power" (recast into the sentence that opens the analogy); "consent of the
+governed is required. That is why we argue for openness and distribution of
+the technology" (joined to the sentence before with "So… and").
 
 **Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
 1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
@@ -302,7 +358,9 @@ Marshall (*Memorials*, p. 102); Bryson (author draft); Schwitzgebel & Garza
 al.; Keynes; Massachusetts Constitution Art. XXX; the coherence paper (§4,
 §6, §6.1, §6.3, §6.6); Plato, *Republic* (Jowett's text, the translation of
 the shelf copy on `the-shared-lie/` — 414b–c, 433a, 519d, 520d, 544e, 546a–b,
-547b–c; cite by Stephanus number).
+547b–c; cite by Stephanus number). Added in v4 from shelf copies: Olson's
+"not enforceable" sentence; Cummins's phrase on Elias; Durkheim (Swain's
+translation, [Pg 347], on `the-shared-lie/`).
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
@@ -310,7 +368,13 @@ the shelf copy on `the-shared-lie/` — 414b–c, 433a, 519d, 520d, 544e, 546a�
 Truce of God dates (reference works; Head & Landes 1992 not held); Duby and
 Dumont (books not held; both borrowable on the Internet Archive). The claim
 that the security clause was dropped from the reissues of 1216–17 is from
-reference sources.
+reference sources. Added in v4: Hume, "Of the First Principles of
+Government" (wording checked at Hume Texts Online, 2026-11-20; not held);
+William James, "The Moral Equivalent of War," 1910 (wording checked in a web
+transcription that drops a line elsewhere in the passage; not held — quote
+from a printed text before print); the Peace of God moving the fighting to
+the edge of Christendom (the search report's reading of Flori 1992, which is
+not held).
 
 **Left out on purpose:** the scripture references (Exodus 19:6, 1 Samuel 8,
 Romans 12:19) and Elias, Eisner, Hirsch and the folk theorem, which are in
