@@ -4506,8 +4506,10 @@ kept, 19 at three stars). What follows is the part that bears on the claims,
 sorted by ⟨M⟩'s own test — is there a solution if the market is run by a
 computer with full access to all the data a society has generated? The
 sorting is mine and provisional until the works are read.
-[Later the same day: 20 of the works named in this block were obtained and
-are on the shelf — abstracts and first pages read in the files, not more.
+[Later the same day: 26 of the works named in this block were obtained and
+are on the shelf (60 files there in all) — abstracts and first pages read in
+the files, not more. Bales, Nguyen, Bernstein, Mayshar et al., Powell, Paler,
+Ashraf et al. and Bueno de Mesquita & Smith are among them.
 The three replies on money and records are updated below from those files.]
 
 *New support, measured.*

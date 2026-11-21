@@ -122,9 +122,17 @@ Rules that follow:
 5. **Open-access status is free.** `citegraph.py oa <doi> …` reads it from the
    single-work call. Unpaywall wants a contact e-mail in every request; do not
    send one without Matthew's say-so.
-6. The client sets `OPENALEX_API_KEY` from the environment if present and
-   never prints or caches it. Getting a key means creating an account, which
-   is Matthew's to do or approve.
+6. **A free key is installed on this machine since 2026-11-20** (Matthew
+   requested it with `reading/tools/openalex_key.py` and activated it): the
+   client reads it from `~/.config/citegraph/openalex_api_key` and the budget
+   is 10,000 credits a day for this machine alone. The key is never printed,
+   cached or committed. `citegraph.py budget` shows whether it is in use.
+7. **Sites that show a bot check are Matthew's to open.** Do not use a
+   headless browser, an archive copy or any other route to get from elsewhere
+   what a live site refused. List the link for him, or look for the work on a
+   different legitimate host. On 2026-11-20 six such papers reached the shelf
+   by his own browser on the Mac and a copy over ssh (the `macbook-pro`
+   machine on the private network; key-based, no password).
 
 ## Sibling: transcription
 
