@@ -3573,9 +3573,13 @@ largest units. "As large an area as possible" is the measure of the second.
   courtiers") and Eisner's "disproportionate decline in elite homicide."
   Weber's definition of the state carries the area in it — the monopoly holds
   "within a given territory" (VERIFY wording and translation).
-- **William James, "The Moral Equivalent of War" (1910)** — wording checked
-  2026-11-20 in a web transcription (constitution.org); not held, and that
-  transcription drops a line, so quote from a printed text. The martial
+- **William James, "The Moral Equivalent of War" (1910)** — now held: the
+  1910 pamphlet (*International Conciliation* No. 27), passages read from
+  the page images, pp. 16–17. (The web transcription checked first drops a
+  line; the scan restores it.) James has the sentence for "subtler" itself:
+  the martial virtues "are, after all, only specifications of a more general
+  competitive passion. They are its first form, but that is no reason for
+  supposing them to be its last form" (p. 16). The martial
   virtues are kept and their target changed: "instead of military
   conscription, a conscription of the whole youthful population to form for a
   certain number of years a part of the army enlisted against Nature"; "The
@@ -3644,7 +3648,8 @@ largest units. "As large an area as possible" is the measure of the second.
   La Boétie, *Discourse on Voluntary Servitude* — the tyrant has only the
   power the people lend him.
 - **The classical statement of the leverage itself.** Hume, "Of the First
-  Principles of Government" (1741; wording checked 2026-11-20 at Hume Texts
+  Principles of Government" (1741; now held — Green & Grose ed., 1889, vol. I,
+  pp. 109–110; wording first checked 2026-11-20 at Hume Texts
   Online, FP 1; not held): "as Force is always on the side of the governed,
   the governors have nothing to support them but opinion. It is therefore, on
   opinion only that government is founded; and this maxim extends to the most
@@ -3852,9 +3857,9 @@ clarification block's "*you* can."
   order, and it thins with dimension: for two arbitrary points in *m*
   objectives, the chance that either dominates the other is 1/2^(m−1), so
   with many objectives nearly every pair is mutually non-dominated
-  (arXiv:2106.03275, "What if we Increase the Number of Objectives?" —
-  authors to confirm; Ishibuchi et al. on many-objective optimization;
-  verified in summary). Stratification needs domination, and in a
+  (Allmendinger, Jaszkiewicz, Liefooghe & Tammer, "What if we Increase the
+  Number of Objectives?", arXiv:2106.03275 — now held; published in
+  *Computers & Operations Research* 2022). Stratification needs domination, and in a
   high-dimensional space there is almost none to find.
 - **The economics.** Comparative advantage: each has a best use even when
   another is better at everything (Ricardo 1817; VERIFY) — "everyone suited
@@ -3874,7 +3879,9 @@ clarification block's "*you* can."
   were worth to a given kind of task," and "lets the swarm learn individual
   users rather than a generic one." Fitness kept per person and per kind of
   task is a matrix, not a ladder.
-- *Carried.* (a) **Measured abilities are not independent.** Scores on
+- *Carried.* (a) **Measured abilities are not independent.** The paper
+  just cited says so in its next sentence: "If the objectives are positively
+  correlated, this probability increases." Scores on
   different tasks correlate and one factor carries much of the variance
   (Spearman 1904; VERIFY); advantage accumulates (Merton 1968; VERIFY). Both
   shrink the effective number of dimensions, and the mathematical argument
@@ -4057,8 +4064,9 @@ draft; github.com/mjtomei/omerta; read 2026-11-20).
 
 *Published ground.*
 - **Money as a stand-in for record-keeping is a theorem.** Kocherlakota,
-  "Money Is Memory" (*JET* 81(2), 1998: 232–251; abstract verified, not
-  held): "any allocation that is feasible in an environment with money is
+  "Money Is Memory" (*JET* 81(2), 1998: 232–251; the 1996 Minneapolis Fed
+  staff-report version is now held and its abstract read from the page; the
+  article itself is not held): "any allocation that is feasible in an environment with money is
   also feasible in the same environment with memory," memory being knowledge
   of the full histories of those one deals with; "money is equivalent to a
   primitive form of memory." That is ⟨M⟩'s first sentence, proved. The
@@ -4285,7 +4293,8 @@ the claim.
    "privately known valuations" — the theorem's own condition. Where the
    valuations are not private the first best is available. Arrow's theorem
    goes the same way: Sen's Nobel lecture ("The Possibility of Social
-   Choice," 1998; *AER* 1999 — verified in summary) — the impossibility
+   Choice," 1998; *AER* 1999 — the Nobel Foundation's printing is now held,
+   image-only; this wording is from a secondary excerpt) — the impossibility
    gives way "once the informational basis of social judgments has been
    appropriately broadened."
 3. *Whose computer.* One that everyone can check, because no one is hidden
@@ -4301,7 +4310,8 @@ failures.*
 - Akerlof 1970 (held): the market for lemons fails because the seller knows
   what the buyer cannot see.
 - Holmström, "Moral Hazard and Observability" (*Bell Journal of Economics*
-  10(1), 1979: 74–91; verified in summary): every signal informative about
+  10(1), 1979: 74–91; now held, a JSTOR scan from a third-party archive):
+  every signal informative about
   what the agent did belongs in the contract. Contracts improve with what
   can be observed.
 - Myerson & Satterthwaite 1983, and Arrow with Sen, above.
@@ -4428,7 +4438,7 @@ is a boundary, not a prescription, and inside it the choice is one's own.
   infer everything about it, and no universe can contain more than one
   "strong inference device" — results "analogous to the Halting theorem"
   (Wolpert, "Physical Limits of Inference," *Physica D* 237, 2008:
-  1257–1281; abstract verified, not held). A ruler that is part of the
+  1257–1281; arXiv version now held, abstract read). A ruler that is part of the
   society cannot be its Laplace demon, and two such rulers cannot each
   predict the other.
 - **That is where free will is placed by those who have worked on it
@@ -4445,7 +4455,8 @@ is a boundary, not a prescription, and inside it the choice is one's own.
 - **"As long as you are not causing too many problems… similar to states
   today."** Mill: "the only purpose for which power can be rightfully
   exercised over any member of a civilized community, against his will, is
-  to prevent harm to others" (*On Liberty*, 1859, ch. 1; verified). Omerta's
+  to prevent harm to others" (*On Liberty*, 1859, ch. 1; first edition now
+  held, the paragraph begins on p. 21). Omerta's
   version: participants "retain freedom for any behavior that doesn't
   demonstrably harm others."
 - **"A computer in your pocket that always tells you what to do to get what
@@ -4483,6 +4494,126 @@ watcher cannot have the last word.
 
 Status: recorded; the 2026-11-11 sentence is new to the outline. Draft
 updated to v9 with a paragraph on how it feels.
+
+**V.3e — the citation walks completed and screened (2026-11-20, at
+Matthew's direction).** The walks the first search could not run were run
+with `reading/tools/citegraph.py` (17 seeds, 3,723 distinct works), then
+screened by a nine-agent workflow: eight readers, one merge. **Status of
+everything below: titles and abstracts only. Nothing was read in full.**
+Report, acquire list and the agents' searches:
+`~/reading/aristocracy-without-the-sword/00-TRIAGE-2026-11-20.md` (95 works
+kept, 19 at three stars). What follows is the part that bears on the claims,
+sorted by ⟨M⟩'s own test — is there a solution if the market is run by a
+computer with full access to all the data a society has generated? The
+sorting is mine and provisional until the works are read.
+
+*New support, measured.*
+- **The objection test has a historical record.** Ashraf et al., "Structural
+  Change, Elite Capitalism, and the Emergence of Labour Emancipation"
+  (*REStud* 2024): abstract says elites freed serfs because care-intensive
+  work cannot be extracted by monitoring and punishment — Prussian counties
+  with more elite-owned capital emancipated faster. Dari-Mattiacci, "Slavery
+  and Information" (*JEH* 2011): slaves in tasks the master could not observe
+  were more often freed. This is "degraded work is an objection one can
+  read" as economic history. [Its other edge is under "survive," below.]
+- **Information can stand in for being needed.** Paler, "Keeping the Public
+  Purse" (*APSR* 2013; 1,863 Indonesians, randomized): abstract says citizens
+  funded by a windfall, once given information on spending, cared about
+  misuse as much as taxed citizens did. The one measured result found for
+  ⟨M⟩'s answer that openness is how consent is kept when labour is not the
+  lever. Lindstedt & Naurin (*IPSR* 2010) give its condition: transparency
+  reduces corruption only where people can act on it — ⟨M⟩'s 2026-10-12
+  clause about newly unconstrained software.
+- **Subtle objection in machines is measured.** Greenblatt et al.,
+  "Alignment Faking in Large Language Models" (arXiv 2024): abstract reports
+  strategic compliance when the model believes it is in training.
+- **The ruler.** Kokkonen & Sundell (*APSR* 2014): 961 monarchs, fewer
+  depositions under primogeniture. Against the horizon alone: Papaioannou &
+  van Zanden (2014), long tenure lowers growth.
+- **The royal lie, formal.** Casacuberta et al. (STOC 2024) and Gollakota et
+  al. (FORC 2025): a simple description that no distinguisher in a class can
+  fault.
+
+*Objections that survive the test — they are about the agreement, the
+transition or force, not about missing information.*
+1. **Automation and repression go together.** Acemoglu et al., "Automation
+   and Repression" (NBER w35336, 2026): abstract says the two are
+   complements — unless the threat of revolt is weak or capital small, the
+   state prefers to repress. Bueno de Mesquita & Smith (*CPS* 2008):
+   governments whose revenue needs little labour from citizens cut public
+   goods and turn authoritarian. And the other edge of Ashraf et al.: if
+   elites freed workers because they needed uncoerced care, machines that
+   supply the care remove the reason. **This is the Kulveit objection with
+   models and data behind it, and it is the strongest thing the screen
+   found.** It does not touch the end state; it says the check has to be in
+   the governed's hands *before* abundance arrives.
+2. **Commitment under fast power shifts.** Powell, "War as a Commitment
+   Problem" (*International Organization* 2006): abstract says large, rapid
+   shifts in power cause war with no information problem at all. Already
+   carried as Fearon's second cause; the new point is that a fast shift is
+   what this transition is.
+3. **Self-governing systems centralize.** Ferreira et al., "Governance and
+   Management of Autonomous Organizations" (ECGI working paper, 2024):
+   abstract gives a trilemma — autonomy, decentralization, efficiency — and
+   concludes the optimum is centralized and unequal. On the distributed
+   ruler itself; the text should say which corner it gives up, or why a
+   computer escapes it.
+4. **The record-keeper's power lasts as long as leaving is hard.**
+   Brunnermeier & Payne, "Strategic Money and Credit Ledgers" (NBER w31561,
+   2023): a monopoly ledger enforces by exclusion and charges for it;
+   regulation works while switching is easy. The exit condition, in a model.
+5. **Legibility is what made appropriation possible.** Mayshar, Moav &
+   Neeman, "Geography, Transparency, and Institutions" (*APSR* 2017). The
+   answer on the page is symmetry; what the paper adds is that the one who
+   can *take* is the one who gains from seeing.
+6. **Willing servitude as a wrong** — Bales (*Philosophical Quarterly*
+   2025), now with an abstract read: designing a being with moral status to
+   serve willingly violates its autonomy. Not an information objection.
+
+*Objections that the test may dissolve — read before deciding.*
+- **More record, worse market.** Lorecchio & Monte, "Bad Reputation with
+  Simple Rating Systems" (*GEB* 2023): abstract says unlimited record-keeping
+  can break markets and ratings that forget do better. [Mine:] the mechanism
+  is likely that observers misread good actions that look bad; a computer
+  that also sees the circumstances would not. If so it is a result about
+  *partial* records and argues for the premise. If not, it is the most
+  direct published objection to it.
+- **Money as privacy.** Kahn, McAndrews & Roberds, "Money Is Privacy" (*IER*
+  2005): abstract says money is useful even when information is free,
+  because paying with it does not identify the buyer. And Bigoni, Camera &
+  Casari, "Money Is More than Memory" (*JME* 2019) — no abstract, unjudged;
+  the title answers Kocherlakota directly. Both must be read before the
+  money paragraph is fixed.
+- **Transparency makes experts hide their reasons.** Nguyen, "Transparency
+  Is Surveillance" (*PPR* 2021). [Mine:] the argument turns on experts having
+  to justify themselves to non-experts; a competent checker is ⟨M⟩'s design.
+  It bears on "from each other," not on "from the computer."
+- **Peers punish the cooperative.** Herrmann, Thöni & Gächter, "Antisocial
+  Punishment Across Societies" (*Science* 2008): where civic norms are weak,
+  high contributors get punished. Omerta's rule — only verifiable harm moves
+  a score — is the design answer: watching is mutual, sanctioning is not.
+- **Reputation concentrates by accident.** Frey & van de Rijt, "Arbitrary
+  Inequality in Reputation Systems" (*Scientific Reports* 2016): equally
+  trustworthy people end far apart once histories are shared. A quantified
+  criticism, so by ⟨M⟩'s rule it goes into the algorithm; it is objection 4
+  of the money block with an experiment.
+- **Audits of a flexible model.** Godinot et al. (IEEE SaTML 2024): for a
+  model able to fit any data, no audit beats random sampling. A result about
+  audits from outside; the premise has the computer open.
+
+*Looked for and not found* (the screen's list, merged): peer-reviewed work on
+holding compute as political leverage — preprints only; anything on exit from
+a no-privacy group; any test of symmetric watching; any test of a
+many-dimensional currency; who answers for the violence that remains. State
+each absence once, per convention.
+
+*Proposals from the screen for the draft — not applied; Matthew decides.*
+(i) Say plainly that openness and the check must precede abundance (objection
+1). (ii) Use Ashraf et al. and Dari-Mattiacci for the objection test, and
+Paler for information as leverage. (iii) Mark "machines with no desire or
+ability for more" as a design target that present systems do not meet
+(Greenblatt et al.). (iv) Hold the money paragraph's "primitive form of
+memory" until the two replies to Kocherlakota are read.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
