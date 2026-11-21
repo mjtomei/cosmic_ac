@@ -4507,9 +4507,12 @@ sorted by ⟨M⟩'s own test — is there a solution if the market is run by a
 computer with full access to all the data a society has generated? The
 sorting is mine and provisional until the works are read.
 [Later the same day: 26 of the works named in this block were obtained and
-are on the shelf (60 files there in all) — abstracts and first pages read in
+are on the shelf — abstracts and first pages read in
 the files, not more. Bales, Nguyen, Bernstein, Mayshar et al., Powell, Paler,
-Ashraf et al. and Bueno de Mesquita & Smith are among them.
+Ashraf et al. and Bueno de Mesquita & Smith are among them. By the end of the
+day every unheld work from both searches had been checked for an open copy
+and the shelf held 103 files; the 43 gathered last are ranked only from the
+screen's reading of their abstracts (shelf README, table 4).
 The three replies on money and records are updated below from those files.]
 
 *New support, measured.*
