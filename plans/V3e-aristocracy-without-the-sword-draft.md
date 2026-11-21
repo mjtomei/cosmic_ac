@@ -634,6 +634,16 @@ Satterthwaite, Hirshleifer, Bernstein, Ostrom. The citation screen of the
 same day (outline, last V.3e block) proposes four changes to this draft; none
 is applied.
 
+**Shelf update, end of 2026-11-20 (no change to the prose):** also held now
+— Fearon 1995 (published), Myerson & Satterthwaite (the 1981 discussion
+paper, not the 1983 article), Hirshleifer 1971 (published), Bernstein 2012
+(accepted manuscript; the 10–15 percent figure is still from secondary
+reports and should be found in the file). Still not held: Scott, Young,
+Arrow, Ostrom. One sentence in this draft now has a measured reply on the
+shelf that it does not answer: Bigoni, Camera & Casari, "Money Is More than
+Memory," find that a public record did not do in the laboratory what tokens
+did. The money paragraph should take that up before it is used.
+
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
 2021 (paraphrased from its abstract); the Peace and

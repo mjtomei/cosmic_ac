@@ -4506,6 +4506,9 @@ kept, 19 at three stars). What follows is the part that bears on the claims,
 sorted by ⟨M⟩'s own test — is there a solution if the market is run by a
 computer with full access to all the data a society has generated? The
 sorting is mine and provisional until the works are read.
+[Later the same day: 20 of the works named in this block were obtained and
+are on the shelf — abstracts and first pages read in the files, not more.
+The three replies on money and records are updated below from those files.]
 
 *New support, measured.*
 - **The objection test has a historical record.** Ashraf et al., "Structural
@@ -4572,18 +4575,33 @@ transition or force, not about missing information.*
 
 *Objections that the test may dissolve — read before deciding.*
 - **More record, worse market.** Lorecchio & Monte, "Bad Reputation with
-  Simple Rating Systems" (*GEB* 2023): abstract says unlimited record-keeping
-  can break markets and ratings that forget do better. [Mine:] the mechanism
-  is likely that observers misread good actions that look bad; a computer
-  that also sees the circumstances would not. If so it is a result about
-  *partial* records and argues for the premise. If not, it is the most
-  direct published objection to it.
+  Simple Rating Systems" (*GEB* 2023; now held, abstract read): building on
+  Ely & Välimäki's bad-reputation model, "unlimited record-keeping may
+  induce the expert to overchoose a certain action, seeking reputational
+  gains… markets may break down," and ratings with finite memory "improve
+  upon both the full-memory and the no-memory cases." [Mine:] in that model
+  the customers see what the expert did and not the circumstances that
+  called for it. If so it is a result about *partial* records and argues for
+  the premise — a computer that also sees the circumstances has nothing to
+  misread. Confirm in the paper before leaning on this.
 - **Money as privacy.** Kahn, McAndrews & Roberds, "Money Is Privacy" (*IER*
-  2005): abstract says money is useful even when information is free,
-  because paying with it does not identify the buyer. And Bigoni, Camera &
-  Casari, "Money Is More than Memory" (*JME* 2019) — no abstract, unjudged;
-  the title answers Kocherlakota directly. Both must be read before the
-  money paragraph is fixed.
+  2005; the 2004 Atlanta Fed working paper is now held): "a money purchase
+  does not identify the purchaser while a credit purchase does… money may be
+  useful even when information is free." The abstract names the view it
+  answers — that money's record-keeping role "will diminish as the cost of
+  information… continues to fall" — which is ⟨M⟩'s. By his test the question
+  is whose misbehaviour the privacy guards against, and whether that
+  misbehaviour is itself on the record.
+- **Money is more than memory, measured.** Bigoni, Camera & Casari (*JME*
+  2020; the 2015 Bologna working paper is now held): an experiment in which
+  "the suggested functional equivalence between money and memory does not
+  translate into an empirical equivalence. Monetary systems perform a richer
+  set of functions than just revealing past behaviors." This is the measured
+  reply to Kocherlakota, and it bears on the staged draft's money paragraph
+  as written. [Mine:] it also supports the shape of ⟨M⟩'s answer, which had
+  two parts — the record, *and* an intelligence that implements trust the
+  way people do. The laboratory record had no second part: people were shown
+  histories and left to work out what to do with them.
 - **Transparency makes experts hide their reasons.** Nguyen, "Transparency
   Is Surveillance" (*PPR* 2021). [Mine:] the argument turns on experts having
   to justify themselves to non-experts; a competent checker is ⟨M⟩'s design.
