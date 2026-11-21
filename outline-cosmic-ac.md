@@ -1566,6 +1566,13 @@ counsel replaces the lie's function only as fast as the world it reports on is
 actually being made worth reporting — which is one more reason the paper's
 constructive program and this section are one argument, not two.
 
+**The same stance, carried into the law (pointer, 2026-11-21).** ⟨M⟩ Right
+now, we are getting the downsides of malicious surveillance without the
+upsides of public review. ⟨/M⟩ His full statement — the legal system is built
+on a presumption of privacy, unseen conduct and unseen discretion are doing
+work the statutes do not, and an open society has to write that work down —
+is recorded with its sources at V.3e, "the law on the way there."
+
 **Reputational liquidity — the positive name for what the panopticon is not
 (Matthew, 2026-11-16/17).** The stance above needs a name that says what it
 *builds*, and he has one. From the Rietschin session: ⟨M⟩ What's the real
@@ -4637,6 +4644,195 @@ Paler for information as leverage. (iii) Mark "machines with no desire or
 ability for more" as a design target that present systems do not meet
 (Greenblatt et al.). (iv) Hold the money paragraph's "primitive form of
 memory" until the two replies to Kocherlakota are read.
+
+**V.3e — the law on the way there: privacy is the slack in the legal system
+(Matthew, 2026-11-21).** Wording preserved; "surveiller" and "surveilled"
+are his "surveiler" and "surveiled," respelled.
+⟨M⟩ The transition to such a system will come with some difficulties because
+**our current legal system is built with a presumption of privacy**, although
+it's important to note that is breaking down already with the surveillance
+state. We already see the downsides since we haven't confronted the fact of
+widespread surveillance technologies head on, with things like parallel
+construction, which we have discussed already. There is a joke that **a crime
+is only illegal if you get caught, but that is a concise description of the
+natural mechanism at play.** There are plenty of things that are technically
+illegal, but which you won't be punished for unless there is a malicious
+surveiller. They don't have any visible negative impact which would spur
+investigation. There are also cases where **a benevolent surveiller is
+allowed to make a judgement call which is ultimately a reflection of unequal
+treatment. That unequal treatment is allowed because they are not themselves
+surveilled.** In a society where everything is open to public review, **if we
+want to maintain the same effect in our system of law, these mechanisms will
+have to be formalized in the system.** Right now, **we are getting the
+downsides of malicious surveillance without the upsides of public review.**
+Bad actors are aware of the true state of things, a lack of real privacy
+brought on by technology, and take advantage of it. **Good actors pretend it
+doesn't exist, and people are hurt by their inaction.** ⟨/M⟩
+
+*What was already recorded, and what this adds.*
+Already here, all his:
+- V.3a(e), 2026-10-12 ("the only way out is through"): mass surveillance is
+  here and growing; if the public insists the government pretend otherwise,
+  it is used in hiding and laundered by parallel construction; it is "too
+  dissonant" to carry microphones and cameras and expect privacy; the remedy
+  is everything open to everyone. Horus says the same earlier. HRW 2018 and
+  the Reuters 2013 disclosure are held on `the-shared-lie/`.
+- V.3e, 2026-11-11 and 2026-11-20: the choice between loss of privacy and
+  loss of access; the prediction of a group with almost no privacy; "you
+  still have free will as long as you are not causing too many problems."
+- V.3, 2026-11-16: "you're allowed to give people leeway… And a computer can
+  account for that."
+New today — five things, none in the outline before:
+1. **The object is the legal system.** October's statement was about what
+   governments and vendors do with surveillance. This one says the law
+   itself was written on the assumption that most conduct goes unseen.
+2. **The mechanism.** "Only illegal if you get caught" is taken seriously:
+   written law is wider than enforced law, and the gap is not a defect. It
+   is a tolerance, and it is implemented by non-detection — a harmless
+   violation produces nothing that would start an investigation.
+3. **Two surveillers, and the second is new.** The malicious one can punish
+   any technical violation it can see (October's misuse, now with its
+   reason). The benevolent one exercises a discretion that is unequal
+   treatment, and gets away with it for the same reason — it is not itself
+   watched. So the hidden discretion is a cost even when it is kind.
+4. **The design requirement.** Open everything to review and both of those
+   stop working silently. Whatever of their effect is worth keeping has to
+   be written into the system.
+5. **The asymmetry of awareness, and a cost of pretending.** October's cost
+   was hidden misuse. Here there is a second: those who act as though
+   privacy still held fail to act, and people are hurt by that.
+[Reading, mine — to be corrected.] It also locates what yesterday's block
+left open under "too many problems": today the band is drawn by the limits
+of detection and by unreviewed discretion. Nobody chose it. The open society
+has to choose it. That does not say who chooses; it says the question can no
+longer be left to friction.
+
+*Published ground, by claim.* Verified 2026-11-21 in indexed abstracts or on
+the pages named, unless marked. Not held unless marked.
+- **The law relies on unseen conduct, and the reliance is unwritten.**
+  Surden, "Structural Rights in Privacy" (*SMU Law Review* 60(4), 2007):
+  society depends on "latent structural constraints" — the cost of finding
+  things out — to do work "functionally comparable" to law, and these are
+  "vulnerable to sudden dissipation due to emerging technologies." This is
+  the nearest published statement of ⟨M⟩'s first sentence, and it bears on
+  the fourth point: Surden offers policymakers a framework for finding such
+  constraints before the technology removes them. (The indexed abstract is
+  cut off before its recommendation; the essay is open at SMU and should be
+  read before more is claimed.)
+- **"Breaking down already."** The doctrine is the "reasonable expectation
+  of privacy" (*Katz v. United States*, 1967 — VERIFY, model knowledge).
+  Kerr, "An Equilibrium-Adjustment Theory of the Fourth Amendment" (*Harvard
+  Law Review* 125, 2011: 476): courts tighten protection when technology
+  expands state power, to restore the earlier balance — the judicial version
+  of formalizing the mechanism, one case at a time and late. *Carpenter v.
+  United States* (2018 — VERIFY) is the instance for phone-location records;
+  a declassified ODNI advisory report (dated January 2022, released June
+  2023; read in secondary reports only) says agencies buy comparable data
+  from brokers. The balance is restored on paper and routed around.
+- **"Only illegal if you get caught" — enforcement is partial by design.**
+  Becker, "Crime and Punishment: An Economic Approach" (*JPE* 1968) and
+  Stigler, "The Optimum Enforcement of Laws" (*JPE* 1970): the sanction that
+  matters is the penalty times the chance of being caught, and no society
+  buys full enforcement (content from model knowledge; citations confirmed).
+  Stuntz, "The Pathological Politics of Criminal Law" (*Michigan Law Review*
+  2001): criminal law is written broad on the understanding that it will be
+  enforced selectively, so liability is in practice "defined by law
+  enforcers, not by the law."
+- **"No visible negative impact which would spur investigation."**
+  Enforcement mostly waits for a complaint (Black, "The Social Organization
+  of Arrest," *Stanford Law Review* 1971 — content VERIFY); the general form
+  is McCubbins & Schwartz's fire alarms as against police patrols (*AJPS*
+  1984). Read this way, the law in action is already close to a harm rule
+  with over-wide statutes behind it — Mill's band, and omerta's "only
+  provably harmful actions affect scores."
+- **The malicious surveiller.** Robert Jackson, "The Federal Prosecutor"
+  (address of 1 April 1940; *J. Crim. L. & Criminology* 31: 3; wording
+  checked on the Jackson List transcription): with the books full of crimes,
+  a prosecutor can find "at least a technical violation of some act on the
+  part of almost anyone," and the danger is "picking the man and then
+  searching the law books." Surveillance turns Jackson's "searching" from
+  labour into a query.
+- **The benevolent surveiller, unseen.** Goldstein, "Police Discretion Not
+  to Invoke the Criminal Process: Low-Visibility Decisions in the
+  Administration of Justice" (*Yale Law Journal* 69, 1960): decisions not to
+  enforce are "of extremely low visibility and consequently are seldom the
+  subject of review." ⟨M⟩'s sentence, sixty-six years earlier, in the title.
+  Measured: Goncalves & Mello, "A Few Bad Apples? Racial Bias in Policing"
+  (*AER* 2021) — Florida Highway Patrol officers write speeding tickets down
+  to a lower speed, minority drivers get the discount less often, and 42
+  percent of officers discriminate. Rehavi & Starr (*JPE* 2014): most of the
+  racial gap in federal sentences is explained by prosecutors' first
+  charging decisions. Kindness at the officer's discretion, unequal in
+  aggregate, visible only when someone assembles the record.
+- **"Formalized in the system."** Three published forms.
+  (a) Rules as against standards (Kaplow, *Duke Law Journal* 1992), and the
+  claim that prediction and cheap communication dissolve the choice: Casey &
+  Niblett, "The Death of Rules and Standards" (*Indiana Law Journal* 92,
+  2017: 1401) — law as "micro-directives" tailored to each situation. That
+  is ⟨M⟩'s computer in the pocket, as legal theory.
+  (b) Formalizing exposes what discretion hid: Kleinberg, Ludwig,
+  Mullainathan & Sunstein, "Discrimination in the Age of Algorithms"
+  (*Journal of Legal Analysis* 10, 2018) — a written procedure makes
+  discrimination detectable and its trade-offs explicit. The upside of
+  public review, argued.
+  (c) The existing instruments, to be extended and not invented: de minimis
+  rules, limitation periods, published charging guidelines, the jury's
+  refusal to convict (VERIFY each before use).
+
+*How it joins what is here.*
+- **V.3a(e).** This is the October stance carried into the statute book.
+  "Downsides of malicious surveillance without the upsides of public review"
+  is its two horns in one sentence. Pointer added there.
+- **The test for objections (V.3e, yesterday).** Is there a solution if the
+  system is run by a computer with all the data? Yes, and it is the same
+  move as prices: a tolerance need not be a line. It can be a computation —
+  what was done, what it cost anyone, the record of the person who did it.
+  The 2026-11-16 leeway sentence is this already, said of a firm.
+- **Uncomputability (yesterday) gives the slack a reason.** [Mine.] If the
+  final answer about what is best cannot be computed, a system that punished
+  every departure from its present rules would be enforcing a guess. The
+  written tolerance is the room in which the rules get tested.
+- **Reputational liquidity.** [Mine.] Its question — why aren't those
+  executives punished? "not enough manpower" — and today's are one fact seen
+  from two sides. Scarce attention has protected the powerful wrongdoer and
+  the harmless technical offender alike. Agents make attention abundant. The
+  first protection should go; the second has to be replaced on purpose.
+
+*Carried.*
+1. **Unpunished lawbreaking is how the law has learned.** Marlinspike, "We
+   Should All Have Something To Hide" (2013; wording checked on his site):
+   recent legalizations "would probably not have been possible without the
+   ability to break the law." His two cases had no demonstrable victim, so a
+   harm rule would have let them through; what the rule does not cover is
+   conduct whose harm is the thing in dispute. The formal slack has to
+   include room to be wrong about harm.
+2. **A written tolerance becomes the new line.** The Florida discount is a
+   threshold everyone learned. And encoding even a speed limit is not
+   transcription: 52 programmers given the same hour of driving data issued
+   anywhere from no tickets to one for every reading over the limit (Shay,
+   Hartzog, Nelson & Conti, in *Robot Law*, 2016). "Formalize" names a
+   research programme.
+3. **Order of arrival.** Full visibility under statutes written for partial
+   visibility is Jackson's danger for everyone at once. The narrowing of the
+   law, and some settlement of the record that already exists, has to come
+   first or together — the same shape as yesterday's finding that the check
+   must precede abundance. Disclosure in exchange for amnesty has been done
+   (South Africa's Truth and Reconciliation Commission — VERIFY).
+4. **Watching the watcher is not enough alone.** The largest trial of police
+   body cameras found "very small and statistically insignificant effects"
+   (Yokum, Ravishankar & Coppock, *PNAS* 2019; held on `the-shared-lie/`).
+   Goldstein asked for visibility *and* a standing procedure of review. The
+   supply of that review is what reputational liquidity is for.
+5. **"People are hurt by their inaction" needs its cases.** [Mine.] One
+   candidate, from secondary reports only: the Virginia Tech Review Panel
+   (2007) found university offices had misread privacy law and withheld
+   information from one another. That is good actors over-applying privacy,
+   which is near his point and may not be it. He should say which cases he
+   has in mind.
+
+Status: recorded. Draft updated to v10 with one paragraph, in his sentences.
+Shelf: of the works above only Yokum, HRW and the Reuters piece are held;
+the rest are listed in the shelf README as not held.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's

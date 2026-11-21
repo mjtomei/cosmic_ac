@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v9
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v10
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -68,6 +68,13 @@ from Matthew's earlier statements (2026-08-06; the Rietschin session of
 2026-11-16) and today's addition — "the ultimate royal power is known by all
 participants to be uncomputable. So you still have free will as long as you
 are not causing too many problems."
+
+**v10 (2026-11-21):** one paragraph on the law during the transition, in
+Matthew's sentences of that day — the legal system is built with a
+presumption of privacy; unseen conduct and unseen discretion do work the
+statutes do not; an open society has to formalize that work. Three citations
+are set beside his claims (Jackson 1940, Goldstein 1960, Goncalves & Mello
+2021). Nothing else is changed.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -490,6 +497,31 @@ problems. That is how states work today, with one addition: a computer in
 your pocket that always tells you what to do to get what you want in a way
 that also gets others what they want.
 
+The transition to such a system will come with some difficulties, because
+our current legal system is built with a presumption of privacy — one that
+is breaking down already with the surveillance state. There is a joke that a
+crime is only illegal if you get caught, and it is a concise description of
+the natural mechanism at play. There are plenty of things that are
+technically illegal, but which you won't be punished for unless there is a
+malicious surveiller: they don't have any visible negative impact which
+would spur investigation. Attorney General Robert Jackson named the danger
+in 1940 — with the law books full of crimes, a prosecutor can find "at least
+a technical violation of some act on the part of almost anyone." There are
+also cases where a benevolent surveiller is allowed to make a judgement call
+which is ultimately a reflection of unequal treatment, and that unequal
+treatment is allowed because they are not themselves surveilled. The legal
+literature has called these "low-visibility decisions" since 1960
+(Goldstein, *Yale Law Journal*), and they have been measured: Florida
+highway patrol officers who mark speeding tickets down do it less often for
+minority drivers (Goncalves & Mello, *American Economic Review* 2021). In a
+society where everything is open to public review, if we want to maintain
+the same effect in our system of law, these mechanisms will have to be
+formalized in the system. Right now, we are getting the downsides of
+malicious surveillance without the upsides of public review. Bad actors are
+aware of the true state of things, a lack of real privacy brought on by
+technology, and take advantage of it. Good actors pretend it doesn't exist,
+and people are hurt by their inaction.
+
 The question was never whether to be ruled by something larger than a
 person. It is whether that thing is open to inspection, runs on hardware its
 subjects hold, and leaves no one underneath it whose objection goes unheard.
@@ -580,7 +612,16 @@ observability and verification type of thing" (the Rietschin session,
 all participants to be uncomputable. So you still have free will as long as
 you are not causing too many problems. Again similar to states today, but
 you have a computer in your pocket that always tells you what to do to get
-what you want in a way that also gets others what they want."
+what you want in a way that also gets others what they want." Added in v10
+(2026-11-21), verbatim except as noted: the whole paragraph that begins "The
+transition to such a system," apart from its three citations. Changes to his
+wording: "although it's important to note that is breaking down already"
+recast as "one that is breaking down already"; "but that is a concise
+description" as "and it is a concise description"; his two sentences on the
+harmless violation joined with a colon; "That unequal treatment is allowed"
+joined to the sentence before with "and"; "surveiler" and "surveiled"
+respelled. His sentence about parallel construction is left out of the
+paragraph (it is in the outline, and V.3a(e) carries the case).
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
@@ -623,7 +664,11 @@ the electricity example (locational marginal prices as dual variables,
 verified in secondary sources). Added in v8: Akerlof 1970 (held); Hirshleifer
 1971 (citation verified; the insurance reading is from the secondary
 literature — check the article before print). Added in v9: Wolpert 2008
-(abstract verified, not held).
+(abstract verified, not held). Added in v10, none held: Jackson, "The
+Federal Prosecutor," 1940 (wording checked on the Jackson List
+transcription; a government address — quote from the Justice Department's
+copy before print); Goldstein 1960 (the phrase is in the article's title);
+Goncalves & Mello 2021 (from the abstract as indexed).
 
 **Shelf update, 2026-11-20 (no change to the prose):** now held and checked
 in the files - Hume (Green & Grose 1889, vol. I, pp. 109-110), James (the
