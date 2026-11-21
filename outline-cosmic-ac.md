@@ -4267,6 +4267,97 @@ there is no line between the money and the reputation (both markets, both
 computed), and [my reading] "holistic" means everything that can be
 quantified. Draft updated to v7.
 
+**V.3e — the test for an objection, and the prediction it produces (Matthew,
+2026-11-20; on the three "conditions" of the block above).**
+⟨M⟩ Those are still bad criticisms. Just ask yourself, **is there a solution
+to this problem if the market is run by a computer with full access to all
+the data a society has generated? The answer in all your objections is
+yes.** And that is how you get to my prediction that **such a society will
+arise somewhere that everyone agrees to have almost no privacy from the
+computer, or from each other to make it verifiable.** ⟨/M⟩
+
+[What it corrects.] The three conditions were offered as limits on computed
+prices. Put to his test, each turns out to be a consequence of missing
+information, and so each is an argument *for* the premise and not against
+the claim.
+1. *Resale on the record.* It is on the record. That is the premise.
+2. *Myerson–Satterthwaite.* The impossibility is a statement about
+   "privately known valuations" — the theorem's own condition. Where the
+   valuations are not private the first best is available. Arrow's theorem
+   goes the same way: Sen's Nobel lecture ("The Possibility of Social
+   Choice," 1998; *AER* 1999 — verified in summary) — the impossibility
+   gives way "once the informational basis of social judgments has been
+   appropriately broadened."
+3. *Whose computer.* One that everyone can check, because no one is hidden
+   from anyone. A price that takes the buyer's whole surplus is then a
+   quantified criticism like any other and goes into the algorithm. (Dubé &
+   Misra report it themselves: "Under some inequity-averse welfare
+   functions, consumer welfare may even increase.")
+The objection withdrawn in the money block and all three conditions of the
+last block are instances of one fact.
+
+*The published form of the test — market failures are information
+failures.*
+- Akerlof 1970 (held): the market for lemons fails because the seller knows
+  what the buyer cannot see.
+- Holmström, "Moral Hazard and Observability" (*Bell Journal of Economics*
+  10(1), 1979: 74–91; verified in summary): every signal informative about
+  what the agent did belongs in the contract. Contracts improve with what
+  can be observed.
+- Myerson & Satterthwaite 1983, and Arrow with Sen, above.
+- Coase: where finding out and agreeing cost nothing, bargaining reaches the
+  efficient outcome (held: Dixit & Olson 2000; Shahidi et al. 2025).
+- The economics of privacy begins in the same place — privacy as the
+  concealment of information others would act on (Posner; Stigler — VERIFY)
+  — and its survey finds the welfare effect of protecting privacy to be
+  "context specific" (Acquisti, Taylor & Wagman, *JEL* 54(2), 2016: 442–492;
+  verified).
+- [Mine; belongs with the Hayek-criterion section.] This is what makes the
+  prediction an answer to Hayek and not an assumption against him. The
+  knowledge is dispersed *because it is private*. A society that agrees to
+  almost no privacy has made the data given — by consent, not by a
+  planner's reach.
+
+*"From each other, to make it verifiable" — the clause that answers the
+guardian question.*
+- Hurwicz's Nobel lecture (held) is titled with it: "But Who Will Guard the
+  Guardians?" If only the computer sees everything, no one can check the
+  computer. If everyone can see, anyone can run the calculation again. The
+  guardians are everyone. Brin's reciprocal transparency; omerta's "anyone
+  can verify the calculation."
+- It is also the whole difference from the Panopticon, in one clause: the
+  watching is symmetric because verification needs it to be.
+
+*The test applied to the strongest result found on the other side.*
+- The Hirshleifer effect (Hirshleifer, *AER* 61(4), 1971: 561–574; verified
+  in summary, not held): making information public can leave everyone worse
+  off, because a risk that is already known cannot be insured — the lucky
+  will not pool with the unlucky. Here more data *removes* a market.
+- Is there a solution if the market is run by a computer with all the data?
+  Yes — but in this case the data is not what supplies it. The computer can
+  insure by rule, compensating what it can see; what makes that hold is that
+  the rule was accepted before anyone knew their draw, and is kept. The
+  answer runs through the word "agrees" in ⟨M⟩'s prediction, and through
+  Route 2's ruler that can commit. It is the one case found where the
+  agreement does work the data cannot.
+
+*Carried — on the premise, which now bears the whole weight.*
+- A fork inside "to make it verifiable." Verification without disclosure
+  exists: a zero-knowledge proof shows a computation was done correctly on
+  inputs that stay hidden (Goldwasser, Micali & Rackoff 1985; VERIFY). Two
+  reasons the prediction can stand anyway. Such proofs cost orders of
+  magnitude more than the plain computation today (VERIFY the factor). And
+  they certify the arithmetic, not that the inputs are true; only witnesses
+  can do that, which is the village again. Omerta made this choice, the open
+  record over "heavyweight mechanisms for encrypted computation." So the
+  prediction contains a cost claim, and the cost could move.
+- What remains is what was already recorded against the open group in
+  answer 5 — the exit, the unequal capacity to use the record, the attack
+  surface. Those are about the agreement, not about the market.
+
+Status: the three conditions are withdrawn as criticisms and kept as
+derivations of the premise. Draft updated to v8.
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore

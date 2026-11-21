@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v7
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v8
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -55,6 +55,13 @@ dimension gets priced onto one line; he answered that "prices can be
 multidimensional and can be computations themselves," and that "reputation
 is a market in a meaningful sense." The money paragraph is rewritten on that
 basis, with the three conditions under which it holds.
+
+**v8 (2026-11-20):** Matthew on those three conditions — "still bad
+criticisms. Just ask yourself, is there a solution to this problem if the
+market is run by a computer with full access to all the data a society has
+generated? The answer in all your objections is yes." The conditions
+paragraph is replaced: the objections are shown to be one objection (missing
+information), and his prediction follows from it.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -255,16 +262,27 @@ money as memory. Ultimately what is being done is trying to collapse the
 future into the present in the computer, and any quantified criticism one
 can make can be incorporated into the pricing algorithm.
 
-Three conditions come with this. Prices that differ from person to person
-hold only where resale is on the record, which is one more reason the record
-is open. Every quantified criticism can be incorporated, but they cannot all
-be satisfied together (Myerson and Satterthwaite, 1983), so someone ranks
-them, and that ranking belongs to the governed. And a price computed from a
-person's record is, in a seller's hands, a way to take the whole surplus:
-where machine-set personal prices were tested, "total consumer surplus
-declines under personalized pricing" (Dubé and Misra, *Journal of Political
-Economy* 2023). The computation has to be open, and each side needs its own
-agent.
+The usual objections to such a market turn out to be one objection. Prices
+that differ from person to person collapse if goods can be quietly resold.
+Two parties cannot be brought to a fully efficient bargain while each hides
+what the thing is worth to them (Myerson and Satterthwaite, 1983). A price
+computed from a person's record can be used to take that person's whole
+surplus (Dubé and Misra, *Journal of Political Economy* 2023). The market for
+lemons fails because the seller knows what the buyer cannot see (Akerlof,
+1970). Each is a failure of information. So the test for any of them is to
+ask: is there a solution to this problem if the market is run by a computer
+with full access to all the data a society has generated? In each case the
+answer is yes. That is how one gets to the prediction — that such a society
+will arise somewhere that everyone agrees to have almost no privacy from the
+computer, or from each other to make it verifiable.
+
+The last clause answers the oldest question about any ruler, who guards the
+guardians. If only the computer sees, no one can check the computer. If
+everyone can see, anyone can run the calculation again. And the word
+"agrees" carries what the data cannot. There are risks that can no longer be
+insured once they are known, because the lucky will not pool with the
+unlucky (Hirshleifer, 1971). What repairs that is not more data. It is a
+rule accepted in advance and kept, which is the undying ruler's part.
 
 Two conditions come with the goal, each a place where an earlier version
 failed, and one direction of travel.
@@ -529,14 +547,18 @@ kept as simple as they are today. It goes back to the money is memory idea.
 Ultimately what is being done is, you are trying to collapse the future into
 the present in the computer. Any quantified criticism you can make can be
 incorporated into the pricing algorithm"; "reputation is a market in a
-meaningful sense. The same thing is computable."
+meaningful sense. The same thing is computable." Added in v8, verbatim: "is
+there a solution to this problem if the market is run by a computer with
+full access to all the data a society has generated?" and "such a society
+will arise somewhere that everyone agrees to have almost no privacy from the
+computer, or from each other to make it verifiable."
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
-to train out"; the three conditions on computed prices in v7 (resale on
-the record; the ranking of criticisms belongs to the governed; the
-computation open and each side with its own agent) — these replace the v6
-sentence that Matthew corrected; and the gloss on
+to train out"; the reading of "or from each other to make it verifiable"
+as the answer to who guards the guardians, and the Hirshleifer point about
+"agrees" (v8; the three "conditions" of v7 were rejected by Matthew as
+criticisms and are gone); and the gloss on
 equality in God's eyes ("before a ruler far beyond any subject, the
 differences among the subjects stop mattering").
 
@@ -566,7 +588,9 @@ is quoted from its abstract, verified by web search, not held. Added in v7:
 Dubé & Misra 2023 (held, `democratization-of-counsel/`); Arrow 1964 and
 Myerson & Satterthwaite 1983 (citations and abstracts verified, not held);
 the electricity example (locational marginal prices as dual variables,
-verified in secondary sources).
+verified in secondary sources). Added in v8: Akerlof 1970 (held); Hirshleifer
+1971 (citation verified; the insurance reading is from the secondary
+literature — check the article before print).
 
 **Stated from verified summaries, source not held:** Popper 1945 (the
 "Who should rule?" replacement, paraphrased here, not quoted); Dwork et al.
