@@ -31,11 +31,26 @@ Usage:
     citegraph.py refs  10.1006/jeth.1997.2357 [--free]
     citegraph.py citers 10.1006/jeth.1997.2357 [--top 200]
     citegraph.py oa 10.1006/jeth.1997.2357 10.1017/S0020818300033324 ...
-    add --json to any command for machine-readable output
+    citegraph.py work 10.1006/jeth.1997.2357 --abstract        (free)
+    citegraph.py citers <doi> --match "artificial intelligence" (10 credits:
+                       the citing works that mention the phrase)
+    citegraph.py search "reputation as a market" [--top 25]     (10 credits)
+    citegraph.py search "<a sentence or a paragraph>" --semantic (10 credits;
+                       matches by meaning, not wording)
+    citegraph.py search "..." --source crossref | s2            (free)
+    --json goes BEFORE the command, for machine-readable output
+
+Keyword and semantic search are for finding works that no seed cites or is
+cited by. Each costs 10 credits, so use them deliberately: without a key the
+whole machine has 100 a day; with a key, 1,000.
 
 Environment (all optional):
     OPENALEX_API_KEY   a free key from openalex.org/settings/api; gives this
                        machine its own $1/day budget. Never printed or cached.
+                       If unset, the key is read from
+                       ~/.config/citegraph/openalex_api_key when that file
+                       exists (written by openalex_key.py). A key that has not
+                       been activated yet is ignored and calls go out without it.
     CITEGRAPH_CACHE    cache directory (default ~/reading/.citegraph-cache)
 
 No contact e-mail is sent to any service. Only GET requests are made, to
@@ -54,7 +69,11 @@ import urllib.parse
 import urllib.request
 
 CACHE = os.environ.get("CITEGRAPH_CACHE", os.path.expanduser("~/reading/.citegraph-cache"))
+KEY_FILE = os.path.expanduser("~/.config/citegraph/openalex_api_key")
 KEY = os.environ.get("OPENALEX_API_KEY", "")
+if not KEY and os.path.exists(KEY_FILE):
+    with open(KEY_FILE) as _fh:
+        KEY = _fh.read().strip()
 UA = "citegraph/1.0 (reading-pipeline script)"
 OA = "https://api.openalex.org"
 CR = "https://api.crossref.org"
@@ -63,6 +82,7 @@ OC = "https://api.opencitations.net/index/v2"
 TTL = 30 * 86400
 SELECT = ("id,doi,title,publication_year,cited_by_count,type,open_access,"
           "best_oa_location,primary_location,authorships")
+SELECT_ABS = SELECT + ",abstract_inverted_index"
 STATE = {"calls": 0, "cache_hits": 0, "oa_spent": 0, "oa_remaining": None, "oa_reset": None}
 
 
@@ -77,11 +97,11 @@ def _get(url, ttl=TTL, tries=4, pause=0.25):
         STATE["cache_hits"] += 1
         with open(path) as fh:
             return json.load(fh)
-    real = url
-    if KEY and url.startswith(OA):
-        real += ("&" if "?" in url else "?") + "api_key=" + urllib.parse.quote(KEY)
     last = None
     for attempt in range(tries):
+        real = url
+        if KEY and not STATE.get("key_off") and url.startswith(OA):
+            real += ("&" if "?" in url else "?") + "api_key=" + urllib.parse.quote(KEY)
         try:
             req = urllib.request.Request(real, headers={"User-Agent": UA, "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=90) as resp:
@@ -106,6 +126,9 @@ def _get(url, ttl=TTL, tries=4, pause=0.25):
             last = err
             if err.code == 404:
                 return None
+            if err.code in (401, 403) and real != url:
+                STATE["key_off"] = True      # key not activated or revoked: go on without it
+                continue
             if err.code in (402, 403, 429):
                 retry_after = err.headers.get("Retry-After", "")
                 long_wait = retry_after.isdigit() and int(retry_after) > 60
@@ -157,13 +180,20 @@ def brief(w):
         "is_oa": (w.get("open_access") or {}).get("is_oa"),
         "oa_status": (w.get("open_access") or {}).get("oa_status"),
         "oa_url": loc.get("pdf_url") or loc.get("landing_page_url") or (w.get("open_access") or {}).get("oa_url") or "",
+        **({"abstract": _abstract(w)} if "abstract_inverted_index" in w else {}),
     }
 
 
-def oa_work(identifier, with_refs=False):
+def _abstract(w):
+    inv = w.get("abstract_inverted_index") or {}
+    words = sorted((pos, word) for word, places in inv.items() for pos in places)
+    return " ".join(word for _, word in words)
+
+
+def oa_work(identifier, with_refs=False, with_abstract=False):
     kind, value = norm(identifier)
     target = ("doi:" + urllib.parse.quote(value, safe="/:")) if kind == "doi" else value
-    select = SELECT + (",referenced_works" if with_refs else "")
+    select = (SELECT_ABS if with_abstract else SELECT) + (",referenced_works" if with_refs else "")
     return _get("%s/works/%s?select=%s" % (OA, target, select))
 
 
@@ -193,7 +223,7 @@ def cmd_budget(args):
     w = _get("%s/works/W1989442752?select=id" % OA, ttl=0)
     return {"openalex_credits_remaining": STATE["oa_remaining"],
             "seconds_until_reset": STATE["oa_reset"],
-            "using_api_key": bool(KEY),
+            "using_api_key": bool(KEY) and not STATE.get("key_off"),
             "probe_ok": bool(w)}
 
 
@@ -212,7 +242,40 @@ def cmd_id(args):
 
 
 def cmd_work(args):
-    return [brief(oa_work(args.identifier))]
+    return [brief(oa_work(i, with_abstract=args.abstract)) or {"doi": i, "title": "NOT FOUND IN OPENALEX"}
+            for i in args.identifiers]
+
+
+def cmd_search(args):
+    q = urllib.parse.quote(args.query)
+    n = min(args.top, 200)
+    if args.source == "crossref":
+        data = _get("%s/works?query=%s&rows=%d&select=DOI,title,author,issued,container-title,type,is-referenced-by-count"
+                    % (CR, q, min(n, 100)))
+        rows = []
+        for it in ((data or {}).get("message", {}).get("items", [])):
+            authors = it.get("author") or []
+            year = ((it.get("issued") or {}).get("date-parts") or [[None]])[0][0]
+            rows.append({"openalex": "", "doi": it.get("DOI", ""), "title": (it.get("title") or [""])[0], "year": year,
+                         "first_author": (authors[0].get("family", "") if authors else ""),
+                         "venue": (it.get("container-title") or [""])[0], "type": it.get("type", ""),
+                         "cited_by": it.get("is-referenced-by-count"), "is_oa": None, "oa_status": None,
+                         "oa_url": "", "via": "crossref"})
+        return rows
+    if args.source == "s2":
+        data = _get("%s/paper/search?query=%s&limit=%d&fields=title,year,citationCount,externalIds,venue"
+                    % (S2, q, min(n, 100)))
+        return [{"openalex": "", "doi": (p.get("externalIds") or {}).get("DOI", ""), "title": p.get("title") or "",
+                 "year": p.get("year"), "first_author": "", "venue": p.get("venue") or "", "type": "",
+                 "cited_by": p.get("citationCount"), "is_oa": None, "oa_status": None, "oa_url": "",
+                 "via": "semantic-scholar"} for p in (data or {}).get("data", [])]
+    param = "search.semantic" if args.semantic else "search"
+    extra = ("&filter=" + args.filter) if args.filter else ""
+    data = _get("%s/works?%s=%s%s&per-page=%d&select=%s" % (OA, param, q, extra, n, SELECT))
+    rows = [brief(x) for x in (data or {}).get("results", [])]
+    for r in rows:
+        r["via"] = "openalex-semantic" if args.semantic else "openalex-search"
+    return rows
 
 
 def cmd_refs(args):
@@ -231,9 +294,10 @@ def cmd_citers(args):
         if not w:
             raise Exhausted("work not in OpenAlex")
         wid = w["id"].rsplit("/", 1)[-1]
+        match = ("&search=" + urllib.parse.quote(args.match)) if args.match else ""
         for page in range(1, math.ceil(args.top / 200) + 1):
-            data = _get("%s/works?filter=cites:%s&sort=cited_by_count:desc&per-page=200&page=%d&select=%s"
-                        % (OA, wid, page, SELECT))
+            data = _get("%s/works?filter=cites:%s%s&sort=cited_by_count:desc&per-page=200&page=%d&select=%s"
+                        % (OA, wid, match, page, SELECT))
             got = (data or {}).get("results", [])
             rows.extend(brief(x) for x in got)
             if len(got) < 200:
@@ -293,6 +357,8 @@ def show(rows, as_json):
         head = "%s (%s) %s" % (r.get("first_author", ""), r.get("year", ""), r.get("title", ""))
         print(" | ".join(x for x in [head.strip(), r.get("venue", ""), "doi:" + r["doi"] if r.get("doi") else "",
                                       cited, oa, r.get("via", "")] if x))
+        if r.get("abstract"):
+            print("    ABSTRACT: " + r["abstract"])
 
 
 def main():
@@ -301,14 +367,18 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("budget")
     p = sub.add_parser("id"); p.add_argument("text"); p.add_argument("--rows", type=int, default=5)
-    p = sub.add_parser("work"); p.add_argument("identifier")
+    p = sub.add_parser("work"); p.add_argument("identifiers", nargs="+"); p.add_argument("--abstract", action="store_true")
+    p = sub.add_parser("search"); p.add_argument("query"); p.add_argument("--top", type=int, default=25)
+    p.add_argument("--semantic", action="store_true"); p.add_argument("--filter", default="")
+    p.add_argument("--source", choices=["openalex", "crossref", "s2"], default="openalex")
     p = sub.add_parser("refs"); p.add_argument("identifier"); p.add_argument("--free", action="store_true")
     p = sub.add_parser("citers"); p.add_argument("identifier"); p.add_argument("--top", type=int, default=200)
+    p.add_argument("--match", default="", help="only citing works that mention this text (10 credits)")
     p = sub.add_parser("oa"); p.add_argument("identifiers", nargs="+")
     args = ap.parse_args()
     try:
         rows = {"budget": cmd_budget, "id": cmd_id, "work": cmd_work, "refs": cmd_refs,
-                "citers": cmd_citers, "oa": cmd_oa}[args.cmd](args)
+                "citers": cmd_citers, "oa": cmd_oa, "search": cmd_search}[args.cmd](args)
     except Exhausted as err:
         print("CHECK-FAILED (quota, not a negative): %s" % err, file=sys.stderr)
         sys.exit(3)
