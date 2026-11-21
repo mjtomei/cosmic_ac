@@ -4977,6 +4977,65 @@ Reiss and McAdams are on the shelf (the last two from Matthew's browser,
 later the same day). Lum & Isaac was not obtained and is on the library
 list with Stuntz 1998.
 
+**V.3e — addendum: enforcement can be detected without hacking (Matthew,
+2026-11-21).**
+⟨M⟩ Another example supporting our point, even without hacking,
+sophisticated bad actors can use technology to identify enforcement
+activity. ⟨/M⟩ With a link to a post on X (Bigfoot Actual, @BigfootMilitia,
+20 November 2026; read on the page 2026-11-21).
+
+*What the post shows.* A user reports that his phone "now notifies me when
+it detects a signature from a (likely) police vehicle," compares it to a
+radar detector, and says the range leaves "some time to react." He is
+quoting the developer's release note for Fieldwatch 1.2.0 (Off Grid Pete, 19
+November 2026): a free Android app that "shows you what's watching you,"
+flagging Ray-Ban Meta glasses, Flock cameras, body cameras, public safety
+vehicles, drones and Bluetooth trackers that move with you. From secondary
+coverage, not opened (VERIFY against the app's repository): it is open
+source, it works by matching the Wi-Fi and Bluetooth broadcasts a phone
+already hears against an editable list of signatures, and its developer
+calls each match a hypothesis and not an identification.
+
+*What it adds to the block above.*
+- **No intrusion is needed.** The Inspector General's case took a hired
+  hacker, call records and a city's camera network. This takes a phone. The
+  equipment of enforcement announces itself on open radio, and a list of
+  signatures turns that into an alert. [Mine.] "Sophisticated" is generous:
+  the app is free.
+- **It is not new, which strengthens it.** A 2023 DEF CON talk showed that
+  police body cameras and the equipment paired with them could be mapped by
+  their Bluetooth identifiers, and the manufacturer has said the signals can
+  be detected (Meekins, "RFParty"; reported by Engadget — secondary,
+  VERIFY). The radar detector the poster names is the same thing a
+  generation earlier.
+- **It is the enforcer's own loss of privacy.** ⟨M⟩'s "lack of real privacy
+  brought on by technology" holds for the watcher too. That is this
+  section's premise observed in the field: nobody is hidden any more, and
+  what differs is who acts on it.
+
+*Carried.*
+1. **It shows a capability, not a use.** The post is one enthusiast and,
+   by his own comparison, a speed trap. Who else uses such tools, and for
+   what, is in the dark figure — by ⟨M⟩'s own argument. Cite it for how low
+   the bar is, not as a count.
+2. **The same tool is the symmetric watching this section argues for.** It
+   is offered as defence — find the tracker in the bag, the camera on the
+   pole — and that is sousveillance, seeing from below (Mann, Nolan &
+   Wellman 2003, held on `the-shared-lie/`). Whether detecting a patrol car
+   is a harm depends on what is being avoided; a radar detector is a device
+   for staying inside the unwritten tolerance on speed. So the example
+   supports two readings at once: bad actors exploit the true state of
+   things, *and* the open record is arriving piecemeal from below. Both are
+   his. The text should not use it as if it showed only the first.
+3. **Signatures can be changed.** Randomised identifiers would blunt it,
+   and the manufacturer is reported to be working on that (VERIFY). The
+   capability is a moment in an arms race and should be dated when cited.
+
+Status: recorded. A social-media post and secondary coverage; nothing held.
+No change to the draft. (A first version of this entry was written at 09:15
+and lost when the workstation restarted before the file reached the disk;
+the outline was restored from the last commit and this is a rewrite.)
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore
