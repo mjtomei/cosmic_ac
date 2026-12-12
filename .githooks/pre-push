@@ -109,6 +109,7 @@ check_range() {
       the-performance-commons*.pdf|assets-rents-socialized-buildout*.pdf|\
       dataflow-vs-heterogeneous-architecture.pdf|build/*.pdf|\
       analysis/*/REVIEW*.pdf|analysis/*/METHODOLOGY*.pdf|REVIEW-RESPONSES.pdf|\
+      analysis/*/latex/main.pdf|\
       towards-the-cosmic-ac-outline*.docx)
         : ;;                                    # our own renders — allowed
       *.pdf|*.epub|*.mobi|*.docx|*.doc|*.pptx|*.djvu)

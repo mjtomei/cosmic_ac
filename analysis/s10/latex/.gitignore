@@ -2,6 +2,8 @@
 *.log
 *.out
 *.pdf
+# the rendered manuscript is a tracked deliverable
+!main.pdf
 *.bbl
 *.blg
 *.toc
