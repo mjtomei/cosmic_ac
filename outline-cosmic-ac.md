@@ -628,6 +628,8 @@ primary-verification ledger: `analysis/capital-cycle/VERIFICATION.md`; models:
     virtue. This completes §2.2.2's subjugation-proxy argument at societal
     scale: when the work is legible and the counsel is universal, credential,
     class, and compliance all lose their role as measures of worth.
+    (2026-12-23: the competence gap conceded, and answered as a frontier
+    that better evaluation moves — the Pareto-point block at V.3e.)
   - *The honest boundary:* Rawls's natural-lottery objection (1971) sits
     exactly on the line Matthew draws — the genetic endowment on the refined
     scale is itself unearned. Two answers available, both already in the
@@ -5035,6 +5037,344 @@ Status: recorded. A social-media post and secondary coverage; nothing held.
 No change to the draft. (A first version of this entry was written at 09:15
 and lost when the workstation restarted before the file reached the disk;
 the outline was restored from the last commit and this is a rewrite.)
+
+**V.3e — who gets to hold power: a new Pareto point (Matthew, 2026-12-23).**
+His statement, wording preserved:
+⟨M⟩ There's another facet of the idea of distributed and more democratic
+control. An obvious response is, what if people are where they are supposed
+to be and it is a reflection of a real unavoidable competence gap? That is
+almost certainly the case, but **what is happening is a new Pareto point is
+being exposed. There are many people who are not mean enough or short
+sighted enough to rise to levels of power required to express what may be
+much better ways to do things.** Societal development has been a sequence of
+iteratively better solutions to this problem. A priestly class conspiring to
+keep a backroom where they can wield power without being physically
+threatened using science and illusion. The scientific method allowing
+repeatable demonstrations of superior intellectual competence. Increasing
+the delay between ideation and action with things like democracy or
+republics to allow for more subtle forms of competence like the intellect
+and spiritual strength to win over brute force. Still, it's obvious to
+everyone this same phenomenon occurs within those structures in more subtle
+ways even without physical violence and within the structures deemed less
+important by society so as to not merit those costly social technologies.
+**By allowing more principled evaluation of participants and their ideas
+through simulation or repeatable and verifiably superior reasoning, LLMs may
+allow all our social systems to inhabit a more optimal Pareto point. Less
+violence and unnecessary forms of competition, with better outcomes on the
+target metrics.** ⟨/M⟩
+[One repair: "yield power" read as "wield power." Emphasis added.]
+
+[Reading, mine — to be corrected.] The concession and the claim fit together
+because a frontier is relative to a technology. With the means of judging
+people and ideas that societies have had, letting power go to whoever wins
+the contest for it may have been the best trade available between getting
+able people into place and what the contest costs. A cheaper and better
+means of judging moves the frontier, and points appear that have more of
+both. On this reading nobody is told the present order is undeserved. They
+are told it is no longer the best that can be done.
+
+*What was already recorded, and what this adds.* Searched first: no earlier
+form of this statement in the session transcripts or the glasses sessions.
+Its neighbours in this outline:
+- IV, 2026-07-30: ⟨M⟩ a truer meritocracy — the scales refined until only
+  physical genetic reality and virtue are weighed ⟨/M⟩, with the competence
+  objection to democracy (Plato, Brennan) and the meritocracy critiques.
+- The main paper, §2.2.2: a leader who cannot evaluate the work measures
+  subjugation instead — "compliance, visibility, deference to process."
+  That is unprincipled evaluation at the scale of a firm.
+- V.3e addendum, 2026-11-20: the priesthood as the historical aristocracy
+  without the sword; the Peace and Truce of God.
+- V.3e answers, 2026-11-20: ⟨M⟩ the violence should increase in
+  subtlety ⟨/M⟩; ⟨M⟩ The less subtle forms are a result of ignorance of more
+  positive-sum ways of being ⟨/M⟩ (Fearon); ⟨M⟩ fitness to a task doesn't
+  imply a total ordering ⟨/M⟩.
+- V.3d: ⟨M⟩ that simulation is what moves the cost to the present
+  moment ⟨/M⟩. V.4: power struggles "become mostly nondestructive when the
+  dispute and its resolution process are shared knowledge."
+- S10's equalizer hypothesis (`analysis/s10/VECTOR-ANALYSIS.md`): a
+  mechanism can be built that is fairer independent of the social games,
+  which persist. This statement is that hypothesis in general form.
+What is new:
+1. **The objection is named and conceded.** IV attacked the measure (merit
+   as inherited advantage passed through credentials). Here the competence
+   gap is granted — "almost certainly the case" — and the reply does not
+   depend on denying it.
+2. **The frontier.** Both goods at once: less contest and better outcomes.
+   The outline's earlier use of Pareto dominance (answer 3, no total
+   ordering) was about ranking persons. This is about the trade a society
+   faces.
+3. **The filter is temperament.** Meanness and short sight as the price of
+   entry to power; the loss is the people who decline to pay it.
+4. **One problem, a series of solutions.** The priesthood was here as an
+   instance. This gives it a function (a protected room) and a method
+   (science and illusion), and puts the scientific method and deliberate
+   delay in the same series.
+5. **Cost explains coverage.** The technologies are expensive, so they are
+   used where society judges the stakes high. Elsewhere the old filter
+   runs, in subtler form.
+6. **What the machines change** is the price and reach of evaluation —
+   of participants and of their ideas, by simulation or by reasoning that
+   can be repeated and checked.
+
+*Published ground, by claim.* Identities and abstracts checked in the
+citation index 2026-12-23 unless marked; volume and page numbers below are
+from model knowledge and need checking before they enter text.
+
+*(a) Better information exposes a better point — the theorem.*
+- Holmström, "Moral Hazard and Observability" (*Bell Journal of Economics*
+  10(1), 1979 — held; sentence read in the scan): "any additional
+  information about the agent's action, however imperfect, can be used to
+  improve the welfare of both the principal and the agent." A Pareto
+  improvement from evaluation alone. This outline already cites the paper
+  for computed prices; ⟨M⟩'s statement is the same theorem applied to who
+  is given power.
+
+*(b) The present allocation is inside the frontier — measured.*
+- Hsieh, Hurst, Jones & Klenow, "The Allocation of Talent and U.S. Economic
+  Growth" (*Econometrica* 2019): in 1960, 94 percent of doctors and lawyers
+  were white men; by 2010, 62 percent; "between 20% and 40% of growth in
+  aggregate market output per person can be explained by the improved
+  allocation of talent." A filter that was not ability was relaxed and the
+  output measure rose. Fairness and the target metric moved together.
+- Bell, Chetty, Jaravel, Petkova & Van Reenen, "Who Becomes an Inventor in
+  America?" (*QJE* 2019): 1.2 million inventors; children of top-1% families
+  are "10 times as likely to become inventors" as children from below the
+  median, and the gaps "persist even among children with similar math test
+  scores in early childhood." Their name for the loss is "lost Einsteins."
+- Benson, Li & Shue, "Promotions and the Peter Principle" (*QJE* 2019):
+  sales workers at 131 firms; firms promote on current performance "at the
+  expense of other observable characteristics that better predict
+  managerial performance," and the costs "are high." The firms relax the
+  rule "when managerial roles entail greater responsibility" — careful
+  evaluation is spent where the stakes are high, which is new point 5
+  inside the firm.
+- Baumol, "Entrepreneurship: Productive, Unproductive, and Destructive"
+  (*JPE* 98(5), 1990 — held, on the governance shelf; passages read there):
+  "it is the set of rules and not the supply of entrepreneurs or the nature
+  of their objectives that undergoes significant changes from one period to
+  another." Grant the people; change the rules. This is the form of ⟨M⟩'s
+  concession. Murphy, Shleifer & Vishny, "The Allocation of Talent" (*QJE*
+  1991): "In most countries, rent seeking rewards talent more than
+  entrepreneurship does, leading to stagnation."
+
+*(c) Who rises.*
+- **Two routes to rank.** Henrich & Gil-White 2001 (*Evolution and Human
+  Behavior*; prestige as "freely conferred deference") and Cheng, Tracy,
+  Foulsham, Kingstone & Henrich 2013 (*JPSP*): Dominance, "the use of force
+  and intimidation to induce fear," and Prestige, "the sharing of expertise
+  or know-how to gain respect," are "distinct yet viable strategies for
+  ascending the social hierarchy." ⟨M⟩'s history reads directly in these
+  terms: each social technology moves rank from the first route toward the
+  second.
+- **A contest for rank pays for harming rivals.** Lazear, "Pay Equality and
+  Industrial Politics" (*JPE* 1989): "when workers' rewards are based on
+  relative comparisons, salary compression reduces uncooperative behavior
+  that is detrimental to the firm." The firm gives up incentive to buy
+  peace — the old frontier, with ⟨M⟩'s two axes on it.
+- **Equals sort by appetite for the contest.** Niederle & Vesterlund (*QJE*
+  2007): on a task with "no gender differences in performance," 73 percent
+  of men and 35 percent of women then chose tournament pay; the gap "is not
+  explained by performance" and comes from overconfidence and "preferences
+  for performing in a competition." The nearest measured thing to "not mean
+  enough … to rise": people of the same ability, divided by taste for the
+  fight. (A laboratory; the trait measured is taste for competition.)
+- **Confidence passes for competence.** Anderson, Brion, Moore & Kennedy
+  (*JPSP* 2012): "overconfidence leads to higher social status," through "a
+  behavioral signature that makes the individual appear competent to
+  others."
+- Hayek, *The Road to Serfdom* (1944), ch. 10, "Why the Worst Get on Top" —
+  the chapter title is his sentence; argument from model knowledge, and it
+  is made about totalitarian systems. VERIFY.
+- The direct test of "mean" is under Carried, 1.
+
+*(d) The sequence.*
+- *The room.* Baumol (held) has the protected room in a footnote, after
+  Bloch: the monasteries "were less likely than lay communities to undergo
+  military siege," and the Cistercian abbeys "are generally assigned a
+  critical role in the promotion of such technological advances" (the water
+  mill). On the alternative: "younger sons who chose not to enter the
+  clergy often had no socially acceptable choice other than warfare as a
+  means to make their fortunes." And on what the room did to the contest
+  outside it: "The free-enterprise turbulence of the barons had at least
+  been impeded by the church's pacification efforts: the peace and the
+  (later) truce of God." The addendum's Peace of God now has a held
+  source.
+- *Science and illusion.* Hero of Alexandria's *Pneumatics* (Woodcroft
+  trans., London 1851; public domain) lists as its item 37 "Temple Doors
+  opened by Fire on an Altar" — heated air in the altar drives a hidden
+  mechanism (contents and mechanism verified in secondary sources; the text
+  not read; whether such devices stood in working temples is not
+  established here). The Greek name for the inner room is *adyton*, "not to
+  be entered" (from model knowledge — VERIFY).
+- *From the closed room to the repeatable demonstration.* David, "The
+  Historical Origins of 'Open Science'" (*Capitalism and Society* 3(2),
+  2008): open science was "a break from the previously dominant ethos of
+  secrecy in the pursuit of Nature's Secrets," and arose as "a functional
+  response to heightened asymmetric information problems posed for the
+  Renaissance system of court-patronage" — patrons could not judge the
+  mathematicians' claims, so reputation among peers and open disclosure did
+  the judging. That is ⟨M⟩'s step from the first solution to the second,
+  explained as an evaluation problem. Shapin & Schaffer, *Leviathan and the
+  Air-Pump* (1985; verified in summary, not held): Boyle's "matter of fact"
+  needed many witnesses, and the opponent was Hobbes, this section's own
+  author. The Royal Society's motto, *Nullius in verba* (from model
+  knowledge).
+- *Delay.* *The Federalist* (held, democratization shelf; read there).
+  No. 62: "the propensity of all single and numerous assemblies, to yield
+  to the impulse of sudden and violent passions." No. 63: an institution
+  "as a defence to the people against their own temporary errors and
+  delusions," so that "the cool and deliberate sense of the community"
+  prevails. No. 71: "to give them time and opportunity for more cool and
+  sedate reflection." IV reads No. 10 as counsel-delegation; these give the
+  time dimension ⟨M⟩ names. Elster on constitutions as precommitment
+  (*Ulysses and the Sirens*; *Ulysses Unbound*) and Elias on foresight —
+  from model knowledge, VERIFY.
+- *Why delay lets the subtler competence win — measured.* Mercier &
+  Sperber, "Why Do Humans Reason?" (*BBS* 2011): reasoning is argumentative;
+  set in "a proper argumentative setting, people turn out to be skilled
+  arguers." Trouche, Sander & Mercier (*JEP: General* 2014): "the group
+  member with the right answer nearly always managed to convince the group
+  even when she was not the most confident"; "argument quality can overcome
+  confidence." Laughlin & Ellis (*JESP* 1986; verified in summary): on
+  mathematical problems the best-fitting rule is "truth wins" — one correct
+  member is enough — and the number of members needed to carry a decision
+  is inversely proportional to the demonstrability of the answer. That is
+  the published form of "repeatable and verifiably superior reasoning": the
+  more an answer can be demonstrated, the less rank or number it takes to
+  win.
+- *Before the priests* [mine; ⟨M⟩ starts the series with them]: Boehm,
+  "Egalitarian Behavior and Reverse Dominance Hierarchy" (*Current
+  Anthropology* 1993; title verified, content from model knowledge —
+  VERIFY): foraging bands restrain the would-be dominator together. See
+  Carried, 5.
+
+*(e) The remainder, and the cost.*
+- Baumol (held): "In the upper strata of society, rent seeking also
+  gradually replaced military activity as a prime source of wealth and
+  power" — his example is two dam owners suing each other for more than a
+  century until one "ran out of money to pay the court fees." The
+  contest moved into the costly social technology itself. Elias, Bourdieu
+  and James are already in the 2026-11-20 answers for the subtler forms.
+- Structures without the costly procedures: Freeman, "The Tyranny of
+  Structurelessness" (c. 1972; found only as a 2013 reprint — VERIFY), and
+  Michels (at finding 6): groups without formal procedure are run by
+  informal elites.
+- [Mine.] Point 5 is the main paper's argument one level up. There,
+  continuous optimization is under-provided because it is costly and its
+  benefit is spread, and machine intelligence makes it cheap. Here
+  principled evaluation is under-provided for the same reason, with the
+  same remedy.
+
+*(f) What the machines change — evidence that evaluation moves the
+frontier.*
+- Kleinberg, Lakkaraju, Leskovec, Ludwig & Mullainathan, "Human Decisions
+  and Machine Predictions" (*QJE* 133(1), 2018: 237–293 — held, author
+  manuscript on the trustworthy-firm shelf; read there): on New York City
+  bail decisions, "crime reductions up to 24.7% with no change in jailing
+  rates, or jailing rate reductions up to 41.9% with no increase in crime
+  rates," and "these gains can be achieved while simultaneously reducing
+  racial disparities." Less force at the same outcome, or a better outcome
+  at the same force: ⟨M⟩'s last sentence, computed. Their word for it is a
+  "policy simulation"; it was not deployed.
+- Hoffman, Kahn & Li, "Discretion in Hiring" (*QJE* 2018): "managers who
+  appear to hire against test recommendations end up with worse average
+  hires."
+- Evaluating ideas: Khan et al., "Debating with More Persuasive LLMs Leads
+  to More Truthful Answers" (ICML 2024; verified by search, not held): with
+  two expert models arguing opposite answers, non-expert human judges rose
+  from 60% to 88% accuracy and model judges from 48% to 76%. Irving,
+  Christiano & Amodei (held; finding 5) is the protocol; Tessler et al.
+  (held; IV and V.3d) is mediation measured.
+- Simulation in place of the contest: Fearon (held) — fighting is costly,
+  so a bargain both prefer exists, and it is missed when each side knows
+  what the other does not. Park et al. 2024 and Horton 2023 (held; V.3b)
+  are the present state of simulating people.
+
+*How it joins what is here.*
+- **It is a second answer to finding 6** ("merit orders tend to caste").
+  Answer 3 said fitness is not a ladder. This says that even granting a
+  ladder, the climb selects on something besides fitness.
+- **It belongs to IV's near register** — the transitional meritocracy,
+  endowment and virtue both weighed — because the gap is conceded. "The
+  intellect and spiritual strength" is IV's "embodied capacity and virtue."
+- **"Short sighted" is Route 2's property seen as selection** [mine].
+  Olson's roving bandit is the short horizon in a ruler. ⟨M⟩'s sentence
+  says the contest for power selects for it. The undying ruler removes it
+  at the top; principled evaluation removes the selection below.
+- **The series runs from closed to open** [mine]. The first solution
+  protected competence by hiding it; the second by showing it to peers; the
+  third by showing it, slowly, to voters. This paper's version shows it to
+  everyone, and V.3a(e) already has the property that makes that possible:
+  ⟨M⟩ legible to everyone at any competence level ⟨/M⟩. David's paper marks
+  the turn from the first to the second.
+- **S10** is a measured instance in the least violent contest there is,
+  speech in a legislature. Its caution carries: the games persist, and the
+  mechanism does not need them to stop.
+
+*Carried.*
+1. **Is the filter meanness? The direct test came out null.** Anderson,
+   Sharps, Soto & John (*PNAS* 2020): two preregistered studies, personality
+   measured before careers began and power about fourteen years later;
+   "disagreeable individuals did not attain higher power." Aggression
+   helped — "dominant-aggressive behavior … positively predicted attaining
+   higher power" — and was offset by "less communal and generous behavior."
+   Landay, Harms & Credé (*Journal of Applied Psychology* 2019; 92 samples):
+   "a weak positive correlation for psychopathic tendencies and leadership
+   emergence," weak negative for effectiveness; the concern "may be
+   overblown." So the sentence holds in three narrower forms — aggression
+   pays on its own, equals sort by appetite for the contest, confidence
+   passes for competence — and is not supported as a statement about the
+   character of those at the top. The text should be about what the contest
+   pays for and who declines to enter it. ⟨M⟩'s test does not dissolve
+   this; it is a finding about the present.
+2. **The contest also does work.** Benson, Li & Shue leave both readings
+   open: mismatch may be inefficiency, or "the benefits of promotion-based
+   incentives are great enough to justify the costs." Lazear & Rosen (*JPE*
+   1981): with risk-neutral workers, pay by rank can "induce the same
+   efficient allocation of resources" as pay by output. Put to ⟨M⟩'s test
+   this one mostly dissolves — rank is used where output is costly to
+   measure (their
+   argument, from model knowledge; VERIFY), so measuring the output removes
+   the reason for the contest. What stays: the incentive has to be
+   replaced, not only the filter removed.
+3. **"The target metrics" is where the contest goes next.** ⟨M⟩'s own
+   sentence predicts it: each solution moved the phenomenon into subtler
+   form. Under principled evaluation the fight is over who sets the metric
+   and who runs the evaluator, and what is measured crowds out what is not
+   (Holmström & Milgrom, in the main paper). The outline's answers exist
+   and should be named beside the claim: objectives kept plural and
+   unconvertible (answer 3 and the money block), and the evaluator open to
+   those it evaluates (the nobles' check).
+4. **Demonstrability is the boundary, and persuasion is not proof.**
+   Laughlin & Ellis: truth wins where the answer can be demonstrated;
+   elsewhere numbers and standing decide. Simulation and checkable
+   reasoning enlarge the demonstrable region. Questions of value stay
+   outside it. Salvi et al. (*Nature Human Behaviour* 2025; N = 900): in
+   debates where one side did better, GPT-4 given personal data about its
+   opponent "was more persuasive 64.4% of the time." Khan et al.'s gain
+   comes from the adversarial structure, not from
+   the model. "Verifiably" is the word the claim rests on.
+5. **The series is not a straight line, and each step made a class.**
+   Boehm's foragers restrained dominators more thoroughly than the first
+   states did (VERIFY). Supernatural authority also upheld stratification
+   by violence (Watts et al., finding 8). Only fellows and their guests saw
+   Boyle's pump, and Hobbes was never admitted (Shapin & Schaffer, in
+   summary). The examination became Young's caste. "Conspiring … science
+   and illusion" is the Enlightenment's account of priesthood (Fontenelle
+   after Van Dale, 1680s — from model knowledge, VERIFY), which later
+   scholarship treats as too simple. [Mine:] what the failures share is
+   that each solution was closed to someone, which is the argument for
+   openness again and not against the series.
+
+Status: recorded. One paragraph staged in the draft (v11): his sentences,
+five citations, and one caution that is mine. Held and read in the files:
+Holmström, Baumol, *The Federalist*, Kleinberg et al. 2018, Fearon, Tessler
+et al., Irving et al. Not held: Hsieh et al., Bell et al., Benson et al.,
+Murphy et al., Lazear, Lazear & Rosen, Niederle & Vesterlund, Anderson et
+al. 2012 and 2020, Landay et al., Cheng et al., Henrich & Gil-White, Boehm,
+David, Mercier & Sperber, Trouche et al., Laughlin & Ellis, Hoffman et al.,
+Khan et al., Salvi et al., Hero, Shapin & Schaffer, Hayek 1944, Freeman.
+Nothing fetched.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
