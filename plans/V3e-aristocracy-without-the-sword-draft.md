@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v11
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v12
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -84,6 +84,14 @@ next. Four citations are set beside his claims (Niederle & Vesterlund 2007,
 Hsieh et al. 2019, *The Federalist* 62 and 63, Kleinberg et al. 2018), and
 one caution is added that is not his (Anderson et al. 2020). Nothing else is
 changed.
+
+**v12 (2026-12-23, same day):** the v11 caution is withdrawn. Matthew's
+reply: it is still "not mean enough" when social games win over open
+aggression; that is the next level up. A second paragraph now carries his
+reply and his definition of "mean" (withholding information to turn someone
+against their own interest), with five citations set beside them (Milgrom &
+Roberts 1988, Xu 2018, Bandiera et al. 2009, Kanthak & Woon 2015, Munyon et
+al. 2015). The Anderson study stays, read his way.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -465,12 +473,40 @@ City, a model's ranking of defendants gave "crime reductions up to 24.7%
 with no change in jailing rates, or jailing rate reductions up to 41.9% with
 no increase in crime rates" (Kleinberg, Lakkaraju, Leskovec, Ludwig and
 Mullainathan, *Quarterly Journal of Economics* 2018) — a simulation of the
-policy, not a trial of it. One caution. The direct test of "mean" came out
-null: followed for about fourteen years, "disagreeable individuals did not
-attain higher power," because their aggression helped them and their lack of
-generosity cost them as much (Anderson, Sharps, Soto and John, *PNAS* 2020).
-What the evidence supports is a claim about what the contest pays for and
-who declines to enter it, not about the character of those who win.
+policy, not a trial of it.
+
+The direct test of "mean" can look like a refutation. Followed for about
+fourteen years, "disagreeable individuals did not attain higher power"
+(Anderson, Sharps, Soto and John, *PNAS* 2020). But it is still "not mean
+enough" even when social games win over overt measurable aggression. That is
+just the next level up we now have to measure and get rid of. In the same
+study power went to the extraverted, and nothing in it measures who was
+better at the work. Those games are a very costly and lossy measure of
+competence, better than physical aggression but still far from what is
+achievable and Pareto optimal given LLMs. The economics of organizations has
+the cost in its first description of the game: "Members of organizations
+spend considerable time, effort, and ingenuity attempting to influence
+decision makers," at the price of "degrading the quality of decision making"
+(Milgrom and Roberts, *American Journal of Sociology* 1988). The loss has
+been measured where the game could be switched off. British colonial
+governors connected to their superior got the better-paid colonies and then
+"raise less revenue, and invest less," and the gaps "disappear after the
+abolition of patronage appointments" (Xu, *American Economic Review* 2018).
+In a field experiment, managers on fixed pay "favor workers to whom they are
+socially connected irrespective of the worker's ability"; paid on their
+workers' output, the same managers went by ability instead (Bandiera,
+Barankay and Rasul, *Econometrica* 2009). It is mean to withhold information
+in order to manipulate someone's world view to be less truthful and have
+them work towards your interest and against their own. That is the thing to
+eliminate. One experiment isolates it. Men and women volunteered equally to
+represent a group when the representative was drawn at random, and women
+held back when the representative was elected — an aversion "disappearing
+only when campaigns are both costless and completely truthful" (Kanthak and
+Woon, *American Journal of Political Science* 2015). One thing has to be
+kept when the game goes. Skill at it also predicts doing the job well,
+beyond intelligence and personality (Munyon and colleagues, *Personnel
+Psychology* 2015), so what replaces the game has to measure what the game
+was a proxy for.
 
 Plato did not think his own aristocracy would last: "everything which has a
 beginning has also an end, even a constitution such as yours will not last
@@ -683,7 +719,19 @@ power"; his three sentences naming the earlier solutions joined to the
 sentence before them with a colon and semicolons, with "and" before the
 third and commas setting off "using science and illusion," "allowing
 repeatable demonstrations of superior intellectual competence" and "with
-things like democracy or republics."
+things like democracy or republics." Added in v12 (2026-12-23), verbatim
+except as noted: "it is still 'not mean enough' even when social games win
+over overt measurable aggression. That is just the next level up we now have
+to measure and get rid of"; "Those games are a very costly and lossy measure
+of competence, better than physical aggression but still far from what is
+achievable and Pareto optimal given LLMs"; and "It is mean to withhold
+information in order to manipulate someone's world view to be less truthful
+but have them work towards your interest. That is the thing to eliminate,"
+with his correction "I should say work towards their interest and against
+your own." Changes to his wording: "But" set before "it is still"; the
+definition and its correction merged into one sentence in one voice — "and
+have them work towards your interest and against their own" — which is my
+rendering of the correction and is his to confirm.
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
@@ -695,11 +743,13 @@ Laplace-demon gloss on "uncomputable" (v9), and the Hirshleifer point about
 "agrees" (v8; the three "conditions" of v7 were rejected by Matthew as
 criticisms and are gone); and the gloss on
 equality in God's eyes ("before a ruler far beyond any subject, the
-differences among the subjects stop mattering"). Added in v11: the caution
-that closes the paragraph on who holds power — "What the evidence supports
-is a claim about what the contest pays for and who declines to enter it, not
-about the character of those who win" — and the sentences there that
-introduce each citation.
+differences among the subjects stop mattering"). In the two paragraphs on
+who holds power (v11, v12): the sentences that introduce each citation; "In
+the same study power went to the extraverted, and nothing in it measures who
+was better at the work"; and the closing caution, "what replaces the game
+has to measure what the game was a proxy for." (The v11 caution, that the
+evidence supports a claim about the contest and not about the character of
+its winners, was rejected by Matthew the same day and is gone.)
 
 **Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
 1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
@@ -783,8 +833,9 @@ outline's objection 3a questions).
 (democratization shelf) and Kleinberg et al. 2018 (author manuscript,
 trustworthy-firm shelf). Quoted from abstracts in the citation index, the
 articles not held — Niederle & Vesterlund 2007, Hsieh et al. 2019, Anderson
-et al. 2020. The fuller ground and five carried points are in the outline's
-V.3e block of the same date.
+et al. 2020, and for v12 Milgrom & Roberts 1988, Xu 2018, Bandiera et al.
+2009, Kanthak & Woon 2015 and Munyon et al. 2015. The fuller ground and the
+carried points are in the outline's two V.3e blocks of the same date.
 
 **Left out on purpose:** the scripture references (Exodus 19:6, 1 Samuel 8,
 Romans 12:19) and Elias, Eisner, Hirsch and the folk theorem, which are in

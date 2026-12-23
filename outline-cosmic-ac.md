@@ -5312,7 +5312,9 @@ frontier.*
   mechanism does not need them to stop.
 
 *Carried.*
-1. **Is the filter meanness? The direct test came out null.** Anderson,
+1. *(Corrected by ⟨M⟩ the same day — the null is the filter one level up;
+   next block.)* **Is the filter meanness? The direct test came out null.**
+   Anderson,
    Sharps, Soto & John (*PNAS* 2020): two preregistered studies, personality
    measured before careers began and power about fourteen years later;
    "disagreeable individuals did not attain higher power." Aggression
@@ -5375,6 +5377,220 @@ al. 2012 and 2020, Landay et al., Cheng et al., Henrich & Gil-White, Boehm,
 David, Mercier & Sperber, Trouche et al., Laughlin & Ellis, Hoffman et al.,
 Khan et al., Salvi et al., Hero, Shapin & Schaffer, Hayek 1944, Freeman.
 Nothing fetched.
+
+**V.3e — "not mean enough" holds one level up, and what "mean" is (Matthew,
+2026-12-23; corrects Carried 1 of the block above).**
+Three messages, wording preserved:
+⟨M⟩ On your pushback, no, it is still 'not mean enough' even when social
+games win over overt measurable aggression. That is just the next level up
+we now have to measure and get rid of. You can look for studies on politics
+and their costs for support. I think we have some in the main paper already.
+**Those games are a very costly and lossy measure of competence, better than
+physical aggression but still far from what is achievable and Pareto optimal
+given LLMs.** ⟨/M⟩
+⟨M⟩ And that other study about revealing information improving outcomes
+points in the same direction we are. **It is mean to withhold information in
+order to manipulate someone's world view to be less truthful but have them
+work towards your interest. That is the thing to eliminate.** ⟨/M⟩
+⟨M⟩ I should say work towards their interest and against your own. ⟨/M⟩
+[Reading of the third message, mine: it turns the sentence to the side of
+the person manipulated. Their picture of the world is made less true so
+that they work for the manipulator's interest and against their own. "That
+other study" is taken to be Holmström 1979, ground (a) of the block above;
+Fearon's private information is the same point made about war.]
+
+*What it corrects.* Carried 1 read the null on disagreeableness as evidence
+against the filter. It is the filter one level up, and the study I cited
+says so in its own abstract: power went to the extraverted, and the two
+behaviours it found to matter, "dominant-aggressive" and "communal and
+generous," are both ways of playing for standing. Nothing in the study
+measures whether those who gained power were better at the work. A null on
+open aggression beside a positive on sociability is what ⟨M⟩'s series
+predicts once the contest has moved from the body to the social game. His
+second message says what "mean" names at this level: the use of information
+against the person it is kept from.
+
+*With that definition the series has two stages* [mine]. First force, then
+deception. They are the two standard ways of using a person merely as a
+means, because neither leaves the person able to agree to what is done
+(Kant, on O'Neill's reading — already at answer 1 of 2026-11-20; VERIFY).
+The social technologies in ⟨M⟩'s series have been driving out the first.
+The second is "the thing to eliminate."
+
+*Published ground.*
+
+*(a) In the main paper already.*
+- §2.2.2, the proxy: "compliance, visibility, deference to process — the
+  signals any leader can read" (Ouchi 1979; Holmström & Milgrom 1991). The
+  paper's own gloss, "This is measurement theory, not malice," is ⟨M⟩'s
+  "lossy measure of competence."
+- §2.2.2, the cost: of 401 financial executives, 78% would give up long-term
+  value to smooth reported earnings (Graham, Harvey & Rajgopal 2005); the
+  distortion costs about 1% of social welfare (Terry, *Econometrica* 2023);
+  the quiet life (Bertrand & Mullainathan 2003); Rietschin's glowing
+  newsletters.
+- §2.2.3: "They get away with it because the information does not flow."
+  §1: preference falsification (Kuran 1995).
+These are the firm-level record. This statement gives them a common name.
+
+*(b) The game, modelled — in the terms of his definition.*
+- Milgrom & Roberts, "An Economic Approach to Influence Activities in
+  Organizations" (*American Journal of Sociology* 1988): "Members of
+  organizations spend considerable time, effort, and ingenuity attempting
+  to influence decision makers." Those with a stake "have an incentive to
+  try to manipulate the information they develop and provide in order to
+  influence the resulting decision to their benefits," and the cost is
+  "degrading the quality of decision making" and "diverting the attention
+  and effort of the organization's members from more productive
+  activities." Lossy and costly, in that order.
+- Prendergast & Topel, "Favoritism in Organizations" (*JPE* 1996):
+  "Objective measures of employee performance are rarely available";
+  "Subjectivity opens the door to favoritism," at the cost of "arbitrary
+  rewards and less productive job assignments."
+- Crawford & Sobel, "Strategic Information Transmission" (*Econometrica*
+  1982): a better-informed sender whose interest differs from the
+  receiver's "introduces noise into his signal." (That the noise shrinks as
+  the two interests converge is from model knowledge — VERIFY.) Kamenica &
+  Gentzkow, "Bayesian Persuasion" (*AER* 2011; found in the index only as
+  the NBER version; content from model knowledge — VERIFY): whoever chooses
+  what a rational receiver sees can move the receiver's action toward the
+  chooser's interest.
+
+*(c) The game pays.*
+- Higgins, Judge & Ferris (*Journal of Organizational Behavior* 2003,
+  meta-analysis): "ingratiation and rationality have positive effects on
+  work outcomes."
+- Westphal & Stern, "Flattery Will Get You Everywhere" (*Academy of
+  Management Journal* 2007): 760 outside directors; further board seats
+  came from advising chief executives, from "ingratiatory behavior toward
+  peer directors," and from "engaging in low levels of monitoring and
+  control behavior." Flattering and not checking are among the things the
+  market for directors paid for.
+- Cullen & Perez-Truglia, "The Old Boys' Club: Schmoozing and the Gender
+  Gap" (*AER* 2023): "when employees have more face-to-face interactions
+  with their managers, they are promoted at a higher rate," which "could
+  explain a third of the gender gap in promotions at this firm."
+- Fisman, Shi, Wang & Xu, "Social Ties and Favoritism in Chinese Science"
+  (*JPE* 2018): hometown ties to committee members raise a candidate's
+  chance of election to the Academies by 39 percent, "coming entirely from
+  the selection stage involving an in-person meeting."
+- Luthans, "Successful vs. Effective Real Managers" (*Academy of Management
+  Executive* 1988; identity verified, no abstract in the index — from model
+  knowledge, VERIFY): the fastest-promoted managers spent the most time
+  networking; the most effective spent theirs on communication and on
+  managing people; few were both.
+
+*(d) It is lossy — those it selects are measurably worse.*
+- Fisman et al.: the connected fellows are "half as likely to have a
+  high-impact publication."
+- Xu, "The Costs of Patronage: Evidence from the British Empire" (*AER*
+  2018; 1854–1966): governors connected to their superior got the
+  higher-salaried colonies, and once there "provide more tax exemptions,
+  raise less revenue, and invest less." "The promotion and performance gaps
+  disappear after the abolition of patronage appointments."
+- Colonnelli, Prem & Teso (*AER* 2020): every public employee in Brazil,
+  1997–2014; "political considerations lead to the selection of less
+  competent individuals."
+- Bandiera, Barankay & Rasul (*Econometrica* 2009), a field experiment: on
+  fixed pay managers "favor workers to whom they are socially connected
+  irrespective of the worker's ability," and "favoring connected workers is
+  detrimental for the firm's overall performance." Paid on their workers'
+  output, the same managers "target their effort toward high ability
+  workers irrespective of whether they are socially connected to them or
+  not." The game stops when the outcome is measured.
+- Rivera, "Hiring as Cultural Matching" (*American Sociological Review*
+  2012): in elite firms, shared culture "often outweighed concerns about
+  absolute productivity."
+- Dana, Dawes & Peterson (*Judgment and Decision Making* 2013):
+  unstructured interviews "have little validity"; in the experiment they
+  "led participants to make worse predictions," and people "would rather
+  have random interviews than no interview." Sackett et al. (*Journal of
+  Applied Psychology* 2022): validities are "considerably lower than
+  previously thought," and structured interviews rank first.
+- Besley, Folke, Persson & Rickne, "Gender Quotas and the Crisis of the
+  Mediocre Man" (*AER* 2017): party leaders trade the competence of the
+  list "against their own survival"; a quota "raised the competence of male
+  politicians," through "resignation of mediocre male leaders."
+
+*(e) It is costly to those inside it.*
+- Chang, Rosen & Levy (*Academy of Management Journal* 2009, meta-analysis):
+  perceived politics correlates with strain (.48), intention to quit (.43),
+  job satisfaction (−.57) and task performance (−.20).
+
+*(f) Who declines, and what removes the aversion.*
+- Kanthak & Woon, "Women Don't Run? Election Aversion and Candidate Entry"
+  (*American Journal of Political Science* 2015), a laboratory experiment:
+  men and women "are equally likely to volunteer when the representative is
+  chosen randomly," and women are less likely to stand "when the
+  representative is chosen by an election." The difference "does not arise
+  from disparities in abilities, risk aversion, or beliefs, but rather from
+  the specific competitive and strategic context of campaigns and
+  elections." And the last sentence: "Election aversion persists with
+  variations in the electoral environment, disappearing only when campaigns
+  are both costless and completely truthful." The filter is the cost and
+  the untruth of the game. Remove both and the able stop declining. This is
+  the nearest thing found to a test of ⟨M⟩'s sentence, with his definition
+  of "mean" as the variable that was manipulated. (With Niederle &
+  Vesterlund, block above.)
+- Hall, *Who Wants to Run?* (Chicago 2019; identity verified, argument from
+  model knowledge — VERIFY): the cost of running deters the moderate.
+
+*(g) Revealing the information removes the gain from withholding it.*
+- Holmström 1979 (held): any further signal improves the welfare of both
+  sides.
+- Already at IV: Grossman's unraveling — where a claim can be verified,
+  silence is read as bad news and openness is the equilibrium.
+- Kanthak & Woon's last clause, and Bandiera et al.'s second condition.
+
+*How it joins what is here.*
+- **The royal lie that remains is "a lie with no liar"** (2026-11-20): the
+  gap between any description and the truth, with nothing withheld.
+  Meanness in today's sense is the lie with a liar [mine]. The two are
+  separated by exactly his clause — whether the other is made to work
+  against their own interest.
+- **The law block** (2026-11-21): ⟨M⟩ Bad actors are aware of the true state
+  of things … and take advantage of it ⟨/M⟩ is the same asymmetry, held by
+  those who know they are not private.
+- **S10:** an intermediary that measures register removes it as a means of
+  deception; the games persist and stop deciding.
+- **The paper's §2.2.3** is the remedy already stated for the firm: the
+  work becomes legible and "obedience loses its role as the measure of
+  value."
+
+*Carried — what survives his test.*
+1. **The game is also a measure, as he says.** Munyon, Summers, Thompson &
+   Ferris (*Personnel Psychology* 2015, meta-analysis): political skill is
+   related to career success and reputation, and it "predicted task
+   performance after controlling for the Big Five personality
+   characteristics and general mental ability." Some of what the game
+   rewards is real — getting other people to cooperate is part of most
+   work. That fits "lossy," and it sets the bar for the replacement: it has
+   to measure what political skill was a proxy for, or on that one
+   dimension it will know less than the game did.
+2. **Some ties carry information.** Zinovyeva & Bagues (*AEJ: Applied*
+   2015; evaluators randomly assigned in Spain): with advisers, colleagues
+   and coauthors "evaluation biases dominate," while "Weaker links, on the
+   other hand, may improve the efficiency of the selection process." Put
+   to the test, this argues for the premise: a record open to the
+   evaluator carries what the acquaintance knew, without the tie.
+3. **Where it already works.** Dal Bó, Finan, Folke, Persson & Rickne, "Who
+   Becomes a Politician?" (*QJE* 2017): Swedish politicians are
+   "significantly smarter and better leaders than the population they
+   represent," with even representation by background — "inclusive
+   meritocracy." This is evidence for the concession, and a limit on
+   reading the cost studies as universal. The loss varies by institution,
+   which is ⟨M⟩'s own point about which structures get the costly
+   technologies.
+4. **Whose interest, judged by whom.** The definition turns on "against
+   your own" interest. Everyone who has managed what others know has
+   claimed to do it for their good. So the test has to be the person's own
+   judgment with the information in hand, which is the inspection clause
+   again: ⟨M⟩ open to my inspection, whether or not I could rely on the
+   results of that inspection ⟨/M⟩ [mine].
+
+Status: recorded. The draft's caution (mine, v11) is replaced by his reply
+in v12. Not held: every source in grounds (b)–(f) of this block. Nothing
+fetched.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
