@@ -5371,12 +5371,16 @@ frontier.*
 Status: recorded. One paragraph staged in the draft (v11): his sentences,
 five citations, and one caution that is mine. Held and read in the files:
 Holmström, Baumol, *The Federalist*, Kleinberg et al. 2018, Fearon, Tessler
-et al., Irving et al. Not held: Hsieh et al., Bell et al., Benson et al.,
+et al., Irving et al. Also held, on the trustworthy-firm shelf (found when
+the new shelf was opened; quoted sentences confirmed in the files): Hoffman
+et al. (a pre-print of *QJE* 133(2): 765–800) and Salvi et al. (the
+published version). Not held: Hsieh et al., Bell et al., Benson et al.,
 Murphy et al., Lazear, Lazear & Rosen, Niederle & Vesterlund, Anderson et
 al. 2012 and 2020, Landay et al., Cheng et al., Henrich & Gil-White, Boehm,
-David, Mercier & Sperber, Trouche et al., Laughlin & Ellis, Hoffman et al.,
-Khan et al., Salvi et al., Hero, Shapin & Schaffer, Hayek 1944, Freeman.
-Nothing fetched.
+David, Mercier & Sperber, Trouche et al., Laughlin & Ellis, Khan et al.,
+Hero, Shapin & Schaffer, Hayek 1944, Freeman. Shelf:
+`~/reading/not-mean-enough/` (see the status of the next block). Nothing
+fetched.
 
 **V.3e — "not mean enough" holds one level up, and what "mean" is (Matthew,
 2026-12-23; corrects Carried 1 of the block above).**
@@ -5448,13 +5452,24 @@ These are the firm-level record. This statement gives them a common name.
   "Subjectivity opens the door to favoritism," at the cost of "arbitrary
   rewards and less productive job assignments."
 - Crawford & Sobel, "Strategic Information Transmission" (*Econometrica*
-  1982): a better-informed sender whose interest differs from the
-  receiver's "introduces noise into his signal." (That the noise shrinks as
-  the two interests converge is from model knowledge — VERIFY.) Kamenica &
-  Gentzkow, "Bayesian Persuasion" (*AER* 2011; found in the index only as
-  the NBER version; content from model knowledge — VERIFY): whoever chooses
-  what a rational receiver sees can move the receiver's action toward the
-  chooser's interest.
+  50(6), 1982: 1431–1451 — held, software-economies shelf, a scan of the
+  published version; abstract read there): a better-informed sender whose
+  interest differs from the receiver's "introduces noise into his signal,"
+  and "equilibrium signaling is more informative when agents' preferences
+  are more similar." The paper's epigraph is Scott's "Oh, what a tangled
+  web we weave, when first we practice to deceive!"
+- Kamenica & Gentzkow, "Bayesian Persuasion" (*AER* 101(6), 2011:
+  2590–2615 — held, metabolizing-interface shelf, the published version;
+  opening read there): a sender who chooses what evidence a rational
+  receiver sees can gain from it, even when the receiver "understands that
+  Sender chose what information to convey with the intent of manipulating
+  her action for his own benefit." Theirs is "a symmetric information
+  model": the sender holds no private knowledge and controls only what is
+  revealed. In their lobbying example, when the lobbyist's preferences are
+  "sufficiently aligned with those of the politician, full disclosure is
+  uniquely optimal" (p. 2606). [Mine:] in both papers what is withheld
+  tracks how far the two interests diverge, and the gain needs no lie.
+  Choosing what is shown is enough.
 
 *(c) The game pays.*
 - Higgins, Judge & Ferris (*Journal of Organizational Behavior* 2003,
@@ -5589,8 +5604,13 @@ These are the firm-level record. This statement gives them a common name.
    results of that inspection ⟨/M⟩ [mine].
 
 Status: recorded. The draft's caution (mine, v11) is replaced by his reply
-in v12. Not held: every source in grounds (b)–(f) of this block. Nothing
-fetched.
+in v12. Held and read in the files: Crawford & Sobel, Kamenica & Gentzkow
+(both found on other shelves when the new shelf was opened; this block
+first listed them as not held). Not held: the other sources in grounds
+(b)–(f). Shelf for this block and the one above, opened 2026-12-23 at
+⟨M⟩'s direction: `~/reading/not-mean-enough/`. Its README lists each of
+the 42 works wanted with its identifier and whether the index records an
+open copy (22 do). Nothing fetched.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
