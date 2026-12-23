@@ -1,4 +1,4 @@
-# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v10
+# Draft prose: aristocracy without the sword (outline V.3e) — staged text, v11
 
 **Status: DRAFT — staged for Matthew; not placed in any movement.** The notes
 this is written from are in `outline-cosmic-ac.md`, V.3e (jotting, addendum,
@@ -75,6 +75,15 @@ presumption of privacy; unseen conduct and unseen discretion do work the
 statutes do not; an open society has to formalize that work. Three citations
 are set beside his claims (Jackson 1940, Goldstein 1960, Goncalves & Mello
 2021). Nothing else is changed.
+
+**v11 (2026-12-23):** one paragraph after "The sword grows subtler," in
+Matthew's sentences of that day — the competence gap is granted; the contest
+for power also filters on temperament; priesthood, the scientific method and
+deliberate delay were earlier solutions; cheap, principled evaluation is the
+next. Four citations are set beside his claims (Niederle & Vesterlund 2007,
+Hsieh et al. 2019, *The Federalist* 62 and 63, Kleinberg et al. 2018), and
+one caution is added that is not his (Anderson et al. 2020). Nothing else is
+changed.
 
 Matthew's own sentences are used as the text where the claim is his (the
 thesis in the first section and the goal in the fourth) and are marked in the
@@ -418,6 +427,51 @@ the duty from becoming a license is the check in the hands of the governed.
 Who answers for the sword's use is a question this picture still owes an
 answer to.
 
+There's another facet of the idea of distributed and more democratic
+control. An obvious response is, what if people are where they are supposed
+to be and it is a reflection of a real unavoidable competence gap? That is
+almost certainly the case, but what is happening is a new Pareto point is
+being exposed. There are many people who are not mean enough or short
+sighted enough to rise to levels of power required to express what may be
+much better ways to do things. Two measurements give the scale of that kind
+of loss. Given a task on which they performed equally well, 73 percent of
+men and 35 percent of women then chose to be paid by tournament, a gap "not
+explained by performance" (Niederle and Vesterlund, *Quarterly Journal of
+Economics* 2007): equal ability, sorted by appetite for the contest. And as
+the American professions opened to women and to Black men between 1960 and
+2010, "between 20% and 40% of growth in aggregate market output per person
+can be explained by the improved allocation of talent" (Hsieh, Hurst, Jones
+and Klenow, *Econometrica* 2019). Societal development has been a sequence
+of iteratively better solutions to this problem: a priestly class conspiring
+to keep a backroom where they can wield power without being physically
+threatened, using science and illusion; the scientific method, allowing
+repeatable demonstrations of superior intellectual competence; and
+increasing the delay between ideation and action, with things like democracy
+or republics, to allow for more subtle forms of competence like the
+intellect and spiritual strength to win over brute force. *The Federalist*
+gives the last as the reason for a senate — "the propensity of all single
+and numerous assemblies, to yield to the impulse of sudden and violent
+passions" — and gives the remedy as time, so that "the cool and deliberate
+sense of the community" prevails (Nos. 62 and 63). Still, it's obvious to
+everyone this same phenomenon occurs within those structures in more subtle
+ways even without physical violence and within the structures deemed less
+important by society so as to not merit those costly social technologies. By
+allowing more principled evaluation of participants and their ideas through
+simulation or repeatable and verifiably superior reasoning, LLMs may allow
+all our social systems to inhabit a more optimal Pareto point. Less violence
+and unnecessary forms of competition, with better outcomes on the target
+metrics. One such point has been computed. For bail decisions in New York
+City, a model's ranking of defendants gave "crime reductions up to 24.7%
+with no change in jailing rates, or jailing rate reductions up to 41.9% with
+no increase in crime rates" (Kleinberg, Lakkaraju, Leskovec, Ludwig and
+Mullainathan, *Quarterly Journal of Economics* 2018) — a simulation of the
+policy, not a trial of it. One caution. The direct test of "mean" came out
+null: followed for about fourteen years, "disagreeable individuals did not
+attain higher power," because their aggression helped them and their lack of
+generosity cost them as much (Anderson, Sharps, Soto and John, *PNAS* 2020).
+What the evidence supports is a claim about what the contest pays for and
+who declines to enter it, not about the character of those who win.
+
 Plato did not think his own aristocracy would last: "everything which has a
 beginning has also an end, even a constitution such as yours will not last
 for ever." He names what undoes it. The order rests on "one royal lie." It
@@ -621,7 +675,15 @@ description" as "and it is a concise description"; his two sentences on the
 harmless violation joined with a colon; "That unequal treatment is allowed"
 joined to the sentence before with "and"; "surveiler" and "surveiled"
 respelled. His sentence about parallel construction is left out of the
-paragraph (it is in the outline, and V.3a(e) carries the case).
+paragraph (it is in the outline, and V.3a(e) carries the case). Added in v11
+(2026-12-23), verbatim except as noted: the paragraph that begins "There's
+another facet," apart from the sentences that carry a citation and its last
+three sentences. Changes to his wording: "yield power" read as "wield
+power"; his three sentences naming the earlier solutions joined to the
+sentence before them with a colon and semicolons, with "and" before the
+third and commas setting off "using science and illusion," "allowing
+repeatable demonstrations of superior intellectual competence" and "with
+things like democracy or republics."
 
 **Not Matthew's — proposed in v5 and awaiting his word:** that an objection
 "has to be read as a finding about where the thing belongs, not as a fault
@@ -633,7 +695,11 @@ Laplace-demon gloss on "uncomputable" (v9), and the Hirshleifer point about
 "agrees" (v8; the three "conditions" of v7 were rejected by Matthew as
 criticisms and are gone); and the gloss on
 equality in God's eyes ("before a ruler far beyond any subject, the
-differences among the subjects stop mattering").
+differences among the subjects stop mattering"). Added in v11: the caution
+that closes the paragraph on who holds power — "What the evidence supports
+is a claim about what the contest pays for and who declines to enter it, not
+about the character of those who win" — and the sentences there that
+introduce each citation.
 
 **Quotations confirmed in shelf copies, 2026-11-20:** Aristotle (Jowett
 1885); Wilde (1912 ed.); Domar (1969 MIT working-paper version — check
@@ -712,6 +778,13 @@ from secondary restatements); the many-objective result behind "almost no
 one is better than anyone else on all of them" (arXiv:2106.03275 and
 Ishibuchi et al. — and it holds for *independent* measures, which the
 outline's objection 3a questions).
+
+**v11 sources (2026-12-23):** read in held copies — *The Federalist*
+(democratization shelf) and Kleinberg et al. 2018 (author manuscript,
+trustworthy-firm shelf). Quoted from abstracts in the citation index, the
+articles not held — Niederle & Vesterlund 2007, Hsieh et al. 2019, Anderson
+et al. 2020. The fuller ground and five carried points are in the outline's
+V.3e block of the same date.
 
 **Left out on purpose:** the scripture references (Exodus 19:6, 1 Samuel 8,
 Romans 12:19) and Elias, Eisner, Hirsch and the folk theorem, which are in
