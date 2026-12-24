@@ -5199,13 +5199,26 @@ from model knowledge and need checking before they enter text.
   been impeded by the church's pacification efforts: the peace and the
   (later) truce of God." The addendum's Peace of God now has a held
   source.
-- *Science and illusion.* Hero of Alexandria's *Pneumatics* (Woodcroft
-  trans., London 1851; public domain) lists as its item 37 "Temple Doors
-  opened by Fire on an Altar" — heated air in the altar drives a hidden
-  mechanism (contents and mechanism verified in secondary sources; the text
-  not read; whether such devices stood in working temples is not
-  established here). The Greek name for the inner room is *adyton*, "not to
-  be entered" (from model knowledge — VERIFY).
+- *Science and illusion.* Hero of Alexandria's *Pneumatics* (trans. J. G.
+  Greenwood for Bennet Woodcroft, ed., London 1851; public domain — held
+  since 2026-12-24 as Project Gutenberg's transcription; passages read
+  there). Hero's own proem says what the art is for: combinations of the
+  elements, "some of which supply the most pressing wants of human life,
+  while others produce amazement and alarm." Item 37, "Temple Doors opened
+  by Fire on an Altar," is "a small temple such that, on lighting a fire,
+  the doors shall open spontaneously, and shut again when the fire is
+  extinguished": the air in the altar, "becoming heated expands," drives
+  water through a siphon into a hanging vessel, and its weight pulls the
+  doors open. Item 21, "Sacrificial Vessel which flows only when Money is
+  introduced": "a coin of five drachms" releases the water. Item 31: "In
+  the porticoes of Egyptian temples revolving wheels of bronze are placed
+  for those who enter to turn round, from an opinion that bronze purifies,"
+  and he designs one that sprinkles the worshipper from a vessel
+  "concealed" behind the entrance pillar. What the text establishes: such
+  designs were written for temple settings, the mechanism hidden, and some
+  were meant to amaze. It does not show them installed — item 37 is a
+  small temple on a pedestal. The Greek name for the inner room is
+  *adyton*, "not to be entered" (from model knowledge — VERIFY).
 - *From the closed room to the repeatable demonstration.* David, "The
   Historical Origins of 'Open Science'" (*Capitalism and Society* 3(2),
   2008): open science was "a break from the previously dominant ethos of
@@ -5280,7 +5293,7 @@ frontier.*
   appear to hire against test recommendations end up with worse average
   hires."
 - Evaluating ideas: Khan et al., "Debating with More Persuasive LLMs Leads
-  to More Truthful Answers" (ICML 2024; verified by search, not held): with
+  to More Truthful Answers" (ICML 2024; held since 2026-12-24, abstract read there): with
   two expert models arguing opposite answers, non-expert human judges rose
   from 60% to 88% accuracy and model judges from 48% to 76%. Irving,
   Christiano & Amodei (held; finding 5) is the protocol; Tessler et al.
@@ -5374,13 +5387,15 @@ Holmström, Baumol, *The Federalist*, Kleinberg et al. 2018, Fearon, Tessler
 et al., Irving et al. Also held, on the trustworthy-firm shelf (found when
 the new shelf was opened; quoted sentences confirmed in the files): Hoffman
 et al. (a pre-print of *QJE* 133(2): 765–800) and Salvi et al. (the
-published version). Not held: Hsieh et al., Bell et al., Benson et al.,
-Murphy et al., Lazear, Lazear & Rosen, Niederle & Vesterlund, Anderson et
-al. 2012 and 2020, Landay et al., Cheng et al., Henrich & Gil-White, Boehm,
-David, Mercier & Sperber, Trouche et al., Laughlin & Ellis, Khan et al.,
-Hero, Shapin & Schaffer, Hayek 1944, Freeman. Shelf:
-`~/reading/not-mean-enough/` (see the status of the next block). Nothing
-fetched.
+published version). Fetched 2026-12-24 to the new shelf, quoted passages
+confirmed in each file: Bell et al. (author's accepted version), Murphy et
+al. (NBER Working Paper 3530, December 1990 — the quoted sentence is in its
+abstract), Mercier & Sperber (the published article with commentary), Khan
+et al. (the published ICML version), Hero. Not held: Hsieh et al., Benson
+et al., Lazear, Lazear & Rosen, Niederle & Vesterlund, Anderson et al. 2012
+and 2020, Landay et al., Cheng et al., Henrich & Gil-White, Boehm, David,
+Trouche et al., Laughlin & Ellis, Shapin & Schaffer, Hayek 1944, Freeman.
+Shelf: `~/reading/not-mean-enough/` (see the status of the next block).
 
 **V.3e — "not mean enough" holds one level up, and what "mean" is (Matthew,
 2026-12-23; corrects Carried 1 of the block above).**
@@ -5547,8 +5562,10 @@ These are the firm-level record. This statement gives them a common name.
   the nearest thing found to a test of ⟨M⟩'s sentence, with his definition
   of "mean" as the variable that was manipulated. (With Niederle &
   Vesterlund, block above.)
-- Hall, *Who Wants to Run?* (Chicago 2019; identity verified, argument from
-  model knowledge — VERIFY): the cost of running deters the moderate.
+- Hall, *Who Wants to Run?* (Chicago 2019; held as the book manuscript of
+  October 2016, read there, not the book): the cost of running deters the
+  moderate. "The more we devalue political office, the more we will deter
+  moderates."
 
 *(g) Revealing the information removes the gain from withholding it.*
 - Holmström 1979 (held): any further signal improves the welfare of both
@@ -5585,9 +5602,14 @@ These are the firm-level record. This statement gives them a common name.
 2. **Some ties carry information.** Zinovyeva & Bagues (*AEJ: Applied*
    2015; evaluators randomly assigned in Spain): with advisers, colleagues
    and coauthors "evaluation biases dominate," while "Weaker links, on the
-   other hand, may improve the efficiency of the selection process." Put
-   to the test, this argues for the premise: a record open to the
-   evaluator carries what the acquaintance knew, without the tie.
+   other hand, may improve the efficiency of the selection process." (Those
+   words are the published abstract's. The version held is the 2012
+   working paper, which puts it: with weak links "informational gains tend
+   to dominate evaluation biases," and those promoted by a strong
+   connection show "a significantly worse research record both before and
+   after the evaluation.") Put to the test, this argues for the premise: a
+   record open to the evaluator carries what the acquaintance knew, without
+   the tie.
 3. **Where it already works.** Dal Bó, Finan, Folke, Persson & Rickne, "Who
    Becomes a Politician?" (*QJE* 2017): Swedish politicians are
    "significantly smarter and better leaders than the population they
@@ -5606,11 +5628,16 @@ These are the firm-level record. This statement gives them a common name.
 Status: recorded. The draft's caution (mine, v11) is replaced by his reply
 in v12. Held and read in the files: Crawford & Sobel, Kamenica & Gentzkow
 (both found on other shelves when the new shelf was opened; this block
-first listed them as not held). Not held: the other sources in grounds
-(b)–(f). Shelf for this block and the one above, opened 2026-12-23 at
-⟨M⟩'s direction: `~/reading/not-mean-enough/`. Its README lists each of
-the 42 works wanted with its identifier and whether the index records an
-open copy (22 do). Nothing fetched.
+first listed them as not held). Fetched 2026-12-24 with ⟨M⟩'s go-ahead,
+quoted passages confirmed in each file: Dana et al. (published version),
+Zinovyeva & Bagues (the 2012 working paper), Hall (the 2016 manuscript).
+Not held: the other sources in grounds (b)–(f). Shelf for this block and
+the one above, opened 2026-12-23 at ⟨M⟩'s direction:
+`~/reading/not-mean-enough/`. Its README lists each of the 42 works wanted
+with its identifier and state: 8 on the shelf; 15 with an open copy whose
+host refused a script, listed for ⟨M⟩'s browser in
+`00-FOR-MATTHEW-BROWSER-DOWNLOADS-2026-12-24.md`; 19 with no open copy in
+the index, not yet searched further.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
