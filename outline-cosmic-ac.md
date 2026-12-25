@@ -5639,6 +5639,323 @@ host refused a script, listed for ⟨M⟩'s browser in
 `00-FOR-MATTHEW-BROWSER-DOWNLOADS-2026-12-24.md`; 19 with no open copy in
 the index, not yet searched further.
 
+**V.3e — the consensus protocol that runs on suffering, and the patient
+teacher (Matthew, 2026-12-25).**
+Three messages, wording preserved:
+⟨M⟩ There is another related idea I want to capture. Throughout history,
+leaders have treated noble lies and managed occultism as necessary evils for
+the management of less intelligent humans. When some humans effectively live
+much longer than others (either through mental simulation or multiplicative
+personal success), they develop such mechanisms to communicate metaphorical
+versions of truths that they have personally realized. We have various
+distributed consensus protocols around these practices which include
+asserting your certainty in your metaphysical assertions by a willingness to
+die for them as Jesus and many other Christian martyrs did. Hopefully another
+side effect of infinite patient teachers will be a more final realization of
+the metaphorical truth of the lack of a necessity for scapegoating or death
+(at least of our physical forms) as asserted by the Christian religion.
+**Infinite intelligence can replace that distributed consensus protocol which
+requires high levels of human suffering to operate.** ⟨/M⟩
+⟨M⟩ That also implies that there would exist a speculative history of the
+Christian religion as an attempt to make scapegoating or wrestling with God
+optional rather than an obligation asserted by occult practitioners. Jesus
+was one of many messiahs, who may have been targets of such occult practices.
+The Christian religion is an assertion that you can emulate the process for
+even better results. **But that is a different work.** ⟨/M⟩
+⟨M⟩ And in that way, a technology which achieves surveillance that roots out
+all nonconsensual occult activities while maintaining distributed control and
+consensus and personal freedoms is the ultimate realization of that assertion
+by the Christian religion. ⟨/M⟩
+
+[Reading, mine — to be corrected.] The first message is a chain of five
+steps.
+1. Rulers have used fictions and staged mysteries on people they judged
+   unable to follow the truth, and have counted it a harm that was needed.
+2. The gap behind the practice is one of experience. Some people get through
+   far more of life than others, and what they come to see cannot be handed
+   over directly. They hand over a figure of it.
+3. A figure has to be believed, so societies grew ways of agreeing on whom to
+   believe. One of them is dying for the claim.
+4. Christianity asserts that the killing is not needed: neither the
+   scapegoat's death nor the death of one's own body.
+5. A teacher with unlimited time can bring each person to see what the
+   figure stood for. Then no claim has to rest on a death, and the protocol
+   that spends suffering to produce agreement can be retired.
+"Mental simulation" I take to be living through cases in thought.
+"Multiplicative personal success" I take to be success that compounds, so
+that one person gets many more trials (ventures, offices, dealings) than a
+life ordinarily holds. "(At least of our physical forms)" I take to leave
+room for the deaths that kill no one: of a belief, or of a picture of
+oneself. In the third message, "that assertion" I take to be the one in the
+first: that scapegoating and death are not necessary.
+
+*Where it meets what he has already said.*
+- V.3a, the shared lie: the lie exists because ⟨M⟩ without the lie, the
+  things that are like that are too hard to see for most people ⟨/M⟩. That
+  statement was about the watching god. This one has the same shape and is
+  about the teacher.
+- 2026-11-20, the royal lie that remains: what survives there is the gap
+  between any description and the truth. This statement is about the other
+  kind, the lie that has a liar.
+- 2026-12-23: "mean" is withholding information so that a person works
+  against their own interest. Managed occultism is that practice as an
+  institution, and "nonconsensual" in the third message is the same test.
+- Coherence holds both halves already. Its rebuttal 13 takes "the Christian
+  side Girard himself opened" against Girard's late view that exposing the
+  mechanism removes the brake. Its self-maintenance report reads sacrifice
+  as a costly signal (Sosis & Bressler 2003; Henrich 2009). Its philosophy
+  document has the parenthesis: the "martyr's leap" is a big jump "taken by
+  those who loosened the self-construct."
+
+*Published ground, by claim.* Checked 2026-12-25; the state of each check is
+marked.
+
+*(a) "Necessary evils for the management of less intelligent humans."*
+- **Plato says it in those terms.** *Republic* 389b (Jowett; held, read in
+  the file): "a lie is useless to the gods, and useful only as a medicine to
+  men," so "the use of such medicines should be restricted to physicians,"
+  and "the rulers of the State … may be allowed to lie for the public good."
+  459c–d: "our rulers will find a considerable dose of falsehood and deceit
+  necessary for the good of their subjects." A medicine is a harm given on
+  purpose by someone who knows better, which is ⟨M⟩'s "necessary evil."
+- **Rome, on religion.** Augustine, *City of God* IV.27 (Schaff's *Nicene and
+  Post-Nicene Fathers*, first series, vol. 2; read on the page 2026-12-25;
+  the page names no translator): the pontiff Scaevola held that the
+  philosophers' account of the gods "does not suit states," because it holds
+  things "which it would be prejudicial for the people to know." "He thinks
+  it expedient, therefore, that states should be deceived in matters of
+  religion; which Varro himself does not even hesitate to say in his books
+  about things divine." Augustine's answer is ⟨M⟩'s side of it: "Excellent
+  religion! … when he seeks for the truth by which he may be delivered, it
+  is believed to be expedient for him that he be deceived." Polybius 6.56
+  gives the same judgment with approval:
+  fear of the gods holds the Roman commonwealth together, and its purpose is
+  a check on the common people (Shuckburgh trans., 1889; chapter located,
+  wording not yet read verbatim — VERIFY).
+- **The practice has a history.** Melzer, *Philosophy Between the Lines: The
+  Lost History of Esoteric Writing* (Chicago, 2014; contents verified, not
+  held) gives a chapter to each of four motives: defensive ("Fear of
+  Persecution"), protective ("Dangerous Truths"), pedagogical ("The
+  Educational Benefits of Obscurity") and political. ⟨M⟩'s first sentence is
+  the protective kind and his second is the pedagogical. Strauss,
+  *Persecution and the Art of Writing* (1952), opened the modern discussion
+  (from model knowledge — VERIFY).
+- **"Managed occultism" in engineering form is already here:** Hero's temple
+  devices with the mechanism hidden, some built to "produce amazement and
+  alarm" (block of 2026-12-23, ground (d); held).
+
+*(b) The experience gap, and the figure that crosses it.*
+- **The cave has sentences two and three together.** *Republic* 517a
+  (Jowett; held, read): the one who has been up cannot make himself
+  understood below, and "if any one tried to loose another and lead him up
+  to the light, let them only catch the offender, and they would put him to
+  death." The teacher who has seen more, the failure to convey it, and the
+  killing are in one passage.
+- **The Buddhist statement is *upāya*, skilful means.** *Lotus Sutra* ch. 3:
+  a father sees his house burning and his children, absorbed in play, do
+  not; he promises them three kinds of cart to get them out, and gives them
+  one better. The text asks whether he lied and answers that he did not
+  (verified in secondary sources that quote Watson's translation; the text
+  itself not read). Coherence's self-maintenance report has the structure as
+  the two-truths "accessibility-buffering step."
+- **"Mental simulation" as extra life.** Popper: we can let our theories die
+  in our stead (*Objective Knowledge*, 1972; the idea is confirmed in
+  secondary coverage, the wording and page are from memory — VERIFY).
+- **"Multiplicative personal success."** Cumulative advantage is the nearest
+  published term (Merton, "The Matthew Effect in Science," *Science* 1968 —
+  from model knowledge, VERIFY). It supports my reading of his phrase and
+  nothing more.
+
+*(c) Dying as proof.*
+- **The word says it.** "Martyr" is Greek for witness (from model
+  knowledge).
+- **The mechanism is Henrich's.** "The evolution of costly displays,
+  cooperation and religion: credibility enhancing displays and their
+  implications for cultural evolution" (*Evolution and Human Behavior* 30,
+  2009; doi:10.1016/j.evolhumbehav.2009.03.005; closed in the index, an
+  author-hosted copy located, not fetched). Words are cheap, so learners
+  give weight to what a model does that would be costly if the model did not
+  believe; martyrdom is the limiting case. Coherence's report quotes him:
+  "the most important thing about martyrdom is… that observing this CRED
+  increases the commitment of the living learners" (quoted there; not yet
+  checked against the paper). Tested in Lanman & Buhrmester, "Religious
+  actions speak louder than words: exposure to credibility-enhancing
+  displays predicts theism" (*Religion, Brain & Behavior*, 2017;
+  doi:10.1080/2153599x.2015.1117011; open copy indexed, not fetched).
+- **The economics.** Iannaccone, "Sacrifice and Stigma: Reducing Free-riding
+  in Cults, Communes, and Other Collectives" (*JPE* 100(2), 1992: 271–291;
+  doi:10.1086/261818; closed in the index): religion modelled as a club
+  good, in which rational members can gain from stigma and sacrifice because
+  the cost keeps out those who would take without giving (abstract verified
+  in paraphrase). Stark, *The Rise of Christianity* (Princeton, 1996), "The
+  Martyrs: Sacrifice as Rational Choice," applies it to the early church
+  (chapter title verified; not held). Already in V.3a: Sosis & Bressler
+  2003; Zahavi.
+- **"Distributed consensus protocol" is exact** [mine]. Lamport, Shostak &
+  Pease, "The Byzantine Generals Problem" (*ACM TOPLAS* 4(3), 1982: 382–401;
+  doi:10.1145/357172.357176; verified in search results, open copy indexed):
+  parties who cannot trust one another's messages can agree by oral messages
+  only if more than two-thirds are loyal; with "unforgeable written
+  messages" the problem is solvable for any number of traitors. Everything
+  turns on whether a message can be faked. A death cannot be. Nakamoto
+  (2008) built agreement among strangers on the same principle, a cost no
+  one can fake, paid in electricity (from memory — VERIFY).
+- **A protocol's burn has been designed out once.** Ethereum dropped
+  proof-of-work in September 2022 and kept consensus; electricity use fell
+  by about 99.99% (CCRI report commissioned by ConsenSys, 2022: 99.988%; a
+  later Cambridge Centre for Alternative Finance report: 99.97% — both from
+  secondary coverage, neither opened, VERIFY). The replacement did not make
+  commitment free. Validators post a stake that is forfeited on
+  misbehaviour. The cost moved from something destroyed to something at
+  risk on a public record. [Mine:] that is the shape of ⟨M⟩'s last sentence,
+  and of V.3a's point that legible interests take over the work of
+  professed alignment.
+
+*(d) "The lack of a necessity for scapegoating," as the Christian assertion.*
+- **Girard is the published form.** *Violence and the Sacred* (1972),
+  *Things Hidden Since the Foundation of the World* (1978), *The Scapegoat*
+  (1982); none held, summarised from the St Andrews Encyclopaedia of
+  Theology and the Internet Encyclopedia of Philosophy as read in search
+  results 2026-12-25. A community makes peace by uniting against a victim.
+  It works only under "misrecognition": the community has to believe the
+  victim guilty. Myth tells the story from the persecutors' side. The
+  Gospels tell it from the victim's side and so expose it. His title is
+  Matthew 13:35.
+- **The texts** (KJV, from memory, not yet checked). Caiaphas states the
+  calculation: "it is expedient for us, that one man should die for the
+  people" (John 11:50). "I will have mercy, and not sacrifice" (Matthew
+  9:13, from Hosea 6:6). The offering is made "once for all," and after it
+  "there is no more offering for sin" (Hebrews 10:10, 10:18).
+- **"More final" is right about the record.** Girard's late work holds that
+  the revelation is known and has not ended the practice (*Battling to the
+  End*, 2007; coherence rebuttal 13). What ⟨M⟩ adds is the instrument: the
+  assertion has been available for two thousand years without a teacher for
+  each person.
+
+*(e) Patient teachers, measured.*
+- **The claim.** Bloom, "The 2 Sigma Problem" (*Educational Researcher*
+  13(6), 1984: 4–16; doi:10.3102/0013189x013006004; closed in the index):
+  the average tutored student scored above 98% of a conventionally taught
+  class. The record since is smaller. VanLehn (*Educational Psychologist*
+  2011): d = 0.79 for human tutors, 0.76 for tutoring systems. Nickow,
+  Oreopoulos & Quan (NBER w27476, 2020): 0.37 SD pooled over 96 studies,
+  none reaching two sigma. (All three as reported in von Hippel, *Education
+  Next* 2024, and the ERIC abstract; none opened — VERIFY.)
+- **A machine tutor, randomised.** Kestin, Miller, Klales, Milbourne &
+  Ponti, "AI tutoring outperforms in-class active learning" (*Scientific
+  Reports* 15: 17458, 2025; held, read in the file): 194 Harvard physics
+  students; median learning gains "over double" those of the active-learning
+  class, in less time; an effect size "in the range of 0.73 to 1.3 standard
+  deviations." One course and two lessons.
+- **The result nearest his claim.** Costello, Pennycook & Rand, "Durably
+  reducing conspiracy beliefs through dialogues with AI" (*Science* 2024;
+  the author's version is held and was read): 2,190 believers; belief down
+  about 20%; the effect held for two months and "occurred even among
+  participants with deeply entrenched beliefs." Such beliefs had been
+  thought to persist because they meet psychological needs. The authors'
+  alternative is that earlier failures "may be due to counterevidence being
+  insufficiently compelling and tailored." A belief said to be beyond
+  argument gave way to argument that was patient and personal.
+
+*What it adds to V.3e* [mine].
+- The series of 2026-12-23 (force, then deception) gets its oldest
+  institution on the deception side, and that institution's cost is named.
+  The fiction needs backing, and the backing has been paid in lives.
+- It says what the display was for, and so what can stand in its place. In
+  Henrich's account a display is needed for a claim the learner cannot
+  check. A teacher with unlimited time turns "cannot check" into "has
+  checked." Where that works, the learner's own verification stands where
+  the witness's death stood. This is the inspection clause again, on the
+  learner's side.
+
+*Carried.*
+1. **The machine's word is the cheapest ever produced.** By Henrich's
+   account cheap words are what learners discount, and a teacher that risks
+   nothing has no display to offer. Put to the test, this argues for the
+   premise and marks its edge. The teacher does not ask to be believed. It
+   walks the learner to where the learner can see, which is ⟨M⟩'s own
+   description of the content: "truths that they have personally realized."
+   What it cannot reach is an assertion no one can check. There the old
+   protocol certified only that the witness believed, and witnesses have
+   died for claims that contradict one another.
+2. **Sacred values do not behave like claims.** Ginges, Atran, Medin &
+   Shikaki, "Sacred bounds on rational resolution of violent political
+   conflict" (*PNAS* 104, 2007; doi:10.1073/pnas.0701768104; held, abstract
+   read): among Palestinians and Israelis, violent opposition to compromise
+   over sacred issues is "increased by offering material incentives to
+   compromise" and decreased when the adversary "makes symbolic compromises
+   over their own sacred values." A teacher who argues costs and benefits
+   makes it worse. What worked was recognition from the other side. This
+   does not contradict Costello et al., whose dialogues answered each
+   person's own stated reasons. It says which kind of teaching the claim
+   needs.
+3. **The display also screens and binds.** Iannaccone's sacrifice keeps free
+   riders out. Whitehouse, "Dying for the group: Towards a general theory of
+   extreme self-sacrifice" (*Behavioral and Brain Sciences* 2018;
+   doi:10.1017/s0140525x18000249; open copy indexed, not read — VERIFY)
+   traces extreme self-sacrifice to fusion with a group. Put to the test: a
+   record of who contributed does the screening without the sacrifice
+   (V.3a, legibility). Binding stays open. Nothing here shows that a group
+   can be bound as tightly without an ordeal shared.
+4. **The same instrument serves the occultist.** Carried 1 of the block on
+   the royal lie that remains, and Hero's devices, apply unchanged. The
+   answers given there are the answers here: stronger distinguishers with
+   access, data others can re-run, inspection.
+5. **Girard's late objection**, that exposing the mechanism removes the one
+   brake there was, is answered in coherence's rebuttal 13 and not repeated.
+6. **How much of the gap teaching closes is measured, and it is not two
+   sigma** ((e) above). ⟨M⟩'s second sentence helps here. It puts the gap in
+   experience, which is the kind of gap teaching can close. "Less
+   intelligent" in his first sentence is the rulers' premise, and the
+   evidence in (e) bears against it.
+
+*The second message is a different work.* It is recorded so the wording
+survives. By his word it is not for this paper, and nothing above depends on
+it. Pointers for that work, all from memory (VERIFY): other claimants are
+named in the texts themselves, Theudas and Judas of Galilee in Gamaliel's
+speech (Acts 5:36–37), and in Josephus; "wrestling with God" is Jacob at
+Peniel, renamed Israel (Genesis 32:24–30); "emulate the process for even
+better results" has a verse, "the works that I do shall he do also; and
+greater works than these shall he do" (John 14:12), and a tradition, the
+imitation of Christ, which coherence's rebuttal 13 calls positive mimesis.
+
+*The third message returns to this paper* [reading, mine]. "Nonconsensual
+occult activities" are hidden acts done to people who have not agreed to
+them. That is the hidden harm of 2026-11-21 and the "mean" of 2026-12-23
+under one description. The three conditions he attaches are the three the
+outline already carries against the panopticon: distributed control (the
+watchers are everyone — V.3a's response of 2026-08-06; Brin's reciprocal
+transparency; Mann, Nolan & Wellman's sousveillance, both held), consensus
+(consent of the governed, answers of 2026-11-20), and personal freedoms
+(verification without disclosure, the zero-knowledge fork carried in the
+block on the test for an objection). What is new is the claim about what
+that technology is. Girard's mechanism runs only unseen. A world in which
+acts on the unconsenting cannot be hidden is one in which it cannot run, and
+the disclosure the religion asserted becomes a standing fact.
+- The texts (KJV, from memory, not yet checked): "nothing is secret, that
+  shall not be made manifest" (Luke 8:17); "every one that doeth evil
+  hateth the light" (John 3:20).
+- *Carried.* "Nonconsensual" has to mean informed. Consent obtained by the
+  withholding that 2026-12-23 names is the thing to root out, not an
+  exemption from it (Carried 4 there).
+- *Carried.* "All." The dark-figure point of 2026-11-21 applies to this
+  instrument too: a way of seeing chooses whom it sees (Biderman & Reiss).
+  The claim needs the selection itself open to inspection.
+
+Status: recorded 2026-12-25; the staged draft is unchanged. Held and read
+in the files: Plato (Jowett), Ginges et al., Kestin et al., Costello et al.
+(author's version), Hero. Read on the page: Augustine IV.27. Verified in
+search results only: Girard (two encyclopedias), Lamport et al., Melzer's
+contents, the Bloom, VanLehn and Nickow figures, Iannaccone's abstract,
+Stark's chapter title, the *Lotus Sutra* parable, the Ethereum figures.
+From memory, VERIFY: Henrich's argument beyond its title and coherence's
+quotation; Popper's wording; Strauss; Merton 1968; Nakamoto; all scripture
+wording; Whitehouse; Polybius's wording. Not held: Henrich, Iannaccone,
+Lanman & Buhrmester, Whitehouse, Lamport et al., Bloom, VanLehn, Nickow et
+al., Girard, Stark, Melzer, Strauss. Nothing was downloaded for this block,
+and no shelf has been chosen for it; `~/reading/the-shared-lie/` holds the
+neighbouring works.
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore
