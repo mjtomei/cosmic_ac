@@ -5159,8 +5159,10 @@ from model knowledge and need checking before they enter text.
 
 *(c) Who rises.*
 - **Two routes to rank.** Henrich & Gil-White 2001 (*Evolution and Human
-  Behavior*; prestige as "freely conferred deference") and Cheng, Tracy,
-  Foulsham, Kingstone & Henrich 2013 (*JPSP*): Dominance, "the use of force
+  Behavior* 22: 165–196; prestige as "freely conferred deference") and
+  Cheng, Tracy, Foulsham, Kingstone & Henrich 2013 (*JPSP* 104(1): 103–125).
+  Both are held since 2026-12-25 in the published versions, from the
+  authors' pages. Dominance, "the use of force
   and intimidation to induce fear," and Prestige, "the sharing of expertise
   or know-how to gain respect," are "distinct yet viable strategies for
   ascending the social hierarchy." ⟨M⟩'s history reads directly in these
@@ -5183,8 +5185,12 @@ from model knowledge and need checking before they enter text.
   behavioral signature that makes the individual appear competent to
   others."
 - Hayek, *The Road to Serfdom* (1944), ch. 10, "Why the Worst Get on Top" —
-  the chapter title is his sentence; argument from model knowledge, and it
-  is made about totalitarian systems. VERIFY.
+  the chapter title is his sentence, and the argument is made about
+  totalitarian systems. Held since 2026-12-25 only in the condensed edition
+  (Foundation for Economic Education), whose section of that title has:
+  "the unscrupulous are likely to be more successful in a society tending
+  toward totalitarianism." The full chapter is not held; the condensed
+  wording is not to be cited as the book's.
 - The direct test of "mean" is under Carried, 1.
 
 *(d) The sequence.*
@@ -5221,7 +5227,8 @@ from model knowledge and need checking before they enter text.
   *adyton*, "not to be entered" (from model knowledge — VERIFY).
 - *From the closed room to the repeatable demonstration.* David, "The
   Historical Origins of 'Open Science'" (*Capitalism and Society* 3(2),
-  2008): open science was "a break from the previously dominant ethos of
+  2008; held since 2026-12-25 as the December 2007 Stanford discussion
+  paper, where both passages appear): open science was "a break from the previously dominant ethos of
   secrecy in the pursuit of Nature's Secrets," and arose as "a functional
   response to heightened asymmetric information problems posed for the
   Renaissance system of court-patronage" — patrons could not judge the
@@ -5245,7 +5252,8 @@ from model knowledge and need checking before they enter text.
 - *Why delay lets the subtler competence win — measured.* Mercier &
   Sperber, "Why Do Humans Reason?" (*BBS* 2011): reasoning is argumentative;
   set in "a proper argumentative setting, people turn out to be skilled
-  arguers." Trouche, Sander & Mercier (*JEP: General* 2014): "the group
+  arguers." Trouche, Sander & Mercier (*JEP: General* 2014; held since
+  2026-12-25, the publisher's online-first version): "the group
   member with the right answer nearly always managed to convince the group
   even when she was not the most confident"; "argument quality can overcome
   confidence." Laughlin & Ellis (*JESP* 1986; verified in summary): on
@@ -5269,9 +5277,13 @@ from model knowledge and need checking before they enter text.
   contest moved into the costly social technology itself. Elias, Bourdieu
   and James are already in the 2026-11-20 answers for the subtler forms.
 - Structures without the costly procedures: Freeman, "The Tyranny of
-  Structurelessness" (c. 1972; found only as a 2013 reprint — VERIFY), and
-  Michels (at finding 6): groups without formal procedure are run by
-  informal elites.
+  Structurelessness," and Michels (at finding 6): groups without formal
+  procedure are run by informal elites. Freeman's own account of the essay,
+  on her site: first given as a talk in May 1970, then printed in *The
+  Second Wave* 2(1), 1972, the *Berkeley Journal of Sociology* 17, 1972–73:
+  151–165, and *Ms.*, July 1973. Held since 2026-12-25 as a rendering of
+  her web text, which she calls a blend of those versions; its pages match
+  no printing.
 - [Mine.] Point 5 is the main paper's argument one level up. There,
   continuous optimization is under-provided because it is costly and its
   benefit is spread, and machine intelligence makes it cheap. Here
@@ -5391,11 +5403,17 @@ published version). Fetched 2026-12-24 to the new shelf, quoted passages
 confirmed in each file: Bell et al. (author's accepted version), Murphy et
 al. (NBER Working Paper 3530, December 1990 — the quoted sentence is in its
 abstract), Mercier & Sperber (the published article with commentary), Khan
-et al. (the published ICML version), Hero. Not held: Hsieh et al., Benson
-et al., Lazear, Lazear & Rosen, Niederle & Vesterlund, Anderson et al. 2012
-and 2020, Landay et al., Cheng et al., Henrich & Gil-White, Boehm, David,
-Trouche et al., Laughlin & Ellis, Shapin & Schaffer, Hayek 1944, Freeman.
-Shelf: `~/reading/not-mean-enough/` (see the status of the next block).
+et al. (the published ICML version), Hero. Fetched 2026-12-25 by the
+fuller search, quoted passages confirmed in each file: Henrich & Gil-White
+and Cheng et al. (published versions), David (the December 2007 Stanford
+discussion paper), Trouche et al. (the publisher's online-first version),
+Freeman (a rendering of the author's web text), Hayek (the condensed
+edition only). Found only on a third-party site that re-hosts the journal
+file, and held back from the shelf for ⟨M⟩'s decision: Landay et al.,
+Boehm. Not held: Hsieh et al., Benson et al., Lazear, Lazear & Rosen,
+Niederle & Vesterlund, Anderson et al. 2012 and 2020, Laughlin & Ellis,
+Shapin & Schaffer, the full Hayek chapter. Shelf:
+`~/reading/not-mean-enough/` (see the status of the next block).
 
 **V.3e — "not mean enough" holds one level up, and what "mean" is (Matthew,
 2026-12-23; corrects Carried 1 of the block above).**
@@ -5454,11 +5472,13 @@ These are the firm-level record. This statement gives them a common name.
 
 *(b) The game, modelled — in the terms of his definition.*
 - Milgrom & Roberts, "An Economic Approach to Influence Activities in
-  Organizations" (*American Journal of Sociology* 1988): "Members of
+  Organizations" (*American Journal of Sociology* 94, Supplement, 1988:
+  S154–S179; held since 2026-12-25, a scan of the published article from
+  Milgrom's page, abstract read): "Members of
   organizations spend considerable time, effort, and ingenuity attempting
   to influence decision makers." Those with a stake "have an incentive to
   try to manipulate the information they develop and provide in order to
-  influence the resulting decision to their benefits," and the cost is
+  influence the resulting decisions to their benefits," and the cost is
   "degrading the quality of decision making" and "diverting the attention
   and effort of the organization's members from more productive
   activities." Lossy and costly, in that order.
@@ -5514,7 +5534,8 @@ These are the firm-level record. This statement gives them a common name.
 - Fisman et al.: the connected fellows are "half as likely to have a
   high-impact publication."
 - Xu, "The Costs of Patronage: Evidence from the British Empire" (*AER*
-  2018; 1854–1966): governors connected to their superior got the
+  2018; held since 2026-12-25 as the accepted manuscript; 1854–1966):
+  governors connected to their superior got the
   higher-salaried colonies, and once there "provide more tax exemptions,
   raise less revenue, and invest less." "The promotion and performance gaps
   disappear after the abolition of patronage appointments."
@@ -5529,7 +5550,7 @@ These are the firm-level record. This statement gives them a common name.
   workers irrespective of whether they are socially connected to them or
   not." The game stops when the outcome is measured.
 - Rivera, "Hiring as Cultural Matching" (*American Sociological Review*
-  2012): in elite firms, shared culture "often outweighed concerns about
+  2012; held since 2026-12-25, published version): in elite firms, shared culture "often outweighed concerns about
   absolute productivity."
 - Dana, Dawes & Peterson (*Judgment and Decision Making* 2013):
   unstructured interviews "have little validity"; in the experiment they
@@ -5631,13 +5652,18 @@ in v12. Held and read in the files: Crawford & Sobel, Kamenica & Gentzkow
 first listed them as not held). Fetched 2026-12-24 with ⟨M⟩'s go-ahead,
 quoted passages confirmed in each file: Dana et al. (published version),
 Zinovyeva & Bagues (the 2012 working paper), Hall (the 2016 manuscript).
-Not held: the other sources in grounds (b)–(f). Shelf for this block and
-the one above, opened 2026-12-23 at ⟨M⟩'s direction:
-`~/reading/not-mean-enough/`. Its README lists each of the 42 works wanted
-with its identifier and state: 8 on the shelf; 15 with an open copy whose
-host refused a script, listed for ⟨M⟩'s browser in
-`00-FOR-MATTHEW-BROWSER-DOWNLOADS-2026-12-24.md`; 19 with no open copy in
-the index, not yet searched further.
+Fetched 2026-12-25 by the fuller search, quoted passages confirmed in each
+file: Milgrom & Roberts (a scan of the published article; one word of the
+quotation corrected from it), Xu (the accepted manuscript), Rivera (the
+published version). Munyon et al. was found only on a third-party site and
+is held back for ⟨M⟩'s decision. Not held: the other sources in grounds
+(b)–(f). Shelf for this block and the one above, opened 2026-12-23 at
+⟨M⟩'s direction: `~/reading/not-mean-enough/`. Its README lists each of the
+42 works wanted with its identifier and its state on 2026-12-25: 17 on the
+shelf (one of them, Hayek, only as a condensed edition); 3 held back; 22
+waiting on ⟨M⟩ or a library, listed in
+`00-FOR-MATTHEW-BROWSER-DOWNLOADS-2026-12-24.md` and
+`00-FOR-MATTHEW-2026-12-25.md`.
 
 **V.3e — the consensus protocol that runs on suffering, and the patient
 teacher (Matthew, 2026-12-25).**
@@ -5733,13 +5759,15 @@ marked.
   a check on the common people (Shuckburgh trans., 1889; chapter located,
   wording not yet read verbatim — VERIFY).
 - **The practice has a history.** Melzer, *Philosophy Between the Lines: The
-  Lost History of Esoteric Writing* (Chicago, 2014; contents verified, not
-  held) gives a chapter to each of four motives: defensive ("Fear of
+  Lost History of Esoteric Writing* (Chicago, 2014; contents verified; the
+  book is not held, its free online appendix of testimonial evidence is)
+  gives a chapter to each of four motives: defensive ("Fear of
   Persecution"), protective ("Dangerous Truths"), pedagogical ("The
   Educational Benefits of Obscurity") and political. ⟨M⟩'s first sentence is
   the protective kind and his second is the pedagogical. Strauss,
-  *Persecution and the Art of Writing* (1952), opened the modern discussion
-  (from model knowledge — VERIFY).
+  *Persecution and the Art of Writing* (1952), opened the modern discussion;
+  its title essay (*Social Research* 8(4), 1941: 488–504) is held since
+  2026-12-25 and not yet read.
 - **"Managed occultism" in engineering form is already here:** Hero's temple
   devices with the mechanism hidden, some built to "produce amazement and
   alarm" (block of 2026-12-23, ground (d); held).
@@ -5772,16 +5800,25 @@ marked.
 - **The mechanism is Henrich's.** "The evolution of costly displays,
   cooperation and religion: credibility enhancing displays and their
   implications for cultural evolution" (*Evolution and Human Behavior* 30,
-  2009; doi:10.1016/j.evolhumbehav.2009.03.005; closed in the index, an
-  author-hosted copy located, not fetched). Words are cheap, so learners
-  give weight to what a model does that would be costly if the model did not
-  believe; martyrdom is the limiting case. Coherence's report quotes him:
-  "the most important thing about martyrdom is… that observing this CRED
-  increases the commitment of the living learners" (quoted there; not yet
-  checked against the paper). Tested in Lanman & Buhrmester, "Religious
-  actions speak louder than words: exposure to credibility-enhancing
-  displays predicts theism" (*Religion, Brain & Behavior*, 2017;
-  doi:10.1080/2153599x.2015.1117011; open copy indexed, not fetched).
+  2009: 244–260; held since 2026-12-25, the published version from the
+  author's page; read in the file). The abstract's "core idea": learners
+  "can both avoid being manipulated by their models" and judge their
+  commitment "by attending to displays or actions by the model that would
+  seem costly to the model if he held beliefs different from those he
+  expresses verbally." His section 6.2, "Why martyrdom is powerful": "The
+  most important thing about martyrdom is not that everyone now knows the
+  martyr is a committed member of the group (signaling), but that observing
+  this CRED increases the commitment of the (still living) learners."
+  (Coherence's report quotes this sentence with the middle left out.) His
+  first case is ⟨M⟩'s: early Christian martyrs, "executed in public
+  events," are believed by many, "including observers at the time, to have
+  substantially fueled the spread of early Christianity" (he cites Stark).
+  [Mine:] by this account the display began as the learner's defence
+  against the "mean" of 2026-12-23. Tested in Lanman & Buhrmester,
+  "Religious actions speak louder than words: exposure to
+  credibility-enhancing displays predicts theism" (*Religion, Brain &
+  Behavior*, 2017; doi:10.1080/2153599x.2015.1117011; an open repository
+  copy is located, its host showed a bot check, on ⟨M⟩'s list).
 - **The economics.** Iannaccone, "Sacrifice and Stigma: Reducing Free-riding
   in Cults, Communes, and Other Collectives" (*JPE* 100(2), 1992: 271–291;
   doi:10.1086/261818; closed in the index): religion modelled as a club
@@ -5793,10 +5830,11 @@ marked.
   2003; Zahavi.
 - **"Distributed consensus protocol" is exact** [mine]. Lamport, Shostak &
   Pease, "The Byzantine Generals Problem" (*ACM TOPLAS* 4(3), 1982: 382–401;
-  doi:10.1145/357172.357176; verified in search results, open copy indexed):
-  parties who cannot trust one another's messages can agree by oral messages
-  only if more than two-thirds are loyal; with "unforgeable written
-  messages" the problem is solvable for any number of traitors. Everything
+  held since 2026-12-25, the published version from Lamport's page;
+  abstract read): "using only oral messages, this problem is solvable if
+  and only if more than two-thirds of the generals are loyal," and "With
+  unforgeable written messages, the problem is solvable for any number of
+  generals and possible traitors." Everything
   turns on whether a message can be faked. A death cannot be. Nakamoto
   (2008) built agreement among strangers on the same principle, a cost no
   one can fake, paid in electricity (from memory — VERIFY).
@@ -5834,13 +5872,20 @@ marked.
 
 *(e) Patient teachers, measured.*
 - **The claim.** Bloom, "The 2 Sigma Problem" (*Educational Researcher*
-  13(6), 1984: 4–16; doi:10.3102/0013189x013006004; closed in the index):
-  the average tutored student scored above 98% of a conventionally taught
-  class. The record since is smaller. VanLehn (*Educational Psychologist*
-  2011): d = 0.79 for human tutors, 0.76 for tutoring systems. Nickow,
-  Oreopoulos & Quan (NBER w27476, 2020): 0.37 SD pooled over 96 studies,
-  none reaching two sigma. (All three as reported in von Hippel, *Education
-  Next* 2024, and the ERIC abstract; none opened — VERIFY.)
+  13(6), 1984: 4–16; doi:10.3102/0013189x013006004; not held): the average
+  tutored student scored above 98% of a conventionally taught class (as
+  reported in von Hippel, *Education Next* 2024). Held since 2026-12-25 is
+  Bloom's parallel article of the same year in *Educational Leadership*
+  41(8), from the publisher's site; its figure marks the tutored average at
+  "98%" under "2 SIGMA." It is a different article and is not to be cited
+  as the *Educational Researcher* one. The record since is smaller. VanLehn
+  (*Educational Psychologist* 46(4), 2011: 197–221): d = 0.79 for human
+  tutors, 0.76 for tutoring systems (from the ERIC abstract and *Education
+  Next*; not held — VERIFY). Nickow, Oreopoulos & Quan (2020; held since
+  2026-12-25 as Annenberg EdWorkingPaper 20-267, the twin of NBER w27476;
+  read in the file): 96 studies, "an overall pooled effect size estimate of
+  0.37 SD." That none of the 96 reached two sigma is *Education Next*'s
+  reading, not checked in the paper.
 - **A machine tutor, randomised.** Kestin, Miller, Klales, Milbourne &
   Ponti, "AI tutoring outperforms in-class active learning" (*Scientific
   Reports* 15: 17458, 2025; held, read in the file): 194 Harvard physics
@@ -5891,9 +5936,13 @@ marked.
    needs.
 3. **The display also screens and binds.** Iannaccone's sacrifice keeps free
    riders out. Whitehouse, "Dying for the group: Towards a general theory of
-   extreme self-sacrifice" (*Behavioral and Brain Sciences* 2018;
-   doi:10.1017/s0140525x18000249; open copy indexed, not read — VERIFY)
-   traces extreme self-sacrifice to fusion with a group. Put to the test: a
+   extreme self-sacrifice" (*Behavioral and Brain Sciences* 2018; held since
+   2026-12-25 as the accepted manuscript from Oxford's repository; abstract
+   read): extreme self-sacrifice "is motivated by 'identity fusion', a
+   visceral sense of oneness with the group resulting from intense
+   collective experiences (e.g. painful rituals or the horrors of frontline
+   combat) or from perceptions of shared biology." On this account the
+   ordeal is what makes the bond. Put to the test: a
    record of who contributed does the screening without the sacrifice
    (V.3a, legibility). Binding stays open. Nothing here shows that a group
    can be bound as tightly without an ordeal shared.
@@ -5944,17 +5993,21 @@ the disclosure the religion asserted becomes a standing fact.
 
 Status: recorded 2026-12-25; the staged draft is unchanged. Held and read
 in the files: Plato (Jowett), Ginges et al., Kestin et al., Costello et al.
-(author's version), Hero. Read on the page: Augustine IV.27. Verified in
-search results only: Girard (two encyclopedias), Lamport et al., Melzer's
-contents, the Bloom, VanLehn and Nickow figures, Iannaccone's abstract,
-Stark's chapter title, the *Lotus Sutra* parable, the Ethereum figures.
-From memory, VERIFY: Henrich's argument beyond its title and coherence's
-quotation; Popper's wording; Strauss; Merton 1968; Nakamoto; all scripture
-wording; Whitehouse; Polybius's wording. Not held: Henrich, Iannaccone,
-Lanman & Buhrmester, Whitehouse, Lamport et al., Bloom, VanLehn, Nickow et
-al., Girard, Stark, Melzer, Strauss. Nothing was downloaded for this block,
-and no shelf has been chosen for it; `~/reading/the-shared-lie/` holds the
-neighbouring works.
+(author's version), Hero. Read on the page: Augustine IV.27. Fetched
+2026-12-25 with ⟨M⟩'s go-ahead to `~/reading/the-shared-lie/`, the passages
+above confirmed in each file: Henrich 2009 (published), Lamport et al.
+(published), Whitehouse (accepted manuscript), Nickow et al. (the Annenberg
+working paper). Fetched as stand-ins, the works themselves still wanted:
+Bloom's parallel *Educational Leadership* article, Melzer's online
+appendix, Strauss's 1941 essay. Verified in search results only: Girard
+(two encyclopedias), Melzer's contents, the Bloom and VanLehn figures,
+Iannaccone's abstract, Stark's chapter title, the *Lotus Sutra* parable,
+the Ethereum figures. From memory, VERIFY: Popper's wording; Merton 1968;
+Nakamoto; all scripture wording; Polybius's wording. Not held, each
+located and listed for ⟨M⟩ in
+`~/reading/not-mean-enough/00-FOR-MATTHEW-2026-12-25.md`: Iannaccone,
+Lanman & Buhrmester, VanLehn, Bloom's *Educational Researcher* article,
+Girard, Stark, and the Melzer and Strauss books.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
