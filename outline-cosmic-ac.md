@@ -6009,6 +6009,421 @@ located and listed for ⟨M⟩ in
 Lanman & Buhrmester, VanLehn, Bloom's *Educational Researcher* article,
 Girard, Stark, and the Melzer and Strauss books.
 
+**V.3e — the excluded who live are the measure of the slack, and the machine
+as buffer (Matthew, 2026-12-26).**
+Two messages, wording preserved:
+⟨M⟩ Another point to record related to yesterday's. **Occultism and
+parasitism more generally is a response to unnecessary exclusion from
+society.** It ties into our earlier discussion about excess resources
+creating a real physical obligation to expand your circle. There are times
+where exclusion of aberrant behavior is necessary, when it leads to misuse
+of resources. But the evolution of those behaviors is a physical
+demonstration of the fact that the people in power are only okay acting
+earlier constraints which no longer exist. **If they were making an actual
+difficult and necessary decision, those excluded would die. They only don't
+and are able to parasitize because the excess resources are there and
+underutilized.** The exclusion may at this point be an evolved disgust
+response, so it's hard to say that disgusted people have an obligation to
+always be disgusted. But **machine intelligence again provides a solution in
+that it can be a buffer between different types of people.** That doesn't
+imply unlimited tolerance though. Certain forms of parasitism may be slow
+burning and have massive downstream costs still even if those individuals
+survive in the short term. ⟨/M⟩
+⟨M⟩ And this function is also similar to how markets create a buffer. So
+that is a response to a potential objection to the earlier claim about
+mismanagement of money. **The funders may have avoided being involved
+because of a real or felt sense of superiority. Or a real inability to have
+close involvement because of overwhelming disgusts. A computer interface
+solves that problem.** ⟨/M⟩
+[One repair: "yesterdays" given its apostrophe. "Only okay acting earlier
+constraints" is kept as written. A word seems to have dropped, and I read
+it as "acting out" or "acting on."]
+
+[Reading, mine — to be corrected.] Six steps.
+1. Hidden practice is one kind of living off others, and both are what
+   people turn to when a society shuts them out without need.
+2. Shutting out is sometimes needed. The test he gives is waste: the
+   behaviour misuses resources.
+3. There is a second test, and it is physical. Under a real constraint the
+   excluded would not survive. That they do survive, and live off the rest,
+   shows that there is surplus and that it is not being used. So the
+   exclusion is a rule kept after its reason has gone.
+4. What keeps the rule may be disgust, which is an evolved response and was
+   never a decision. That makes it hard to ask the disgusted simply to bear
+   it.
+5. A machine can stand between kinds of people, so that the circle widens
+   without each having to bear the other directly.
+6. Two limits. The buffer is not unlimited tolerance. And surviving in the
+   short term does not clear a behaviour: some parasitism costs slowly and
+   at scale.
+"An obligation to always be disgusted" I take to mean an obligation to live
+permanently in contact with what disgusts them, which is what a duty to
+include would come to without a buffer. "Physical demonstration" I take to
+mean that the evidence is a fact about who is alive and on what, and no
+argument is needed. "Occultism" I take in yesterday's sense, practice that
+is hidden. One thing I cannot settle from the text: yesterday the occult
+practice was the leaders' ("managed occultism"), and today it is the
+excluded's. Lewis, at (a) below, has a published pair that would hold both.
+Which he means is for ⟨M⟩ to say.
+
+[Reading of the second message, mine — to be corrected.] "This function" is
+the buffer. A market does the same job between people who would not, or
+could not, deal with each other directly. "The earlier claim about
+mismanagement of money" I take to be the main paper's, restated as ground
+(a) on 2026-12-23. Leaders knowingly trade away value. "They get away with
+it because the information does not flow," the value traded away being
+"invisible to the boards and shareholders to whom the duty is owed." The
+objection would be that people whose money was being mismanaged would have
+stepped in. His answer is that they kept away, from rank or from disgust;
+the market is what let them fund at a distance; and a computer interface
+lets them be involved without the closeness. I found no earlier statement
+under the words "mismanagement of money." If he meant another claim (the
+capital cycle at IV.3, or the block on money of 2026-11-20), this reading
+has to move.
+
+*Where it meets what he has already said.*
+- **The obligation, in his words.** Coherence §4, the footnote on
+  isomorphs: "There is almost always a match available to someone intending
+  to find one, so inclusiveness is always a choice. This is what obligates
+  us to be maximally inclusive, keep including things that you see fewer
+  matches for in proportion to your excess resources."
+- **Why it is physical.** Coherence §6.2: disregard "is a poverty behavior.
+  We pave the anthill because we are constrained." That sentence was about
+  a machine's disregard for us. Today's applies it to a society's disregard
+  for its own members, and adds the test for when the constraint has gone.
+- **The mechanism.** H0, in the simulation plan of the project-manager
+  repository (`pm/plans/plan-simulation.md`, June 2026): "Any time- or
+  space-local surplus in a population gets translated into more optimal
+  time- and space-global strategies that require local sacrifice." Surplus
+  there is "local utility flatness." Two of its terms are in today's
+  statement. "Unrecognized surplus left idle" is one of the two ways H0
+  says a holder misjudges their own surplus. The "denial cost" is "the cost
+  of overriding the local evaluative frame," and disgust is such a frame.
+  H0 is a sketch gated on simulation. Coherence's self-maintenance report
+  (§7) marks what is grounded: the firm-level dynamic from surplus to
+  obligation (Brav, Jiang, Partnoy & Thomas 2008) and scarcity narrowing
+  bandwidth (Mani et al. 2013) are measured; that slack widens the moral
+  frame "is not yet measured."
+- **V.3d, 2026-08-21.** A process that "cuts off a connection between
+  things that could otherwise work together productively passes the cost
+  down to future versions of those entities, as well as others." Exclusion
+  is the cut-off at the scale of a society, and the parasitism is the cost
+  coming back. The buffer of step 5 is the metabolizing interface, under
+  the condition stated there: transmute, do not quarantine.
+- **2026-12-25, third message.** The technology there "roots out all
+  nonconsensual occult activities." Today's statement says where those
+  activities come from. So there are two instruments: seeing the hidden
+  practice, and removing the exclusion that supplies it.
+- **2026-12-23.** The new Pareto point was about who is kept from power.
+  This is the same filter at the bottom of the scale, where the question is
+  who is kept out altogether. Hsieh, Hurst, Jones & Klenow, at (b) of that
+  block, is the measured case of an exclusion whose reason had gone: the
+  filter was relaxed and output rose.
+- **2026-11-20, answer 1.** "If something objects to its use, that is the
+  biggest red flag," and the subtler forms were Scott's foot-dragging and
+  false compliance. Parasitism by the excluded belongs to that family.
+- **2026-08-05.** "A thing that is abundant can be consumed without taking
+  anything from anyone." [Mine:] by that correction, living off surplus no
+  one is using takes nothing from anyone. What costs is the hiding, and the
+  slow kinds of step 6.
+
+*Published ground, by claim.* Checked 2026-12-26; the state of each check is
+marked. Nothing was fetched.
+
+*(a) Hidden practice and predation as responses to exclusion.*
+- **The general form.** Merton, "Social Structure and Anomie" (*American
+  Sociological Review* 3(5), 1938: 672–682): where a society holds out a
+  goal to everyone and closes the approved means to some, five adaptations
+  follow — conformity, innovation, ritualism, retreatism, rebellion.
+  "Innovation" keeps the goal and takes unapproved means. "Retreatism"
+  drops both. Those are ⟨M⟩'s parasitism and a good part of his occultism,
+  named as products of the closure. (Citation and the five modes verified
+  in secondary summaries; the paper is not held. A December 2026 preprint
+  applies the same five to AI agents — "Deviant Machines 2.0,"
+  arXiv:2612.06139 — seen as a title in search results only, not read.)
+- **Measured in the laboratory.** Twenge, Baumeister, Tice & Stucke, "If
+  You Can't Join Them, Beat Them: Effects of Social Exclusion on Aggressive
+  Behavior" (*JPSP* 81(6), 2001: 1058–1069): people told they would end up
+  alone, or that the other participants had rejected them, behaved more
+  aggressively. The effect was specific to exclusion and did not follow
+  other bad news (verified in the bibliographic record and secondary
+  reports; not held).
+- **The exclusion makes the outcast.** Braithwaite, *Crime, Shame and
+  Reintegration* (Cambridge, 1989): shaming that stigmatizes makes an
+  outcast of the offender and raises crime; shaming that ends in
+  readmission lowers it (verified in summaries; that the outcast is pushed
+  toward a criminal subculture is from memory — VERIFY). This is steps 1
+  and 2 in one theory: sanction the act, keep the person.
+- **Occult practice specifically.** I. M. Lewis, *Ecstatic Religion* (1971;
+  3rd ed., Routledge): possession cults at the margin of a society are a
+  form of protest by the oppressed, women above all, while the central
+  cults uphold established power (verified in secondary descriptions; a
+  1971 Oxford review faulted the thesis for overriding local meanings).
+  [Mine:] that is a published pair for ⟨M⟩'s two occultisms. The central
+  cult is yesterday's and the peripheral cult is today's. Comaroff &
+  Comaroff, "Occult Economies and the Violence of Abstraction" (*American
+  Ethnologist* 26(2), 1999: 279–303): a rise in the use of magical means
+  for material ends in rural South Africa, set in the arrival of a
+  prosperity promised to all and reaching few (citation verified; the
+  abstract seen in an aggregator's copy only). Simmel on the secret society
+  as the shelter of the suppressed, and Scott's "hidden transcript," are
+  from memory — VERIFY.
+
+*(b) Surplus widens the circle.*
+- The expanding circle is at answer 1 of 2026-11-20 (Lecky; Singer 1981 —
+  still VERIFY). Singer's engine is reason. ⟨M⟩'s is surplus.
+- The survey record has surplus as the engine. Inglehart and Welzel: as
+  survival comes to be taken for granted, values move from "survival"
+  toward "self-expression," and the move goes by generation (thesis
+  verified in secondary summaries; that tolerance of outgroups is a
+  component of the self-expression pole is from memory — VERIFY; critics
+  have argued since the start that the age differences may be stages of
+  life and not cohorts).
+- The firm-level and bandwidth evidence is in coherence's report, above.
+
+*(c) "If they were making an actual difficult and necessary decision, those
+excluded would die."*
+- Where the constraint was real, exclusion was a death sentence and was
+  known to be one. Outlawry in medieval English law put a man outside all
+  protection, and banishment from a foraging band carries the same weight
+  in the ethnographies Boehm collects (both from memory — VERIFY; Boehm
+  1993 is among the files held back).
+- The economic form of the test is old: a parasite needs a rent.
+  Leibenstein's X-inefficiency and Cyert & March's organizational slack are
+  the firm's unused surplus (from memory — VERIFY), and H0 already cites
+  Nickell (1996) for competition removing it. [Mine:] ⟨M⟩'s sentence turns
+  this into a measurement. What lives on the slack is a lower bound on the
+  slack.
+
+*(d) "An evolved disgust response."*
+- Curtis, Aunger & Rabie, "Evidence that disgust evolved to protect from
+  risk of disease" (*Proceedings of the Royal Society B* 271, Suppl. 4,
+  2004: S131–S133): more than 40,000 respondents; images carrying a disease
+  cue were rated more disgusting than matched images without one, in every
+  world region; and a stranger's bodily fluids were rated more disgusting
+  than a relative's (verified on the indexed abstract; not held). The
+  response is graded by social distance before any reasoning is done.
+- **It reaches people.** Faulkner, Schaller, Park & Duncan, "Evolved
+  disease-avoidance mechanisms and contemporary xenophobic attitudes"
+  (*Group Processes & Intergroup Relations* 7, 2004: 333–353): after
+  exposure to cues of disease, participants were more negative toward
+  unfamiliar immigrant groups (citation verified; the finding as later
+  papers report it).
+- **"Earlier constraints which no longer exist" has a name in this
+  literature.** Nesse, "Natural selection and the regulation of defenses: a
+  signal detection analysis of the smoke detector principle" (*Evolution
+  and Human Behavior* 26, 2005: 88–105): where a defence is cheap and the
+  harm it guards against is large, the best-tuned system gives mostly false
+  alarms (citation verified; the statement is Nesse's own summary of the
+  principle, the abstract not seen). An alarm set when strangers carried
+  disease keeps sounding when they do not.
+- **Whether disgust should rule is argued both ways.** Nussbaum, *Hiding
+  from Humanity: Disgust, Shame, and the Law* (Princeton, 2004): disgust
+  should never be the ground for making an act a crime (verified in
+  reviews). Kass, "The Wisdom of Repugnance" (1997; venue from memory —
+  VERIFY): the reaction is evidence that something is wrong. ⟨M⟩ takes
+  neither side. He does not ask the disgusted to stop, and he does not let
+  the disgust decide who is in.
+
+*(e) "A buffer between different types of people."*
+- **Under that name, measured.** Yang et al., "Can AI be a Social Buffer?"
+  (CHI '26; held on the metabolizing-interface shelf, abstract read in the
+  file): 132 participants; a model's positive reframing added to a
+  difficult workplace email "reduced receivers' negative emotions," and it
+  "did not significantly change conflict management behaviors." V.3d
+  already builds on it.
+- **Between people who disagree.** Tessler et al., "AI can help humans find
+  common ground in democratic deliberation" (*Science* 2024; held on the
+  democratization-of-counsel shelf, summary page read in the file): over
+  5,000 participants in the United Kingdom; the mediator's group statements
+  "prominently incorporated dissenting voices."
+- **The older buffers are the screen and the price.** Goldin & Rouse,
+  "Orchestrating Impartiality" (*American Economic Review* 90(4), 2000:
+  715–741): a screen between player and jury "increases the probability a
+  woman will be advanced and hired," with the authors' own caution that
+  some estimates have large standard errors (verified in search results;
+  not held). Voltaire, *Letters on England*, Letter VI (Morley's Cassell
+  edition of 1894, read on Project Gutenberg's page 2026-12-26; no
+  translator named): "Take a view of the Royal Exchange in London, a place
+  more venerable than many courts of justice," where "the Jew, the
+  Mahometan, and the Christian transact together" as if of one religion,
+  and the name of infidel is kept for bankrupts (the two quotations are
+  exact; the rest is paraphrase). [Mine:] the price let people deal who
+  would not otherwise deal, by carrying only what the deal needed. The
+  block on money calls the single number a bookkeeping limit. A machine in
+  the same position carries more than a number, which is what makes it a
+  buffer for more than trade.
+
+*(f) "That doesn't imply unlimited tolerance," and the slow kinds.*
+- Popper's note on the paradox of tolerance (*The Open Society and Its
+  Enemies*, vol. 1, ch. 7, n. 4; location verified, the book not held):
+  tolerance without limit ends tolerance, and suppression is unwise for as
+  long as argument and public opinion can keep the intolerant in check. The
+  second half is the half usually dropped, and it is ⟨M⟩'s order: buffer
+  first.
+- **His criterion for exclusion is the commons literature's.** Ostrom's
+  long-enduring commons draw a boundary around who may use the resource and
+  sanction misuse in graduated steps, with exclusion the last of them
+  (*Governing the Commons*, 1990; already at the answers of 2026-11-20,
+  principles verified in restatements). "When it leads to misuse of
+  resources" is that rule.
+- **Slow-burning, with massive downstream costs.** Already on the page:
+  Murphy, Shleifer & Vishny (held as the NBER working paper), "In most
+  countries, rent seeking rewards talent more than entrepreneurship does,
+  leading to stagnation"; Baumol (held) on rent seeking replacing military
+  activity "in the upper strata of society"; Olson's distributional
+  coalitions, which accumulate in successful societies (V.3a; the 1982 book
+  is still not held). None of these parasites is excluded, and none is
+  short of resources. His last sentence provides for that case.
+
+*(g) The second message: "the funders may have avoided being involved."*
+- **The founding text has the buffer and the mismanagement in one
+  paragraph.** Smith, *Wealth of Nations*, V.i, Part III, on joint stock
+  companies (read on the page 2026-12-26, each phrase checked exactly): the
+  proprietors "seldom pretend to understand anything of the business of the
+  company" and "give themselves no trouble about it," and "This total
+  exemption from trouble and from risk, beyond a limited sum, encourages
+  many people to become adventurers in joint stock companies." Then the
+  directors, "being the managers rather of other people's money than of
+  their own": "Negligence and profusion, therefore, must always prevail,
+  more or less, in the management of the affairs of such a company." The
+  exemption from trouble is what draws the money, and the negligence
+  follows from it. ⟨M⟩'s objection and his answer are both in Smith. What
+  he adds is the reason for wanting the exemption.
+- **The buffer is exit.** Bhide, "The hidden costs of stock market
+  liquidity" (*Journal of Financial Economics* 34(1), 1993: 31–51): a
+  liquid market lowers the cost of leaving, and so "discourages internal
+  monitoring" by unhappy holders (citation verified; the abstract seen in
+  one index mirror only). Hirschman's exit in place of voice, already
+  cited, is the general form.
+- **Superiority.** Veblen, *The Theory of the Leisure Class* (1899), ch. 3:
+  exemption from useful employment is the mark of standing, and work the
+  mark of subjection (verified in secondary descriptions; the text is in
+  the public domain and has not been read here).
+- **Disgust.** Hughes, "Good People and Dirty Work" (*Social Problems*,
+  1962): work a society wants done and does not want to see is handed to
+  agents and then disowned, and the "good people" benefit while standing by
+  (verified in secondary descriptions; not held). Roth, "Repugnance as a
+  Constraint on Markets" (*Journal of Economic Perspectives* 21(3), 2007:
+  37–58): the abstract is one sentence, that repugnance "sometimes
+  constrains what transactions and markets we see." So the market buffers
+  disgust only up to the point where the pricing itself disgusts.
+- **Delegation chosen for a feeling, with mismanagement as its price.**
+  Gennaioli, Shleifer & Vishny, "Money Doctors" (held as NBER Working Paper
+  18174, 2012; abstract read in the file; published *J. Finance* 2015 and
+  already cited at V.3b): "managers consistently underperform the market
+  net of fees but investors still prefer to delegate money management to
+  taking risk on their own," and managers "pander to investors when
+  investors exhibit biases in their beliefs, and do not correct
+  misperceptions." Their feeling is anxiety about risk. ⟨M⟩ names two
+  others.
+- **"A computer interface solves that problem"** is already on the page in
+  two places. The main paper, §2.2.3: "machine intelligence reads what an
+  organization actually did." Licklider & Taylor's OLIVER, at V.3a: a
+  program that "acts on behalf of its principal." What is new is whom it is
+  for. The reading is done by something that carries neither the rank nor
+  the disgust, and what reaches the funder is shaped for the funder.
+
+*What it adds to V.3e* [mine].
+- **A test that can be run.** Whether an exclusion is still needed is
+  usually argued. He gives an observation: do the excluded survive, and on
+  what. With the open record the paper assumes, both can be counted.
+- **A source for the hidden harms.** 2026-11-21 said the worst harms cannot
+  be counted because they are hidden. This says part of the hidden world is
+  made by the exclusion. Seeing more will find it. Including more will
+  shrink it.
+- **A job for the machine, in H0's terms.** Surplus does not turn into the
+  wider strategy while the denial cost goes unpaid. A buffer lowers the
+  denial cost. The patient teacher of 2026-12-25 took the same position
+  for the gap in experience.
+- **An answer to "the owners would have stopped it."** The second message
+  gives the main paper's opacity claim a reason on the owners' side, and
+  with it a prediction: where the distance came from rank or disgust, cheap
+  information alone will go unused, and an interface that also buffers will
+  be taken up.
+
+*Carried.*
+1. **Many of the excluded do die.** Aldridge et al. (*The Lancet* 391,
+   2018; 337 studies of people with a history of homelessness,
+   imprisonment, sex work or substance use disorder in high-income
+   countries): mortality about eight times the population rate for men and
+   about twelve times for women (standardized mortality ratios 7.88 and
+   11.86; verified in the NIHR summary of the review, the article not
+   held). So the test is a matter of degree. Put to ⟨M⟩'s own test this
+   sharpens the claim. The gap in death rates measures how far the old
+   constraint is still being enforced, and a society with the data can read
+   it.
+2. **Survival shows slack somewhere, without showing where.** What the
+   excluded live on may be taken from people with no surplus of their own;
+   the victims of ordinary crime are mostly poor (from memory — VERIFY).
+   The aggregate demonstration stands. Whose resources are drawn is a
+   second measurement, and the dark-figure point of 2026-11-21 applies to
+   it.
+3. **Exclusion may have a present use that surplus does not remove.**
+   Durkheim: in a society of saints, faults an ordinary person would call
+   venial "will arouse the same scandal as does normal crime in ordinary
+   consciences" (*The Rules of Sociological Method*, ch. 3; wording as
+   course-reader copies of the translation give it, the book not held). On
+   this view a group marks its boundary by excluding someone, at any level
+   of wealth (Erikson, *Wayward Puritans*, 1966 — from memory, VERIFY). It
+   agrees with ⟨M⟩ that the exclusion is not about resources. It denies
+   that the exclusion is a leftover. Open: whether a group can keep its
+   boundary without an outcast, which is yesterday's question about the
+   scapegoat in a milder form.
+4. **A buffer can be a wall.** Contact between groups reduces prejudice:
+   Pettigrew & Tropp (*JPSP* 90(5), 2006: 751–783; 713 samples from 515
+   studies; verified on the indexed abstract). Paluck, Green & Green
+   (*Behavioural Public Policy* 3(2), 2019: 129–158) find that the
+   conclusion holds and that effects on ethnic and racial prejudice are
+   "substantially weaker." A buffer that replaces contact removes the
+   mechanism, and V.3d's own accounting says so: removal from view leaves
+   the parties to "continue to drift apart." So the buffer has to carry
+   each side to the other with more context, and its result has to be
+   measured over repeated contact. Yang et al. moved feeling in one session
+   and did not move behaviour.
+5. **Something stands in the line.** V.3d: quarantine "would require some
+   intelligence in the line to suffer it." A machine placed between people
+   who disgust each other is in the line. Answer 1 of 2026-11-20 is the
+   rule for it: an objection from the buffer is a finding about its seat.
+6. **"Parasite" has been the excluder's word.** The RSFSR decree of 4 May
+   1961 made "social parasitism" punishable by two to five years of exile,
+   and Brodsky was sentenced under it in March 1964 to five years, his
+   poetry judged not to be a contribution (verified on the Michigan State
+   Soviet-history page and an encyclopedia entry). Who is living off whom
+   has to be a measurement open to inspection, in more than one dimension
+   (his answer 3: fitness "doesn't imply a total ordering"). It also has to
+   be able to find the parasitism of the included, which (f) says is the
+   expensive kind.
+7. **On the second message: the usual account of the owners' distance needs
+   neither rank nor disgust.** A small holder gains little from watching
+   and can leave the watching to others, and a diversified one has too many
+   firms to watch (Berle & Means 1932; Grossman & Hart 1980 — both from
+   memory, VERIFY). Put to the test, the interface answers this account
+   too, since it takes the cost of attention toward nothing. And the two
+   accounts can be told apart by what happens next, which is the prediction
+   above.
+8. **The market's buffer is what stopped the information.** The distance
+   that spared the funder is the distance the main paper blames. A price
+   carries one number and drops the rest. So the interface has to pass what
+   the price dropped, which is V.3d's condition a third time. The hazard is
+   the one carried at V.3a and measured in "Money Doctors": an agent that
+   tells its principal what the principal wants to hear.
+
+Status: recorded 2026-12-26; the staged draft is unchanged. Read in ⟨M⟩'s
+own documents: coherence §4 (the footnote) and §6.2, the self-maintenance
+report §7, and H0 in the simulation plan. Held and read in the files: Yang
+et al.; Tessler et al. (summary page); Gennaioli, Shleifer & Vishny (the
+NBER version). Read on the page: Voltaire, Letter VI (two phrases exact);
+Smith, V.i, Part III (seven phrases exact). Verified in search results only:
+Merton, Twenge et al., Braithwaite, Lewis, Comaroff & Comaroff, Inglehart &
+Welzel, Curtis et al., Faulkner et al., Nesse, Nussbaum, Goldin & Rouse,
+Popper's note, Durkheim, Pettigrew & Tropp, Paluck et al., Aldridge et al.,
+the Soviet decree, Bhide, Veblen, Hughes, Roth. From memory, VERIFY: Simmel;
+Scott's hidden transcript; outlawry; Boehm's ethnographies; Leibenstein;
+Cyert & March; Kass's venue; Erikson; the incidence of crime on the poor;
+tolerance as a component of Inglehart's self-expression pole; Berle & Means;
+Grossman & Hart. Nothing was fetched and no shelf was opened.
+
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
 personal device can fully embody any intelligence in existence — and can therefore
