@@ -6064,7 +6064,8 @@ argument is needed. "Occultism" I take in yesterday's sense, practice that
 is hidden. One thing I cannot settle from the text: yesterday the occult
 practice was the leaders' ("managed occultism"), and today it is the
 excluded's. Lewis, at (a) below, has a published pair that would hold both.
-Which he means is for ⟨M⟩ to say.
+Which he means is for ⟨M⟩ to say. (His answer 4, in the block below, bears
+on it.)
 
 [Reading of the second message, mine — to be corrected.] "This function" is
 the buffer. A market does the same job between people who would not, or
@@ -6343,16 +6344,15 @@ excluded would die."*
   be taken up.
 
 *Carried.*
-1. **Many of the excluded do die.** Aldridge et al. (*The Lancet* 391,
-   2018; 337 studies of people with a history of homelessness,
-   imprisonment, sex work or substance use disorder in high-income
-   countries): mortality about eight times the population rate for men and
-   about twelve times for women (standardized mortality ratios 7.88 and
-   11.86; verified in the NIHR summary of the review, the article not
-   held). So the test is a matter of degree. Put to ⟨M⟩'s own test this
-   sharpens the claim. The gap in death rates measures how far the old
-   constraint is still being enforced, and a society with the data can read
-   it.
+1. ~~Many of the excluded do die.~~ **Withdrawn; the objection mistook the
+   claim (Matthew, 2026-12-26; answer 1 in the block below).** The deaths
+   are in the premise. The figures are kept as a record that the evolved
+   behaviour is in force: Aldridge et al. (*The Lancet* 391, 2018; 337
+   studies of people with a history of homelessness, imprisonment, sex work
+   or substance use disorder in high-income countries): mortality about
+   eight times the population rate for men and about twelve times for women
+   (standardized mortality ratios 7.88 and 11.86; verified in the NIHR
+   summary of the review, the article not held).
 2. **Survival shows slack somewhere, without showing where.** What the
    excluded live on may be taken from people with no surplus of their own;
    the victims of ordinary crime are mostly poor (from memory — VERIFY).
@@ -6369,7 +6369,9 @@ excluded would die."*
    agrees with ⟨M⟩ that the exclusion is not about resources. It denies
    that the exclusion is a leftover. Open: whether a group can keep its
    boundary without an outcast, which is yesterday's question about the
-   scapegoat in a milder form.
+   scapegoat in a milder form. **Granted (Matthew, 2026-12-26; answer 4
+   below): there is no hard obligation to include, only an evolutionary
+   one.**
 4. **A buffer can be a wall.** Contact between groups reduces prejudice:
    Pettigrew & Tropp (*JPSP* 90(5), 2006: 751–783; 713 samples from 515
    studies; verified on the indexed abstract). Paluck, Green & Green
@@ -6380,7 +6382,8 @@ excluded would die."*
    the parties to "continue to drift apart." So the buffer has to carry
    each side to the other with more context, and its result has to be
    measured over repeated contact. Yang et al. moved feeling in one session
-   and did not move behaviour.
+   and did not move behaviour. **Confirmed (Matthew, 2026-12-26; answer 2
+   below).**
 5. **Something stands in the line.** V.3d: quarantine "would require some
    intelligence in the line to suffer it." A machine placed between people
    who disgust each other is in the line. Answer 1 of 2026-11-20 is the
@@ -6393,7 +6396,8 @@ excluded would die."*
    has to be a measurement open to inspection, in more than one dimension
    (his answer 3: fitness "doesn't imply a total ordering"). It also has to
    be able to find the parasitism of the included, which (f) says is the
-   expensive kind.
+   expensive kind. **Answered: the word is chosen (Matthew, 2026-12-26;
+   answer 3 below).**
 7. **On the second message: the usual account of the owners' distance needs
    neither rank nor disgust.** A small holder gains little from watching
    and can leave the watching to others, and a diversified one has too many
@@ -6407,7 +6411,8 @@ excluded would die."*
    carries one number and drops the rest. So the interface has to pass what
    the price dropped, which is V.3d's condition a third time. The hazard is
    the one carried at V.3a and measured in "Money Doctors": an agent that
-   tells its principal what the principal wants to hear.
+   tells its principal what the principal wants to hear. **Confirmed with
+   Carried 4, on my reading of answer 2 below.**
 
 Status: recorded 2026-12-26; the staged draft is unchanged. Read in ⟨M⟩'s
 own documents: coherence §4 (the footnote) and §6.2, the self-maintenance
@@ -6423,6 +6428,152 @@ Scott's hidden transcript; outlawry; Boehm's ethnographies; Leibenstein;
 Cyert & March; Kass's venue; Erikson; the incidence of crime on the poor;
 tolerance as a component of Inglehart's self-expression pole; Berle & Means;
 Grossman & Hart. Nothing was fetched and no shelf was opened.
+
+**V.3e — Matthew's answers on the carried points of the block above
+(2026-12-26).** Wording preserved; no repairs ("evolutionary advantageous"
+is kept as written).
+⟨M⟩ The fact that some die is not an objection. The argument starts by
+saying that the exclusion is an evolved behavior which sometimes is
+evolutionary advantageous. Correct about the buffer, **an ideal manager
+would have a perfect disgust reaction which only excludes things that
+actually harm the whole, but that's not how people are.** Using parasite
+here is a purposeful rhetorical trick. **You signal that you understand the
+way the people who need to change their behavior feel.** Also true that
+there is no hard obligation for inclusion, **only an evolutionary one with
+the punishment being the development of powerful shadow organizations and
+powers.** ⟨/M⟩
+
+*1. Carried 1 is withdrawn.*
+[What it corrects.] I set the deaths against the test. They are in the
+premise. The argument begins from exclusion as an evolved behaviour that
+sometimes pays, and where it pays, the excluded are lost. The test was never
+whether exclusion still kills. It concerns the ones who live, and what
+their living on the rest shows. The mortality figures stay on the page as a
+record that the evolved behaviour is in force.
+- **His starting point, published.** Kurzban & Leary, "Evolutionary Origins
+  of Stigmatization: The Functions of Social Exclusion" (*Psychological
+  Bulletin* 127(2), 2001: 187–208): the evolutionary view gives "an account
+  of the ultimate function of stigmatization," which is to say exclusion
+  treated as an adaptation with work to do (citation and the phrase
+  verified in index records; that the functions include avoiding poor
+  partners in exchange and carriers of disease is from memory — VERIFY;
+  not held).
+
+*2. The buffer is confirmed, and the standard is stated.*
+[Reading, mine — to be corrected.] "Correct about the buffer" I take to
+cover Carried 4 and Carried 8: a buffer that only separates is a wall, and
+the market's buffer cost the funder the information. He adds what the
+buffer is measured against. The ideal is a manager whose disgust fires only
+at what harms the whole, and people's does not. So the machine is asked for
+two things. One is to stand between people whose disgust misfires. The
+other is to supply the judgment of harm that the disgust was standing in
+for.
+- **The calibrated filter has been computed once, for an exclusion.**
+  Kleinberg et al., "Human Decisions and Machine Predictions" (held; at (f)
+  of the block on the new Pareto point). Jailing before trial is exclusion
+  decided by a person's forecast of harm. The predictor finds "crime
+  reductions up to 24.7% with no change in jailing rates, or jailing rate
+  reductions up to 41.9% with no increase in crime rates." Fewer excluded
+  at the same harm, or less harm at the same exclusion. It was a policy
+  simulation and was not deployed.
+- **Why the human filter is not that.** Nesse's smoke detector, at (d)
+  above: a cheap alarm against a large harm is tuned to over-fire. Tybur,
+  Lieberman, Kurzban & DeScioli, "Disgust: Evolved Function and Structure"
+  (*Psychological Review* 120(1), 2013: 65–84): beyond avoiding pathogens,
+  "disgust evolved to regulate decisions in the domains of mate choice and
+  morality" (abstract as index records give it; not held). One alarm doing
+  three jobs does not measure harm to the whole.
+- *Carried.* Someone has to say what harms the whole. The outline's
+  standing answers apply: the measure is open to inspection, and it is not
+  one number (answer 3 of 2026-11-20).
+
+*3. "Parasite" is chosen. Carried 6 is answered.*
+[What it corrects.] I flagged the word as a hazard. It is the device. The
+word belongs to the people who exclude, and theirs is the behaviour that
+has to change. Using it tells them their feeling has been understood before
+they are told that the constraint behind it has gone.
+- **Measured.** Feinberg & Willer, "From Gulf to Bridge: When Do Moral
+  Arguments Facilitate Political Influence?" (*Personality and Social
+  Psychology Bulletin* 41(12), 2015: 1665–1681): across six studies,
+  arguments recast in the moral terms of the side to be persuaded worked
+  better than arguments in the advocate's own terms (abstract verified in
+  index records; not held).
+- **Already on the page.** Ginges et al. (held; Carried 2 of 2026-12-25):
+  on sacred values, incentives backfire and recognition from the other side
+  works. Costello et al. (held): the dialogues that moved people answered
+  each person's own stated reasons. The father of the *Lotus Sutra* calls
+  his children out of the burning house with the carts they already want
+  ((b) of 2026-12-25).
+- [Mine.] It is a trick played in the open. This page says what it is, so
+  nothing is withheld from the reader it is used on. That separates it from
+  the "mean" of 2026-12-23.
+- *Carried.* The people the word names hear it too, and the decree of 1961
+  shows a figure of speech can harden into a category of law. The guard is
+  in his first message: the claim the word introduces is that the exclusion
+  is not needed.
+
+*4. The obligation is evolutionary, and the penalty is named. Carried 3 is
+granted.*
+[Reading, mine — to be corrected.] No one is bound to include, and a group
+may go on marking its boundary with an outcast. A society that excludes
+without need grows hidden organizations, and they come to hold power. That
+is how the "real physical obligation" of the first message is enforced.
+[Mine:] it also bears on the question I left open there. The hidden
+practice of the excluded and the hidden power of 2026-12-25 would be one
+thing at two stages. That is for ⟨M⟩ to confirm.
+- **This is H0's selection route.** The simulation plan has two ways the
+  wider strategy comes to be adopted. In discovery the holder sees the
+  gradient and pays the denial cost. In selection there is "no cognition
+  needed; global-scale differential persistence does the bookkeeping."
+- **The firm-level penalty has the same shape.** In H0's measured case a
+  firm's idle surplus draws the activist, who forces it out (Brav et al.
+  2008). [Mine:] the shadow organization is to a society's idle surplus
+  what the activist is to a firm's. It forms where the slack is and takes
+  it.
+- **Exclusion from power, measured.** Cederman, Wimmer & Min, "Why Do
+  Ethnic Groups Rebel? New Data and Analysis" (*World Politics* 62(1),
+  2010: 87–119): in data on ethnic groups' access to state power,
+  1946–2005, groups shut out of power are more likely to take up arms
+  against the government, most of all after a recent loss of power
+  (abstract verified in index records; not held).
+- **The organizations.** Gambetta, *The Sicilian Mafia: The Business of
+  Private Protection* (Harvard, 1993): the mafia as an industry that sells
+  protection where trust is scarce (verified in the publisher's and
+  catalogue descriptions; not held). Skarbek, "Governance and Prison Gangs"
+  (*APSR* 105(4), 2011: 702–716): among people the law does not serve, a
+  prison gang enforces deals, protects property and settles disputes, and
+  is paid for it (abstract fragments verified; not held). Konrad &
+  Skaperdas, "The Market for Protection and the Origin of the State"
+  (*Economic Theory* 50, 2012: 417–443; held on the
+  aristocracy-without-the-sword shelf, abstract read in the file):
+  protection supplied by "for-profit entrepreneurs (kings, kleptocrats, or
+  mafia dons)." The shadow power and the state are on one list.
+- **Inclusion as the cheaper course is already the outline's.** IV.3, the
+  Arrow clause: pressure that is blocked "accumulates and discharges
+  through the cheapest available channel." Acemoglu & Robinson (held;
+  abstract read in the file): the franchise was extended as "strategic
+  decisions by the political elite to prevent widespread social unrest and
+  revolution." ⟨M⟩'s sentence is that clause with another discharge. The
+  outline had revolt and collapse. He adds the organization that does not
+  overthrow the order and lives inside it.
+- **The penalty reaches the present only if someone sees it coming.** V.3d,
+  2026-08-21: "that simulation is what moves the cost to the present
+  moment." An evolutionary penalty is paid by later versions of those who
+  exclude, or by others. [Mine:] the machine's part is to show the penalty
+  while the exclusion is still a choice.
+- *Carried.* Selection is slow and does not aim. The power that forms does
+  not make the excluded whole. In Gambetta and Skarbek it taxes the people
+  it governs, and Konrad & Skaperdas find that competing lords can leave
+  welfare "as low as, or even lower than, in the absence of the state." So
+  the penalty falls first on the excluded. That is the first message's last
+  sentence, and it argues for the buffer before the penalty.
+
+Status: recorded 2026-12-26; the staged draft is unchanged. In the block
+above, Carried 1 is withdrawn, Carried 3 granted, Carried 4 and 8
+confirmed, Carried 6 answered. Held and read in the files: Kleinberg et
+al., Konrad & Skaperdas, Acemoglu & Robinson. Verified in index records
+only: Kurzban & Leary, Tybur et al., Feinberg & Willer, Cederman et al.,
+Gambetta, Skarbek. Nothing was fetched.
 
 **V.4 The endgame: every device, any intelligence.** Once publicly available
 intelligence passes the competence bar and data is openly available, anyone's
